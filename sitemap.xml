@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://hit.enalmar.uk/</loc><priority>1.0</priority></url>
-  <url><loc>https://hit.enalmar.uk/privacy/</loc><priority>0.5</priority></url>
-  <url><loc>https://hit.enalmar.uk/support/</loc><priority>0.5</priority></url>
+  <url><loc>https://hit.enalmar.uk/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://hit.enalmar.uk/garmin-to-apple-health/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://hit.enalmar.uk/google-fit-to-apple-health/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://hit.enalmar.uk/strava-to-apple-health/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://hit.enalmar.uk/support/</loc></url>
+  <url><loc>https://hit.enalmar.uk/privacy/</loc></url>
 </urlset>
