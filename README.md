@@ -87,8 +87,8 @@ observed in a run. Specifically:
 
 - **1,082 activities, 1,180 files, 133 MB** is the reference archive, and the
   screenshots show it being read and written.
-- **£4.99** is the UK price derived by Apple from the base US price of $4.99,
-  checked in App Store Connect on 8 September 2026.
+- **£9.99** is the UK price, the base price in App Store Connect since HIT 3.0
+  went live on 30 December 2026.
 - **100 free** is `FreeAllowance.limit` in the app.
 - No speed claim appears anywhere on the page, because no timing has been
   measured on a real iPhone.
