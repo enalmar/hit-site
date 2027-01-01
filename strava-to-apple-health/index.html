@@ -6,6 +6,17 @@
 <title>How to import your Strava history into Apple Health</title>
 <meta name="description" content="Download your full Strava archive and import every past activity into Apple Health on iPhone, with routes and heart rate, and without duplicating workouts.">
 <link rel="canonical" href="https://hit.enalmar.uk/strava-to-apple-health/">
+<!-- i18n:head -->
+<link rel="alternate" hreflang="en" href="https://hit.enalmar.uk/strava-to-apple-health/">
+<link rel="alternate" hreflang="de" href="https://hit.enalmar.uk/de/strava-to-apple-health/">
+<link rel="alternate" hreflang="es" href="https://hit.enalmar.uk/es/strava-to-apple-health/">
+<link rel="alternate" hreflang="fr" href="https://hit.enalmar.uk/fr/strava-to-apple-health/">
+<link rel="alternate" hreflang="it" href="https://hit.enalmar.uk/it/strava-to-apple-health/">
+<link rel="alternate" hreflang="ja" href="https://hit.enalmar.uk/ja/strava-to-apple-health/">
+<link rel="alternate" hreflang="zh-Hans" href="https://hit.enalmar.uk/zh-Hans/strava-to-apple-health/">
+<link rel="alternate" hreflang="zh-Hant" href="https://hit.enalmar.uk/zh-Hant/strava-to-apple-health/">
+<link rel="alternate" hreflang="x-default" href="https://hit.enalmar.uk/strava-to-apple-health/">
+<!-- /i18n:head -->
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Health Import Tool">
 <meta property="og:url" content="https://hit.enalmar.uk/strava-to-apple-health/">
@@ -13,7 +24,7 @@
 <meta property="og:description" content="Download your full Strava archive and import every past activity into Apple Health on iPhone, with routes and heart rate, and without duplicating workouts.">
 <meta property="og:image" content="https://hit.enalmar.uk/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to import your Strava history into Apple Health", "description": "Download your full Strava archive and import every past activity into Apple Health on iPhone, with routes and heart rate, and without duplicating workouts.", "datePublished": "2026-12-22", "dateModified": "2026-12-22", "mainEntityOfPage": "https://hit.enalmar.uk/strava-to-apple-health/", "image": "https://hit.enalmar.uk/assets/og.png", "author": {"@type": "Organization", "name": "Enalmar", "url": "https://enalmar.uk/"}, "about": {"@type": "SoftwareApplication", "name": "Health Import Tool", "url": "https://hit.enalmar.uk/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to import your Strava history into Apple Health", "description": "Download your full Strava archive and import every past activity into Apple Health on iPhone, with routes and heart rate, and without duplicating workouts.", "datePublished": "2026-12-22", "dateModified": "DATE", "mainEntityOfPage": "https://hit.enalmar.uk/strava-to-apple-health/", "image": "https://hit.enalmar.uk/assets/og.png", "author": {"@type": "Organization", "name": "Enalmar", "url": "https://enalmar.uk/"}, "about": {"@type": "SoftwareApplication", "name": "Health Import Tool", "url": "https://hit.enalmar.uk/"}}</script>
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0E0E11">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32">
@@ -40,12 +51,14 @@
     <h1 style="font-size:clamp(28px,4.4vw,40px);font-weight:700">How to import your Strava history into Apple Health</h1>
     <p class="lead">Strava lets you download every activity you have recorded, in one archive. This is how to request it and put it into Apple Health.</p>
 <h2>1. Request your Strava archive</h2>
-<ol><li>Open strava.com in a browser and sign in. This cannot be done in the phone app.</li><li>Go to Settings › My Account › Download or Delete Your Account.</li><li>Under <strong>Download Request</strong>, press <strong>Request Your Archive</strong>. You are only asking for the download; nothing is deleted.</li><li>Strava emails a zip, usually within a few hours. A long history takes longer.</li><li>Open the email on your iPhone and save the zip to Files. Leave it zipped.</li></ol>
+<ol><li>Open strava.com in a browser and sign in. This cannot be done in the phone app.</li><li>Go to Settings › My Account.</li><li>Under <strong>Download your account</strong>, press Get Started, then <strong>Request download</strong>. You are only asking for a copy; nothing is deleted.</li><li>Strava emails a zip, usually within a few hours. A long history takes longer.</li><li>Open the email on your iPhone and save the zip to Files. Leave it zipped.</li></ol>
 <p>Strava has <a href="https://support.strava.com/en-us/articles/15401919-exporting-your-data-and-bulk-export" rel="noopener">its own instructions</a> if the menus have moved.</p>
 <h2>2. Import the archive</h2>
-<ol><li>Open <a href="../">Health Import Tool</a> and choose the zip.</li><li>It reads the FIT, GPX and TCX files inside and shows how many workouts are new and how many Health already has.</li><li>Start the import and stay in the app until it finishes.</li></ol>
+<ol><li>Open <a href="../">Health Import Tool</a> and choose the zip.</li><li>It reads the FIT, GPX and TCX files inside and shows how many workouts are new and how many Health already has.</li><li>Untick any sports you don't want.</li><li>Start the import and stay in the app until it finishes.</li></ol>
 <h2>What to expect</h2>
 <ul><li>Activities arrive as workouts, with their route and heart rate where the file has them.</li><li>Saved routes in the archive are left out. They have no times, so they are not workouts.</li><li>If a track file cannot be read, the activity is imported from its summary instead, and the app lists it.</li></ul>
+<h2>Does the archive have to be in English?</h2>
+<p>No. HIT reads Strava archives in any language, with their activity names, sports and gear.</p>
 <h2>What about workouts my watch already saved?</h2>
 <p>They are matched and never duplicated. Apple only lets an app delete data it wrote itself, so a workout from your watch or the Strava app cannot be replaced. Missing heart rate, cadence and power can be added to it, if you say so.</p>
 <h2>Get Health Import Tool</h2>
@@ -59,8 +72,16 @@
       <span>Health Import Tool</span>
       <span class="spacer"></span>
       <a href="../">Home</a>
+      <a href="../garmin-to-apple-health/">Garmin to Apple Health</a>
+      <a href="../google-fit-to-apple-health/">Google Fit to Apple Health</a>
+      <a href="../fitbit-to-apple-health/">Fitbit to Apple Health</a>
+      <a href="../strava-to-apple-health/">Strava to Apple Health</a>
+      <a href="../import-fit-gpx-tcx-to-apple-health/">FIT, GPX and TCX to Apple Health</a>
+      <a href="../apps-to-import-into-apple-health/">Import apps compared</a>
       <a href="../privacy/">Privacy</a>
+      <a href="../support/">Support</a>
     </div>
+    <!-- i18n:langs --><div class="row langs"><span lang="en" aria-current="true">English</span><a href="../de/strava-to-apple-health/" lang="de" hreflang="de">Deutsch</a><a href="../es/strava-to-apple-health/" lang="es" hreflang="es">Español</a><a href="../fr/strava-to-apple-health/" lang="fr" hreflang="fr">Français</a><a href="../it/strava-to-apple-health/" lang="it" hreflang="it">Italiano</a><a href="../ja/strava-to-apple-health/" lang="ja" hreflang="ja">日本語</a><a href="../zh-Hans/strava-to-apple-health/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../zh-Hant/strava-to-apple-health/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></div><!-- /i18n:langs -->
   </div>
 </footer>
 

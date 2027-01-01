@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Strava 历史记录怎么导入苹果健康（Apple Health）</title>
+<meta name="description" content="下载完整的 Strava 存档，把过去的每项活动导入 iPhone 上的苹果健康，保留路线和心率，运动记录不会重复。">
+<link rel="canonical" href="https://hit.enalmar.uk/zh-Hans/strava-to-apple-health/">
+<!-- i18n:head -->
+<link rel="alternate" hreflang="en" href="https://hit.enalmar.uk/strava-to-apple-health/">
+<link rel="alternate" hreflang="de" href="https://hit.enalmar.uk/de/strava-to-apple-health/">
+<link rel="alternate" hreflang="es" href="https://hit.enalmar.uk/es/strava-to-apple-health/">
+<link rel="alternate" hreflang="fr" href="https://hit.enalmar.uk/fr/strava-to-apple-health/">
+<link rel="alternate" hreflang="it" href="https://hit.enalmar.uk/it/strava-to-apple-health/">
+<link rel="alternate" hreflang="ja" href="https://hit.enalmar.uk/ja/strava-to-apple-health/">
+<link rel="alternate" hreflang="zh-Hans" href="https://hit.enalmar.uk/zh-Hans/strava-to-apple-health/">
+<link rel="alternate" hreflang="zh-Hant" href="https://hit.enalmar.uk/zh-Hant/strava-to-apple-health/">
+<link rel="alternate" hreflang="x-default" href="https://hit.enalmar.uk/strava-to-apple-health/">
+<!-- /i18n:head -->
+<meta property="og:locale" content="zh_CN">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Health Import Tool">
+<meta property="og:url" content="https://hit.enalmar.uk/zh-Hans/strava-to-apple-health/">
+<meta property="og:title" content="Strava 历史记录怎么导入苹果健康（Apple Health）">
+<meta property="og:description" content="下载完整的 Strava 存档，把过去的每项活动导入 iPhone 上的苹果健康，保留路线和心率，运动记录不会重复。">
+<meta property="og:image" content="https://hit.enalmar.uk/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Strava 历史记录怎么导入苹果健康（Apple Health）", "description": "下载完整的 Strava 存档，把过去的每项活动导入 iPhone 上的苹果健康，保留路线和心率，运动记录不会重复。", "datePublished": "2026-12-22", "dateModified": "DATE", "mainEntityOfPage": "https://hit.enalmar.uk/zh-Hans/strava-to-apple-health/", "image": "https://hit.enalmar.uk/assets/og.png", "author": {"@type": "Organization", "name": "Enalmar", "url": "https://enalmar.uk/"}, "about": {"@type": "SoftwareApplication", "name": "Health Import Tool", "url": "https://hit.enalmar.uk/"}, "inLanguage": "zh-Hans"}</script>
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0E0E11">
+<link rel="icon" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="../" style="color:inherit">
+        <img src="../../assets/icon-1024.png" alt="" width="36" height="36">
+        <span>HIT</span>
+      </a>
+      <nav><a href="../">首页</a><a href="../../privacy/">隐私</a></nav>
+    </div>
+  </div>
+</header>
+
+<section class="prose">
+  <div class="wrap narrow">
+    <p class="eyebrow">指南</p>
+    <h1 style="font-size:clamp(28px,4.4vw,40px);font-weight:700">Strava 历史记录怎么导入苹果健康（Apple Health）</h1>
+    <p class="lead">Strava 允许你把记录过的所有活动下载为一个存档。下面介绍怎么申请，以及怎么导入“健康”。</p>
+<h2>1. 申请 Strava 存档</h2>
+<ol><li>在浏览器中打开 strava.com 并登录。手机 App 无法完成此操作。</li><li>前往设置 › 我的账户。</li><li>找到下载账户数据的选项（<strong>Download your account</strong>），打开后申请下载（<strong>Request download</strong>）。这只是申请一份副本，不会删除任何内容。</li><li>Strava 会通过电子邮件发送 zip，通常在几小时内。历史记录较多时需要更久。</li><li>在 iPhone 上打开邮件，将 zip 保存到“文件”。不要解压。</li></ol>
+<p>如果菜单位置有变，请看 <a href="https://support.strava.com/en-us/articles/15401919-exporting-your-data-and-bulk-export" rel="noopener">Strava 官方说明</a>。</p>
+<h2>2. 导入存档</h2>
+<ol><li>打开 <a href="../">Health Import Tool</a>，选择 zip。</li><li>它会读取里面的 FIT、GPX 和 TCX 文件，并显示有多少项体能训练是新的，多少项已在“健康”中。</li><li>取消勾选不想要的运动。</li><li>开始导入，完成前不要离开 App。</li></ol>
+<h2>导入后的结果</h2>
+<ul><li>活动会成为体能训练；如果文件中有路线和心率，也会一并导入。</li><li>存档中保存的路线会略过。它们没有时间，不是体能训练。</li><li>如果某个轨迹文件无法读取，HIT 会改用摘要导入该活动，并在 App 中列出。</li></ul>
+<h2>存档必须是英文的吗？</h2>
+<p>不必。HIT 可以读取任何语言的 Strava 存档，包括活动名称、运动类型和装备。</p>
+<h2>手表已经保存的体能训练怎么办？</h2>
+<p>会识别出来，绝不重复。Apple 只允许 App 删除自己写入的数据，所以来自手表或 Strava App 的体能训练无法替换。如果你同意，可以补充缺少的心率、踏频和功率。</p>
+<h2>获取 Health Import Tool</h2>
+<p>前 25 项体能训练和 100 天的健康数据免费。之后一次性支付 ¥68，不是订阅。<a href="https://apps.apple.com/app/id6809584040">从 App Store 下载</a>，或<a href="../">了解使用方法</a>。</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <span>Health Import Tool</span>
+      <span class="spacer"></span>
+      <a href="../">首页</a>
+      <a href="../garmin-to-apple-health/">Garmin 导入苹果健康</a>
+      <a href="../google-fit-to-apple-health/">Google Fit 导入苹果健康</a>
+      <a href="../fitbit-to-apple-health/">Fitbit 导入苹果健康</a>
+      <a href="../strava-to-apple-health/">Strava 导入苹果健康</a>
+      <a href="../import-fit-gpx-tcx-to-apple-health/">FIT、GPX、TCX 导入苹果健康</a>
+      <a href="../../apps-to-import-into-apple-health/">导入类 App 对比</a>
+      <a href="../../privacy/">隐私</a>
+      <a href="../../support/">支持</a>
+    </div>
+    <!-- i18n:langs --><div class="row langs"><a href="../../strava-to-apple-health/" lang="en" hreflang="en">English</a><a href="../../de/strava-to-apple-health/" lang="de" hreflang="de">Deutsch</a><a href="../../es/strava-to-apple-health/" lang="es" hreflang="es">Español</a><a href="../../fr/strava-to-apple-health/" lang="fr" hreflang="fr">Français</a><a href="../../it/strava-to-apple-health/" lang="it" hreflang="it">Italiano</a><a href="../../ja/strava-to-apple-health/" lang="ja" hreflang="ja">日本語</a><span lang="zh-Hans" aria-current="true">简体中文</span><a href="../../zh-Hant/strava-to-apple-health/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></div><!-- /i18n:langs -->
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "710e3f47636f4e4eb3c5efab6558cbef"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

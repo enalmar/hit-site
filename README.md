@@ -1,6 +1,6 @@
 # hit-site
 
-The marketing site for **Health Import Tool**, a static page with no build step.
+The marketing site for **Health Import Tool**, a static page with no build step for English.
 
 Open `index.html` in a browser, or serve the folder:
 
@@ -21,34 +21,28 @@ python3 -m http.server 8765
 | `404.html`, `robots.txt`, `sitemap.xml` | Housekeeping |
 | `tools/og-source.html` | Source for the social card. Not served as a page |
 
-## Two things to change before this goes live
+## Languages
 
-1. **`PLACEHOLDER_SUPPORT_EMAIL`** appears in `privacy/index.html` and
-   `support/index.html`. The App Store will not accept a privacy policy without
-   a way to make contact.
-2. **The App Store link** is written out and commented in `index.html`, next to
-   the "Coming to the App Store" badge. On approval, swap the badge for the
-   link and put the real numeric Apple ID in. Nothing else on the page changes.
+English is the source. `de`, `es`, `fr`, `it`, `ja`, `zh-Hans` and `zh-Hant` are built
+from it, so never edit those folders by hand. After changing an English page:
+
+```bash
+python3 tools/i18n/build.py extract   # refresh tools/i18n/en.json
+python3 tools/i18n/build.py check     # lists texts with no translation yet
+python3 tools/i18n/build.py build     # writes the language folders and sitemap.xml
+```
+
+Translations are in `tools/i18n/<lang>.json`, by the id in `en.json`. The comparison,
+support and privacy pages are in English only.
 
 ## Where it serves
 
-`https://enalmar.github.io/hit-site/`, from `main` at the repository root, the
-same arrangement as `gradial-site` and `trackload-site`.
-
-Note the **subpath**. If you later put this on its own domain, as `baton-site`
-has, three things change: the canonical tags in the three pages, `sitemap.xml`
-and `robots.txt`, and the absolute links in `404.html`. Everything else uses
-relative paths and needs no edit.
+`https://hit.enalmar.uk/`, from `main` at the repository root.
 
 ## About the screenshots
 
-Every one is a real run of HIT 1.0.2 against the reference archive (1,180
-files, 133 MB, 1,082 activities once 8 duplicate files are set aside), on an
-iPhone 16 Pro Max simulator in dark mode with the status bar set to 9:41. The
-Files and Fitness captures are Apple's own apps showing that same import; the
-workout opened in Fitness is an indoor Zwift ride, so no real location is
-shown. None is a composite. If the app's interface changes, retake them
-rather than editing them.
+`screenshots/<lang>/` holds the app in each language, taken on HIT 3.0.1. Every one is the
+real app, not a composite. If the app's interface changes, retake them.
 
 **Never put a bare screenshot on the page.** Every capture goes inside the CSS
 phone frame:

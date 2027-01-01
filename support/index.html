@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Support · Health Import Tool</title>
-<meta name="description" content="Help with importing Strava and Garmin exports into Apple Health: getting your data, what HIT can and cannot do, and what to try when something goes wrong.">
+<meta name="description" content="Help with importing Garmin, Google Fit, Fitbit and Strava data into Apple Health: missing sleep or steps, unreadable files, stopped imports and purchases.">
 <link rel="canonical" href="https://hit.enalmar.uk/support/">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0E0E11">
@@ -30,7 +30,7 @@
   <div class="wrap narrow">
     <p class="eyebrow">Support</p>
     <h1 style="font-size:clamp(28px,4.4vw,40px);font-weight:700">If something is not working</h1>
-    <p class="lead">Most problems are one of the five below. If yours is not, write and say what
+    <p class="lead">Most problems are one of these. If yours is not, write and say what
       happened.</p>
 
     <h2>The app says it cannot read my file</h2>
@@ -39,6 +39,16 @@
       than opening it.</p>
     <p>HIT looks for <code>.fit</code>, <code>.gpx</code> and <code>.tcx</code> files anywhere
       inside the archive. If there are none, there is nothing it can import.</p>
+
+    <h2>Sleep or steps are missing</h2>
+    <p>Update HIT to 3.0.1 or later: older versions could miss them in Google exports that were not in
+      English. In the Health permissions for HIT, turn everything on, then import the same zip again.
+      Nothing is added twice.</p>
+
+    <h2>HIT says Health shares only the last 30 days</h2>
+    <p>Open <strong>Settings &rsaquo; Apps &rsaquo; Health &rsaquo; Data Access &amp; Devices &rsaquo;
+      HIT</strong> and share all recorded data. HIT needs to see your older workouts to avoid adding them
+      twice.</p>
 
     <h2>Some activities came in without a route or heart rate</h2>
     <p>Those are listed at the end of the run under <strong>Summary only</strong>. It means the
@@ -80,7 +90,14 @@
       <span>Health Import Tool</span>
       <span class="spacer"></span>
       <a href="../">Home</a>
+      <a href="../garmin-to-apple-health/">Garmin to Apple Health</a>
+      <a href="../google-fit-to-apple-health/">Google Fit to Apple Health</a>
+      <a href="../fitbit-to-apple-health/">Fitbit to Apple Health</a>
+      <a href="../strava-to-apple-health/">Strava to Apple Health</a>
+      <a href="../import-fit-gpx-tcx-to-apple-health/">FIT, GPX and TCX to Apple Health</a>
+      <a href="../apps-to-import-into-apple-health/">Import apps compared</a>
       <a href="../privacy/">Privacy</a>
+      <a href="../support/">Support</a>
     </div>
   </div>
 </footer>

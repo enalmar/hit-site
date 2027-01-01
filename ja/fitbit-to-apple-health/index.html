@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FitbitのデータをAppleヘルスケアに移行する方法</title>
+<meta name="description" content="FitbitからApple Watchに乗り換える方へ。Fitbitの睡眠、心拍数、歩数、体重、ワークアウトをGoogle Takeoutで書き出し、ヘルスケアに取り込む手順です。">
+<link rel="canonical" href="https://hit.enalmar.uk/ja/fitbit-to-apple-health/">
+<!-- i18n:head -->
+<link rel="alternate" hreflang="en" href="https://hit.enalmar.uk/fitbit-to-apple-health/">
+<link rel="alternate" hreflang="de" href="https://hit.enalmar.uk/de/fitbit-to-apple-health/">
+<link rel="alternate" hreflang="es" href="https://hit.enalmar.uk/es/fitbit-to-apple-health/">
+<link rel="alternate" hreflang="fr" href="https://hit.enalmar.uk/fr/fitbit-to-apple-health/">
+<link rel="alternate" hreflang="it" href="https://hit.enalmar.uk/it/fitbit-to-apple-health/">
+<link rel="alternate" hreflang="ja" href="https://hit.enalmar.uk/ja/fitbit-to-apple-health/">
+<link rel="alternate" hreflang="zh-Hans" href="https://hit.enalmar.uk/zh-Hans/fitbit-to-apple-health/">
+<link rel="alternate" hreflang="zh-Hant" href="https://hit.enalmar.uk/zh-Hant/fitbit-to-apple-health/">
+<link rel="alternate" hreflang="x-default" href="https://hit.enalmar.uk/fitbit-to-apple-health/">
+<!-- /i18n:head -->
+<meta property="og:locale" content="ja_JP">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Health Import Tool">
+<meta property="og:url" content="https://hit.enalmar.uk/ja/fitbit-to-apple-health/">
+<meta property="og:title" content="FitbitのデータをAppleヘルスケアに移行する方法">
+<meta property="og:description" content="FitbitからApple Watchに乗り換える方へ。Fitbitの睡眠、心拍数、歩数、体重、ワークアウトをGoogle Takeoutで書き出し、ヘルスケアに取り込む手順です。">
+<meta property="og:image" content="https://hit.enalmar.uk/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "FitbitのデータをAppleヘルスケアに移行する方法", "description": "FitbitからApple Watchに乗り換える方へ。Fitbitの睡眠、心拍数、歩数、体重、ワークアウトをGoogle Takeoutで書き出し、ヘルスケアに取り込む手順です。", "datePublished": "DATE", "dateModified": "DATE", "mainEntityOfPage": "https://hit.enalmar.uk/ja/fitbit-to-apple-health/", "image": "https://hit.enalmar.uk/assets/og.png", "author": {"@type": "Organization", "name": "Enalmar", "url": "https://enalmar.uk/"}, "about": {"@type": "SoftwareApplication", "name": "Health Import Tool", "url": "https://hit.enalmar.uk/"}, "inLanguage": "ja"}</script>
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0E0E11">
+<link rel="icon" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="../" style="color:inherit">
+        <img src="../../assets/icon-1024.png" alt="" width="36" height="36">
+        <span>HIT</span>
+      </a>
+      <nav><a href="../">ホーム</a><a href="../../privacy/">プライバシー</a></nav>
+    </div>
+  </div>
+</header>
+
+<section class="prose">
+  <div class="wrap narrow">
+    <p class="eyebrow">ガイド</p>
+    <h1 style="font-size:clamp(28px,4.4vw,40px);font-weight:700">FitbitのデータをAppleヘルスケアに移行する方法</h1>
+    <p class="lead">Fitbitの履歴は、現在Googleアカウントに保存されています。Google Takeout（データ エクスポート）でコピーを受け取れば、ヘルスケアに取り込めます。</p>
+<h2>今もFitbitを使っている場合</h2>
+<p>iPhone用のGoogle Healthアプリは、<a href="https://support.google.com/googlehealth/answer/17037331" rel="noopener">データをヘルスケアに書き込めます</a>。新しいデータにはこの機能をオンにし、それより前のデータには書き出したファイルを使います。</p>
+<h2>1. Fitbitのデータを書き出す</h2>
+<ol><li><a href="https://takeout.google.com" rel="noopener">takeout.google.com</a>を開き、Fitbitで使っているアカウントでサインインします。</li><li><strong>すべての選択を解除</strong>を押してから、<strong>Google Health</strong>にチェックを入れます。アカウントによってはFitbitと表示されます。</li><li>.zipと最大のファイルサイズを選びます。1つのファイルで届きます。</li><li>準備ができると、Googleからリンクがメールで届きます。ZIPをiPhoneの「ファイル」に保存します。解凍は不要です。</li></ol>
+<h2>2. ヘルスケアにインポートする</h2>
+<ol><li><a href="../">Health Import Tool</a>を開いて、ZIPを選びます。</li><li>必要なスポーツとヘルスケアデータの種類を選びます。</li><li>インポートを開始し、終わるまでアプリを開いたままにします。</li></ol>
+<h2>インポートできるデータ</h2>
+<ul><li>睡眠ステージ</li><li>終日の心拍数と安静時心拍数</li><li>歩数、距離、アクティブエネルギー</li><li>血中酸素と呼吸数</li><li>体重と水分</li><li>ワークアウト（地図のないジムやトレッドミルも含む）</li></ul>
+<h2>インポートできないデータ</h2>
+<ul><li><strong>睡眠スコア、ストレススコア、心臓への負荷、アクティブゾーン時間（分）。</strong>Fitbit独自の指標で、ヘルスケアに対応する項目がありません。</li><li><strong>心拍変動。</strong>FitbitはRMSSDで測定し、ヘルスケアはSDNNで保存します。そのまま移すと違う指標として記録されてしまいます。</li></ul>
+<h2>データが重複しませんか？</h2>
+<p>いいえ。ヘルスケアにデータがある時間帯には手を加えず、空いている時間帯だけを埋めます。同じZIPを2回インポートしても、2回目は何も追加されません。</p>
+<p>Google Fitも使っていた場合は、同じ画面で<strong>Fit</strong>にもチェックを入れます。詳しくは<a href="../google-fit-to-apple-health/">Google FitからAppleヘルスケアへ</a>をご覧ください。</p>
+<h2>Health Import Toolを入手</h2>
+<p>最初のワークアウト25件とヘルスケアデータ100日分は無料です。その後は1,500円の買い切りで、サブスクリプションではありません。<a href="https://apps.apple.com/app/id6809584040">App Storeからダウンロード</a>するか、<a href="../">使い方を見る</a>。</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <span>Health Import Tool</span>
+      <span class="spacer"></span>
+      <a href="../">ホーム</a>
+      <a href="../garmin-to-apple-health/">GarminからAppleヘルスケアへ</a>
+      <a href="../google-fit-to-apple-health/">Google FitからAppleヘルスケアへ</a>
+      <a href="../fitbit-to-apple-health/">FitbitからAppleヘルスケアへ</a>
+      <a href="../strava-to-apple-health/">StravaからAppleヘルスケアへ</a>
+      <a href="../import-fit-gpx-tcx-to-apple-health/">FIT・GPX・TCXをAppleヘルスケアへ</a>
+      <a href="../../apps-to-import-into-apple-health/">インポートアプリの比較</a>
+      <a href="../../privacy/">プライバシー</a>
+      <a href="../../support/">サポート</a>
+    </div>
+    <!-- i18n:langs --><div class="row langs"><a href="../../fitbit-to-apple-health/" lang="en" hreflang="en">English</a><a href="../../de/fitbit-to-apple-health/" lang="de" hreflang="de">Deutsch</a><a href="../../es/fitbit-to-apple-health/" lang="es" hreflang="es">Español</a><a href="../../fr/fitbit-to-apple-health/" lang="fr" hreflang="fr">Français</a><a href="../../it/fitbit-to-apple-health/" lang="it" hreflang="it">Italiano</a><span lang="ja" aria-current="true">日本語</span><a href="../../zh-Hans/fitbit-to-apple-health/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../../zh-Hant/fitbit-to-apple-health/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></div><!-- /i18n:langs -->
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "710e3f47636f4e4eb3c5efab6558cbef"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

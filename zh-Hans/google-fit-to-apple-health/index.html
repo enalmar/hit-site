@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Google Fit 数据怎么导入苹果健康（Apple Health）</title>
+<meta name="description" content="安卓换 iPhone？用 Google Takeout 导出 Google Fit 和 Google Health 的历史数据，再把步数、睡眠、心率和运动记录导入苹果健康。">
+<link rel="canonical" href="https://hit.enalmar.uk/zh-Hans/google-fit-to-apple-health/">
+<!-- i18n:head -->
+<link rel="alternate" hreflang="en" href="https://hit.enalmar.uk/google-fit-to-apple-health/">
+<link rel="alternate" hreflang="de" href="https://hit.enalmar.uk/de/google-fit-to-apple-health/">
+<link rel="alternate" hreflang="es" href="https://hit.enalmar.uk/es/google-fit-to-apple-health/">
+<link rel="alternate" hreflang="fr" href="https://hit.enalmar.uk/fr/google-fit-to-apple-health/">
+<link rel="alternate" hreflang="it" href="https://hit.enalmar.uk/it/google-fit-to-apple-health/">
+<link rel="alternate" hreflang="ja" href="https://hit.enalmar.uk/ja/google-fit-to-apple-health/">
+<link rel="alternate" hreflang="zh-Hans" href="https://hit.enalmar.uk/zh-Hans/google-fit-to-apple-health/">
+<link rel="alternate" hreflang="zh-Hant" href="https://hit.enalmar.uk/zh-Hant/google-fit-to-apple-health/">
+<link rel="alternate" hreflang="x-default" href="https://hit.enalmar.uk/google-fit-to-apple-health/">
+<!-- /i18n:head -->
+<meta property="og:locale" content="zh_CN">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Health Import Tool">
+<meta property="og:url" content="https://hit.enalmar.uk/zh-Hans/google-fit-to-apple-health/">
+<meta property="og:title" content="Google Fit 数据怎么导入苹果健康（Apple Health）">
+<meta property="og:description" content="安卓换 iPhone？用 Google Takeout 导出 Google Fit 和 Google Health 的历史数据，再把步数、睡眠、心率和运动记录导入苹果健康。">
+<meta property="og:image" content="https://hit.enalmar.uk/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Google Fit 数据怎么导入苹果健康（Apple Health）", "description": "安卓换 iPhone？用 Google Takeout 导出 Google Fit 和 Google Health 的历史数据，再把步数、睡眠、心率和运动记录导入苹果健康。", "datePublished": "2026-12-22", "dateModified": "DATE", "mainEntityOfPage": "https://hit.enalmar.uk/zh-Hans/google-fit-to-apple-health/", "image": "https://hit.enalmar.uk/assets/og.png", "author": {"@type": "Organization", "name": "Enalmar", "url": "https://enalmar.uk/"}, "about": {"@type": "SoftwareApplication", "name": "Health Import Tool", "url": "https://hit.enalmar.uk/"}, "inLanguage": "zh-Hans"}</script>
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0E0E11">
+<link rel="icon" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="../" style="color:inherit">
+        <img src="../../assets/icon-1024.png" alt="" width="36" height="36">
+        <span>HIT</span>
+      </a>
+      <nav><a href="../">首页</a><a href="../../privacy/">隐私</a></nav>
+    </div>
+  </div>
+</header>
+
+<section class="prose">
+  <div class="wrap narrow">
+    <p class="eyebrow">指南</p>
+    <h1 style="font-size:clamp(28px,4.4vw,40px);font-weight:700">Google Fit 数据怎么导入苹果健康（Apple Health）</h1>
+    <p class="lead">从安卓手机换到 iPhone 后，Google Fit 的历史数据不会跟着过来。你可以用 Google Takeout 取得一份副本，再导入“健康”。</p>
+<h2>Google Health 可以同步，先看看这个</h2>
+<p>Google 较新的 iPhone 版 Google Health App 可以<a href="https://support.google.com/googlehealth/answer/17037331" rel="noopener">将数据写入“健康”</a>，包括步数、睡眠、心率和锻炼。如果你还在用 Fitbit 或 Pixel Watch，请打开这项功能。Google 的帮助页面没有说明是否也会同步打开之前的数据，所以之后请在“健康”中看看数据最早到什么时候。更早的历史数据请用 Takeout。</p>
+<h2>1. 从 Google Takeout 导出</h2>
+<ol><li>打开 <a href="https://takeout.google.com" rel="noopener">takeout.google.com</a> 并登录。</li><li>点按<strong>取消全选</strong>，然后勾选 <strong>Fit</strong> 和 <strong>Google Health</strong>。</li><li>选择 .zip 和最大文件大小，这样只会得到一个文件。</li><li>准备好后，Google 会通过电子邮件发送链接。将 zip 保存到 iPhone 的“文件”中。</li></ol>
+<h2>2. 导入“健康”</h2>
+<ol><li>打开 <a href="../">Health Import Tool</a>，选择 zip，不要解压。</li><li>看看它找到了什么。可以单独选择某些运动和数据类型。</li><li>选择要导入的内容，导入时保持 App 打开。</li></ol>
+<h2>可以从 Google 导入哪些数据</h2>
+<ul><li>体能训练，包括没有地图的健身房和跑步机训练</li><li>全天心率和静息心率</li><li>睡眠，包括其他 App 保存在 Google Fit 中的夜晚</li><li>步数、距离和活动能量</li><li>血氧和呼吸速率</li><li>体重、身高和饮水量</li></ul>
+<p>静息能量、已爬楼层和最大摄氧量不会从 Google 导入。心率变异性是有意不导入的：Google 用的是 RMSSD，Apple 用的是 SDNN，算法不同。</p>
+<h2>导出文件必须是英文的吗？</h2>
+<p>不必。Google 会把文件夹和文件名翻译成你账户使用的语言，HIT 都能读取。</p>
+<h2>步数会重复计算吗？</h2>
+<p>不会。你的 iPhone 很可能早就在记录步数。如果“健康”在某段时间已有数据，无论来自哪里，都会保持不变，只补上空缺。</p>
+<h2>获取 Health Import Tool</h2>
+<p>前 25 项体能训练和 100 天的健康数据免费。之后一次性支付 ¥68，不是订阅。<a href="https://apps.apple.com/app/id6809584040">从 App Store 下载</a>，或<a href="../">了解使用方法</a>。</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <span>Health Import Tool</span>
+      <span class="spacer"></span>
+      <a href="../">首页</a>
+      <a href="../garmin-to-apple-health/">Garmin 导入苹果健康</a>
+      <a href="../google-fit-to-apple-health/">Google Fit 导入苹果健康</a>
+      <a href="../fitbit-to-apple-health/">Fitbit 导入苹果健康</a>
+      <a href="../strava-to-apple-health/">Strava 导入苹果健康</a>
+      <a href="../import-fit-gpx-tcx-to-apple-health/">FIT、GPX、TCX 导入苹果健康</a>
+      <a href="../../apps-to-import-into-apple-health/">导入类 App 对比</a>
+      <a href="../../privacy/">隐私</a>
+      <a href="../../support/">支持</a>
+    </div>
+    <!-- i18n:langs --><div class="row langs"><a href="../../google-fit-to-apple-health/" lang="en" hreflang="en">English</a><a href="../../de/google-fit-to-apple-health/" lang="de" hreflang="de">Deutsch</a><a href="../../es/google-fit-to-apple-health/" lang="es" hreflang="es">Español</a><a href="../../fr/google-fit-to-apple-health/" lang="fr" hreflang="fr">Français</a><a href="../../it/google-fit-to-apple-health/" lang="it" hreflang="it">Italiano</a><a href="../../ja/google-fit-to-apple-health/" lang="ja" hreflang="ja">日本語</a><span lang="zh-Hans" aria-current="true">简体中文</span><a href="../../zh-Hant/google-fit-to-apple-health/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></div><!-- /i18n:langs -->
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "710e3f47636f4e4eb3c5efab6558cbef"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

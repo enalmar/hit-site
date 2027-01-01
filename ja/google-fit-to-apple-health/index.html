@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Google FitのデータをAppleヘルスケアに移行する方法</title>
+<meta name="description" content="AndroidからiPhoneに機種変更した方へ。Google FitとGoogle Healthの歩数、睡眠、心拍数、ワークアウトをGoogle Takeoutで書き出し、ヘルスケアに移す手順です。">
+<link rel="canonical" href="https://hit.enalmar.uk/ja/google-fit-to-apple-health/">
+<!-- i18n:head -->
+<link rel="alternate" hreflang="en" href="https://hit.enalmar.uk/google-fit-to-apple-health/">
+<link rel="alternate" hreflang="de" href="https://hit.enalmar.uk/de/google-fit-to-apple-health/">
+<link rel="alternate" hreflang="es" href="https://hit.enalmar.uk/es/google-fit-to-apple-health/">
+<link rel="alternate" hreflang="fr" href="https://hit.enalmar.uk/fr/google-fit-to-apple-health/">
+<link rel="alternate" hreflang="it" href="https://hit.enalmar.uk/it/google-fit-to-apple-health/">
+<link rel="alternate" hreflang="ja" href="https://hit.enalmar.uk/ja/google-fit-to-apple-health/">
+<link rel="alternate" hreflang="zh-Hans" href="https://hit.enalmar.uk/zh-Hans/google-fit-to-apple-health/">
+<link rel="alternate" hreflang="zh-Hant" href="https://hit.enalmar.uk/zh-Hant/google-fit-to-apple-health/">
+<link rel="alternate" hreflang="x-default" href="https://hit.enalmar.uk/google-fit-to-apple-health/">
+<!-- /i18n:head -->
+<meta property="og:locale" content="ja_JP">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Health Import Tool">
+<meta property="og:url" content="https://hit.enalmar.uk/ja/google-fit-to-apple-health/">
+<meta property="og:title" content="Google FitのデータをAppleヘルスケアに移行する方法">
+<meta property="og:description" content="AndroidからiPhoneに機種変更した方へ。Google FitとGoogle Healthの歩数、睡眠、心拍数、ワークアウトをGoogle Takeoutで書き出し、ヘルスケアに移す手順です。">
+<meta property="og:image" content="https://hit.enalmar.uk/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Google FitのデータをAppleヘルスケアに移行する方法", "description": "AndroidからiPhoneに機種変更した方へ。Google FitとGoogle Healthの歩数、睡眠、心拍数、ワークアウトをGoogle Takeoutで書き出し、ヘルスケアに移す手順です。", "datePublished": "2026-12-22", "dateModified": "DATE", "mainEntityOfPage": "https://hit.enalmar.uk/ja/google-fit-to-apple-health/", "image": "https://hit.enalmar.uk/assets/og.png", "author": {"@type": "Organization", "name": "Enalmar", "url": "https://enalmar.uk/"}, "about": {"@type": "SoftwareApplication", "name": "Health Import Tool", "url": "https://hit.enalmar.uk/"}, "inLanguage": "ja"}</script>
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0E0E11">
+<link rel="icon" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="../" style="color:inherit">
+        <img src="../../assets/icon-1024.png" alt="" width="36" height="36">
+        <span>HIT</span>
+      </a>
+      <nav><a href="../">ホーム</a><a href="../../privacy/">プライバシー</a></nav>
+    </div>
+  </div>
+</header>
+
+<section class="prose">
+  <div class="wrap narrow">
+    <p class="eyebrow">ガイド</p>
+    <h1 style="font-size:clamp(28px,4.4vw,40px);font-weight:700">Google FitのデータをAppleヘルスケアに移行する方法</h1>
+    <p class="lead">AndroidからiPhoneに乗り換えても、Google Fitの履歴は自動では引き継がれません。Google Takeout（データ エクスポート）でコピーを受け取れば、ヘルスケアに取り込めます。</p>
+<h2>まずはGoogle Healthの同期を確認</h2>
+<p>新しいiPhone用アプリのGoogle Healthは、歩数、睡眠、心拍数、エクササイズなどの<a href="https://support.google.com/googlehealth/answer/17037331" rel="noopener">データをヘルスケアに書き込めます</a>。今もFitbitやPixel Watchを使っているなら、オンにしてください。オンにする前のデータもコピーされるかどうかは、Googleのヘルプには書かれていません。オンにしたあと、ヘルスケアでどこまでさかのぼれるかを確認してください。古い履歴にはTakeoutを使います。</p>
+<h2>1. Google Takeoutで書き出す</h2>
+<ol><li><a href="https://takeout.google.com" rel="noopener">takeout.google.com</a>を開いてサインインします。</li><li><strong>すべての選択を解除</strong>を押してから、<strong>Fit</strong>と<strong>Google Health</strong>にチェックを入れます。</li><li>.zipと最大のファイルサイズを選びます。1つのファイルで届きます。</li><li>準備ができると、Googleからリンクがメールで届きます。ZIPをiPhoneの「ファイル」に保存します。</li></ol>
+<h2>2. ヘルスケアにインポートする</h2>
+<ol><li><a href="../">Health Import Tool</a>を開いて、ZIPを解凍せずに選びます。</li><li>見つかったデータを確認します。スポーツやデータの種類を個別に選べます。</li><li>インポートする内容を選び、終わるまでアプリを開いたままにします。</li></ol>
+<h2>Googleからインポートできるデータ</h2>
+<ul><li>ワークアウト（地図のないジムやトレッドミルも含む）</li><li>終日の心拍数と安静時心拍数</li><li>睡眠（ほかのアプリがGoogle Fitに保存した夜も含む）</li><li>歩数、距離、アクティブエネルギー</li><li>血中酸素と呼吸数</li><li>体重、身長、水分</li></ul>
+<p>安静時消費エネルギー、上った階数、最大酸素摂取量（VO2 max）は、Googleからはインポートされません。心拍変動は、GoogleがRMSSD、AppleがSDNNと測定方法が異なるため、あえて対象外にしています。</p>
+<h2>書き出すデータは英語でなければいけませんか？</h2>
+<p>いいえ。Googleのフォルダ名やファイル名はアカウントの言語で付けられますが、HITはどの言語でも読み込めます。</p>
+<h2>歩数が二重に計上されませんか？</h2>
+<p>いいえ。iPhoneはおそらく、これまでも歩数を記録しています。ヘルスケアにデータがある時間帯は、どのソースのものでもそのままにして、空いている時間帯だけを埋めます。</p>
+<h2>Health Import Toolを入手</h2>
+<p>最初のワークアウト25件とヘルスケアデータ100日分は無料です。その後は1,500円の買い切りで、サブスクリプションではありません。<a href="https://apps.apple.com/app/id6809584040">App Storeからダウンロード</a>するか、<a href="../">使い方を見る</a>。</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <span>Health Import Tool</span>
+      <span class="spacer"></span>
+      <a href="../">ホーム</a>
+      <a href="../garmin-to-apple-health/">GarminからAppleヘルスケアへ</a>
+      <a href="../google-fit-to-apple-health/">Google FitからAppleヘルスケアへ</a>
+      <a href="../fitbit-to-apple-health/">FitbitからAppleヘルスケアへ</a>
+      <a href="../strava-to-apple-health/">StravaからAppleヘルスケアへ</a>
+      <a href="../import-fit-gpx-tcx-to-apple-health/">FIT・GPX・TCXをAppleヘルスケアへ</a>
+      <a href="../../apps-to-import-into-apple-health/">インポートアプリの比較</a>
+      <a href="../../privacy/">プライバシー</a>
+      <a href="../../support/">サポート</a>
+    </div>
+    <!-- i18n:langs --><div class="row langs"><a href="../../google-fit-to-apple-health/" lang="en" hreflang="en">English</a><a href="../../de/google-fit-to-apple-health/" lang="de" hreflang="de">Deutsch</a><a href="../../es/google-fit-to-apple-health/" lang="es" hreflang="es">Español</a><a href="../../fr/google-fit-to-apple-health/" lang="fr" hreflang="fr">Français</a><a href="../../it/google-fit-to-apple-health/" lang="it" hreflang="it">Italiano</a><span lang="ja" aria-current="true">日本語</span><a href="../../zh-Hans/google-fit-to-apple-health/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../../zh-Hant/google-fit-to-apple-health/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></div><!-- /i18n:langs -->
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "710e3f47636f4e4eb3c5efab6558cbef"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

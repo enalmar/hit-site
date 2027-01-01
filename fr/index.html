@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Garmin, Google Fit, Fitbit, Strava vers Apple Health | HIT</title>
+<meta name="description" content="Transférez entraînements, sommeil, cardio, pas et poids de Garmin, Google Fit, Fitbit ou Strava vers l’app Santé. Sans doublon, sans compte, sans serveur.">
+<link rel="canonical" href="https://hit.enalmar.uk/fr/">
+<!-- i18n:head -->
+<link rel="alternate" hreflang="en" href="https://hit.enalmar.uk/">
+<link rel="alternate" hreflang="de" href="https://hit.enalmar.uk/de/">
+<link rel="alternate" hreflang="es" href="https://hit.enalmar.uk/es/">
+<link rel="alternate" hreflang="fr" href="https://hit.enalmar.uk/fr/">
+<link rel="alternate" hreflang="it" href="https://hit.enalmar.uk/it/">
+<link rel="alternate" hreflang="ja" href="https://hit.enalmar.uk/ja/">
+<link rel="alternate" hreflang="zh-Hans" href="https://hit.enalmar.uk/zh-Hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://hit.enalmar.uk/zh-Hant/">
+<link rel="alternate" hreflang="x-default" href="https://hit.enalmar.uk/">
+<!-- /i18n:head -->
+<meta name="apple-itunes-app" content="app-id=6809584040">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hit.enalmar.uk/fr/">
+<meta property="og:title" content="Health Import Tool : transférez vos données de santé vers Apple Health">
+<meta property="og:description" content="Transférez entraînements, sommeil, cardio, pas et poids de Garmin, Google Fit, Fitbit ou Strava vers l’app Santé. Sans doublon, sans compte, sans serveur.">
+<meta property="og:image" content="https://hit.enalmar.uk/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hit.enalmar.uk/assets/og.png">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0E0E11">
+<link rel="icon" href="../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Health Import Tool", "applicationCategory": "HealthApplication", "operatingSystem": "iOS 18.0 or later", "description": "Lit un export de Garmin, Google Fit, Google Health (Fitbit), Strava ou Health Export Tool, ou tout zip de fichiers FIT, GPX et TCX, et ajoute les entraînements et les données de santé qui manquent dans Apple Health (l’app Santé).", "softwareVersion": "3.0.1", "featureList": ["Importer l’historique Garmin dans Apple Health", "Importer les données Google Fit et Fitbit depuis Google Takeout", "Importer un export groupé Strava", "Importer des fichiers FIT, GPX et TCX", "Choisir les sports et les types de données de santé à importer", "Aucun doublon"], "url": "https://hit.enalmar.uk/fr/", "installUrl": "https://apps.apple.com/app/id6809584040", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": "Téléchargement gratuit. Les 25 premiers entraînements et 100 jours de données de santé sont gratuits ; un achat intégré unique de 9,99 € supprime la limite."}, "image": "https://hit.enalmar.uk/assets/og.png", "publisher": {"@type": "Organization", "name": "Enalmar", "url": "https://enalmar.uk/"}, "inLanguage": "fr"}</script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="./">
+        <img src="../assets/icon-1024.png" alt="" width="32" height="32">
+        <span>HIT</span>
+      </a>
+      <nav>
+        <a href="#how">Comment ça marche</a>
+        <a href="#export">Récupérer vos données</a>
+        <a href="#price">Prix</a>
+        <a href="../privacy/">Confidentialité</a>
+      </nav>
+      <a class="store-mini" href="https://apps.apple.com/app/id6809584040">
+        <img src="../assets/brands/app-store-badge.svg" alt="Télécharger dans l’App Store" width="120" height="40"></a>
+    </div>
+  </div>
+</header>
+
+<!-- ─────────────────────────────  Hero  ───────────────────────────────── -->
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy fade">
+        <h1>Transférez vos données de santé vers Apple&nbsp;Health.</h1>
+        <p class="lede">Exportez un zip depuis Garmin, Google, Fitbit ou Strava et ouvrez-le dans HIT. HIT vous montre ce qu’il contient, puis ajoute les entraînements et les données de santé qui manquent dans l’app Santé.</p>
+        <div class="cta-row">
+          <a class="store" href="https://apps.apple.com/app/id6809584040">
+            <img src="../assets/brands/app-store-badge.svg" alt="Télécharger dans l’App Store" width="162" height="54"></a>
+          <p class="price-line">25 entraînements et 100 jours de données de santé gratuits.<br>Ensuite, 9,99 € une seule fois. Pas d’abonnement.</p>
+        </div>
+      </div>
+
+      <div class="hero-devices fade" data-delay="1">
+        <figure class="device back">
+          <div class="screen"><img decoding="async" src="../screenshots/fr/choice.webp" width="1020" height="2216"
+               alt="Health Import Tool après la lecture d’un export Garmin : choix entre entraînements, données de santé ou les deux, et liste des sports à importer."></div>
+        </figure>
+        <figure class="device front">
+          <div class="screen"><img decoding="async" fetchpriority="high" src="../screenshots/fr/home-dark.webp" width="1020" height="2216"
+               alt="Le premier écran de Health Import Tool, avec un export Garmin prêt à importer."></div>
+        </figure>
+      </div>
+    </div>
+
+    <div class="sources fade" data-delay="2">
+      <p>Lit les exports de</p>
+      <ul class="logo-row" role="list">
+        <li><svg class="logo strava" viewBox="0 0 17.074 24" role="img" aria-label="Strava"><use href="../assets/brands/logos.svg#strava"/></svg></li>
+        <li><svg class="logo garmin" viewBox="0 0 24 6.508" role="img" aria-label="Garmin"><use href="../assets/brands/logos.svg#garmin"/></svg></li>
+        <li class="google"><svg class="logo googlefit" viewBox="0 1.8 24 20.4" aria-hidden="true"><use href="../assets/brands/logos.svg#googlefit"/></svg><span>Google Fit et Fitbit</span></li>
+        <li><img class="logo wahoo" src="../assets/brands/wahoo.png" alt="Wahoo" width="200" height="49"></li>
+        <li><img class="logo coros" src="../assets/brands/coros.png" alt="COROS" width="320" height="81"></li>
+        <li><svg class="logo suunto" viewBox="0 0 1841.422 593.069" role="img" aria-label="Suunto"><use href="../assets/brands/logos.svg#suunto"/></svg></li>
+        <li><svg class="logo polar" viewBox="0 0 724.862 119.969" role="img" aria-label="Polar"><use href="../assets/brands/logos.svg#polar"/></svg></li>
+        <li><svg class="logo zwift" viewBox="0 0 20.4 18.4" role="img" aria-label="Zwift"><use href="../assets/brands/logos.svg#zwift"/></svg></li>
+        <li class="files">et tout fichier FIT, GPX ou TCX</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ─────────────────────────────  The flow  ─────────────────────────────
+     A real sequence, so it is numbered. The track behind the numbers fills
+     once, left to right, when the row is reached: the page's one moment. -->
+<section id="how" class="flow-section">
+  <div class="wrap wide">
+    <h2 class="reveal">De votre ancienne app à Apple Health, en quatre étapes.</h2>
+    <p class="intro reveal" data-delay="1">La première étape est la plus longue : Garmin et Strava peuvent mettre quelques heures à vous envoyer votre export.</p>
+
+    <ol class="flow reveal" role="list">
+      <li class="stage">
+        <div class="visual">
+          <div class="browser" role="img" aria-label="Une fenêtre de navigateur : demandez l’archive à Strava ou Garmin, ou rassemblez des fichiers FIT, GPX et TCX, et export_556007.zip, 133 Mo, se télécharge.">
+            <div class="browser-bar"><i></i><i></i><i></i><span>Téléchargez vos données</span></div>
+            <div class="browser-body">
+              <div class="src"><span class="tile strava-tile"><svg viewBox="0 0 17.074 24"><use href="../assets/brands/logos.svg#strava"/></svg></span>
+                <span class="src-text"><b>Strava</b>Demandez votre archive</span></div>
+              <div class="src"><span class="tile garmin-tile"><svg viewBox="0 0 24 6.508"><use href="../assets/brands/logos.svg#garmin"/></svg></span>
+                <span class="src-text"><b>Garmin</b>Exportez vos données</span></div>
+              <div class="src"><span class="tile google-tile"><svg viewBox="0 1.8 24 20.4"><use href="../assets/brands/logos.svg#googlefit"/></svg></span>
+                <span class="src-text"><b>Google</b>Takeout : Fit, Fitbit</span></div>
+              <div class="src"><span class="tile file-tile">FIT</span>
+                <span class="src-text"><b>Autres</b>Fichiers FIT, GPX ou TCX</span></div>
+              <div class="download">
+                <span class="zip"></span>
+                <span class="dl-name">export_556007.zip<small>133 Mo · terminé</small></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="stage-text">
+          <span class="n">1</span>
+          <h3>Téléchargez votre archive</h3>
+          <p>Demandez vos données à Garmin, Google ou Strava dans un navigateur : vous recevez par e-mail un seul zip qui contient tout. Pour Wahoo, COROS, Suunto, Polar ou Zwift, mettez dans un zip les fichiers FIT, GPX ou TCX que vous exportez.</p>
+        </div>
+      </li>
+
+      <li class="stage">
+        <div class="visual">
+          <figure class="device sm">
+            <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/files-zip.jpg" width="1020" height="2216"
+                 alt="L’app Fichiers sur iPhone, avec export_556007.zip enregistré dans le dossier HIT."></div>
+          </figure>
+        </div>
+        <div class="stage-text">
+          <span class="n">2</span>
+          <h3>Mettez le zip sur votre iPhone</h3>
+          <p>Ouvrez l’e-mail sur votre iPhone et enregistrez le zip dans Fichiers, ou envoyez-le par AirDrop depuis votre Mac. Ne le décompressez pas.</p>
+        </div>
+      </li>
+
+      <li class="stage">
+        <div class="visual">
+          <figure class="device sm">
+            <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/fr/choice.webp" width="1020" height="2216"
+                 alt="Health Import Tool après la lecture d’un export Garmin : choix entre entraînements, données de santé ou les deux, et liste des sports à importer."></div>
+          </figure>
+        </div>
+        <div class="stage-text">
+          <span class="n">3</span>
+          <h3>Importez-le avec HIT</h3>
+          <p>Choisissez le zip. HIT liste vos entraînements par sport et vos données de santé par type. Sélectionnez ce que vous voulez. Rien n’est écrit avant.</p>
+        </div>
+      </li>
+
+      <li class="stage">
+        <div class="visual">
+          <figure class="device sm">
+            <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/fitness-workout.jpg" width="1020" height="2216"
+                 alt="L’app Forme affichant une sortie Zwift importée, avec sa fréquence cardiaque et son itinéraire."></div>
+          </figure>
+        </div>
+        <div class="stage-text">
+          <span class="n">4</span>
+          <h3>Tout est dans Apple Health</h3>
+          <p>Les entraînements arrivent avec leur itinéraire et leur fréquence cardiaque. Le sommeil, la fréquence cardiaque, les pas et le poids se rangent dans Santé aux mêmes endroits que les données de votre montre.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ─────────────────────────────  What comes across  ─────────────────── -->
+<section id="carry" class="carry-section">
+  <div class="wrap">
+    <h2 class="reveal">Vos entraînements, et vos données de santé aussi.</h2>
+    <p class="intro reveal" data-delay="1">Le sommeil, la fréquence cardiaque, les pas et le poids se rangent dans l’app Santé aux mêmes endroits que les données d’une Apple Watch.</p>
+
+    <div class="carry reveal" data-delay="2">
+      <table>
+        <caption class="sr">Ce que HIT importe dans Apple Health selon le type d’export</caption>
+        <thead>
+          <tr><td></td>
+            <th scope="col"><svg class="col-logo garmin" viewBox="0 0 24 6.508" role="img" aria-label="Garmin Connect"><use href="../assets/brands/logos.svg#garmin"/></svg></th>
+            <th scope="col"><span class="col-mark"><svg viewBox="0 1.8 24 20.4" aria-hidden="true"><use href="../assets/brands/logos.svg#googlefit"/></svg>Google</span><small>Google Fit et Fitbit</small></th>
+            <th scope="col"><span class="col-mark het">HET</span><small>Sauvegarde Apple Health</small></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Entraînements, itinéraires et fréquence cardiaque</th><td><span class="yes" aria-label="Importé">●</span></td><td><span class="yes" aria-label="Importé">●</span></td><td><span class="yes" aria-label="Importé">●</span></td></tr>
+          <tr><th scope="row">Fréquence cardiaque toute la journée</th><td><span class="yes" aria-label="Importé">●</span></td><td><span class="yes" aria-label="Importé">●</span></td><td><span class="yes" aria-label="Importé">●</span></td></tr>
+          <tr><th scope="row">Fréquence cardiaque au repos</th><td><span class="yes" aria-label="Importé">●</span></td><td><span class="yes" aria-label="Importé">●</span></td><td><span class="yes" aria-label="Importé">●</span></td></tr>
+          <tr><th scope="row">Phases de sommeil</th><td><span class="yes" aria-label="Importé">●</span></td><td><span class="yes" aria-label="Importé">●</span></td><td><span class="yes" aria-label="Importé">●</span></td></tr>
+          <tr><th scope="row">Pas et distance</th><td><span class="yes" aria-label="Importé">●</span></td><td><span class="yes" aria-label="Importé">●</span></td><td><span class="yes" aria-label="Importé">●</span></td></tr>
+          <tr><th scope="row">Énergie active</th><td><span class="yes" aria-label="Importé">●</span></td><td><span class="yes" aria-label="Importé">●</span></td><td><span class="yes" aria-label="Importé">●</span></td></tr>
+          <tr><th scope="row">Énergie au repos</th><td><span class="yes" aria-label="Importé">●</span></td><td><span class="no" aria-label="Absent de cet export">–</span></td><td><span class="yes" aria-label="Importé">●</span></td></tr>
+          <tr><th scope="row">Étages gravis</th><td><span class="yes" aria-label="Importé">●</span></td><td><span class="no" aria-label="Absent de cet export">–</span></td><td><span class="yes" aria-label="Importé">●</span></td></tr>
+          <tr><th scope="row">Oxygène sanguin</th><td><span class="yes" aria-label="Importé">●</span></td><td><span class="yes" aria-label="Importé">●</span></td><td><span class="yes" aria-label="Importé">●</span></td></tr>
+          <tr><th scope="row">Fréquence respiratoire</th><td><span class="yes" aria-label="Importé">●</span></td><td><span class="yes" aria-label="Importé">●</span></td><td><span class="yes" aria-label="Importé">●</span></td></tr>
+          <tr><th scope="row">VO2 max</th><td><span class="part">Course à pied</span></td><td><span class="no" aria-label="Absent de cet export">–</span></td><td><span class="yes" aria-label="Importé">●</span></td></tr>
+          <tr><th scope="row">Poids, IMC et masse grasse</th><td><span class="yes" aria-label="Importé">●</span></td><td><span class="part">Poids</span></td><td><span class="yes" aria-label="Importé">●</span></td></tr>
+          <tr><th scope="row">Eau</th><td><span class="yes" aria-label="Importé">●</span></td><td><span class="yes" aria-label="Importé">●</span></td><td><span class="no" aria-label="Absent de cet export">–</span></td></tr>
+          <tr><th scope="row">Tout ce que Santé conserve d’autre<small>mesures de marche et de course, niveaux sonores, suivi du cycle…</small></th><td><span class="no" aria-label="Absent de cet export">–</span></td><td><span class="no" aria-label="Absent de cet export">–</span></td><td><span class="yes" aria-label="Importé">●</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="behind-row">
+    <figure class="device sm reveal">
+      <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/fr/health.webp" width="1020" height="2216"
+           alt="Les données de santé d’un export Garmin : fréquence respiratoire, fréquence cardiaque, oxygène sanguin, distance, pas et énergie active, chacune avec une case à cocher."></div>
+    </figure>
+    <div class="behind reveal">
+      <h3>Ce qui n’est pas importé</h3>
+      <ul role="list">
+        <li><b>Body Battery, stress, charge d’entraînement, préparation à l’entraînement.</b> Ce sont des scores propres à Garmin et à Google. Santé n’a pas de place pour eux.</li>
+        <li><b>Variabilité de la fréquence cardiaque.</b> Garmin et Google la mesurent d’une façon (RMSSD), Santé d’une autre (SDNN). Copier ces chiffres reviendrait à leur donner un faux nom.</li>
+        <li><b>Minutes d’exercice, heures debout, température du poignet.</b> Apple les calcule lui-même et ne laisse aucune app en ajouter.</li>
+      </ul>
+      <p>Avant d’écrire quoi que ce soit, HIT indique lesquelles de ces données figurent dans votre export.</p>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────────────  A closer look  ──────────────────────── -->
+<section class="closer">
+  <div class="wrap">
+    <h2 class="reveal">Ce qui se passe dans HIT.</h2>
+
+    <!-- On a wide screen with scripting on, one phone stays put while the
+         words scroll past it, and its screen follows the words. Without the
+         script, or on a phone, each step keeps its own framed capture. -->
+    <div class="story">
+    <div class="story-steps">
+
+    <div class="band reveal">
+      <figure class="device">
+        <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/fr/home.webp" width="1020" height="2216"
+             alt="Le premier écran de Health Import Tool, avec un export Garmin prêt à importer."></div>
+      </figure>
+      <div class="band-text">
+        <h3>Ouvrez le zip tel quel</h3>
+        <p>Choisissez-le dans Fichiers ou envoyez-le sur votre iPhone par AirDrop. Rien à décompresser, à renommer ni à trier. Les exports dans toutes les langues fonctionnent.</p>
+      </div>
+    </div>
+
+    <div class="band flip reveal">
+      <figure class="device">
+        <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/fr/choice.webp" width="1020" height="2216"
+             alt="Choix entre entraînements et données de santé, entraînements seulement ou données de santé seulement, au-dessus d’une liste de sports à cocher."></div>
+      </figure>
+      <div class="band-text">
+        <h3>Choisissez quoi importer</h3>
+        <p>Les entraînements, les données de santé ou les deux. Décochez les sports dont vous ne voulez pas.</p>
+      </div>
+    </div>
+
+    <div class="band reveal">
+      <figure class="device">
+        <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/fr/health.webp" width="1020" height="2216"
+             alt="Les données de santé trouvées dans un export Garmin, par type, avec des cases à cocher."></div>
+      </figure>
+      <div class="band-text">
+        <h3>Sélectionnez les types de données de santé</h3>
+        <p>HIT affiche le nombre d’enregistrements de chaque type et les dates couvertes. Il liste aussi ce que Santé ne peut pas stocker.</p>
+      </div>
+    </div>
+
+    <div class="band flip reveal">
+      <figure class="device">
+        <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/fr/import.webp" width="1020" height="2216"
+             alt="Un import en cours, avec le nombre d’entraînements écrits et le temps restant."></div>
+      </figure>
+      <div class="band-text">
+        <h3>Voyez combien de temps il reste</h3>
+        <p>HIT affiche le temps restant. Gardez-le ouvert pendant l’import, car iOS le met en pause si vous changez d’app. HIT peut le reprendre plus tard.</p>
+      </div>
+    </div>
+
+    <div class="band reveal">
+      <figure class="device">
+        <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/fr/rerun.webp" width="1020" height="2216"
+             alt="Le même export ouvert une seconde fois : 0 activité à écrire, 1 082 déjà dans Santé."></div>
+      </figure>
+      <div class="band-text">
+        <h3>Recommencez : rien n’est ajouté</h3>
+        <p>À la fin, vous obtenez un résumé par sport et par type de données. Rouvrez le même zip : HIT constate que tout est déjà dans Santé.</p>
+      </div>
+    </div>
+    </div>
+    <div class="story-stage" aria-hidden="true">
+      <figure class="device">
+        <div class="screen"><img alt="" width="1020" height="2216"><img alt="" width="1020" height="2216"></div>
+      </figure>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────────────  Duplicates  ─────────────────────────── -->
+<section class="dupes">
+  <div class="wrap">
+    <div class="split">
+      <div class="split-lead">
+        <h2 class="reveal">Aucun doublon.</h2>
+        <p class="intro reveal" data-delay="1">HIT compare chaque entraînement et chaque enregistrement à Santé avant d’écrire quoi que ce soit.</p>
+        <p class="claim reveal" data-delay="2">Importez deux fois le même zip : la seconde fois, rien n’est ajouté.</p>
+      </div>
+      <dl class="cases reveal" data-delay="1">
+        <div>
+          <dt>Déjà dans Santé, quelle que soit la source</dt>
+          <dd>Reconnu et laissé tel quel. Un entraînement enregistré par votre montre ne change pas.</dd>
+        </div>
+        <div>
+          <dt>Déjà importé, mais le fichier est plus complet</dt>
+          <dd>Remplacé par la version plus complète. La nouvelle est enregistrée avant la suppression de l’ancienne : une interruption ne peut donc jamais faire perdre l’entraînement.</dd>
+        </div>
+        <div>
+          <dt>Dans Santé via une autre app</dt>
+          <dd>HIT peut ajouter la fréquence cardiaque, la cadence et la puissance manquantes. Il vous demande d’abord.</dd>
+        </div>
+        <div>
+          <dt>Jamais de seconde copie</dt>
+          <dd>Rien de ce que Santé contient déjà n’est écrit deux fois. Pour cela, HIT doit être autorisé à lire vos entraînements : il ne peut ignorer que ce qu’il voit.</dd>
+        </div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────────────  Honest limits  ──────────────────────── -->
+<section class="limits-section">
+  <div class="wrap">
+    <h2 class="reveal">Ce que HIT ne fait pas, et pourquoi.</h2>
+    <p class="intro reveal" data-delay="1">Ce sont les règles d’Apple : aucune app ne peut les contourner.</p>
+    <ul class="limits reveal" data-delay="2" role="list">
+      <li><h3>Remplacer un entraînement écrit par une autre app</h3>
+        <p>Apple ne permet à une app de supprimer que les données qu’elle a elle-même enregistrées. HIT ne peut donc jamais remplacer un entraînement de votre montre ou de l’app Strava, seulement le compléter.</p></li>
+      <li><h3>Toucher à votre anneau Bouger</h3>
+        <p>Santé additionne l’énergie et la distance de toutes les sources. Ajouter les chiffres de votre export à un entraînement d’une autre app les compterait deux fois : HIT ne le fait donc pas. La fréquence cardiaque, la cadence et la puissance ne sont pas additionnées et peuvent être ajoutées sans risque.</p></li>
+      <li><h3>Importer ce qui n’est pas un entraînement</h3>
+        <p>Un export Strava contient aussi vos itinéraires enregistrés. Ils ont des coordonnées mais pas d’horaires : HIT les reconnaît et les laisse de côté.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ─────────────────────────────  Export guides  ──────────────────────── -->
+<section id="export">
+  <div class="wrap">
+    <h2 class="reveal">Il vous faut d’abord le zip.</h2>
+    <p class="intro reveal" data-delay="1">Les exports sont gratuits. Ils arrivent par e-mail, parfois au bout de quelques heures.</p>
+
+    <div class="guides">
+      <article class="guide reveal">
+        <h3><span class="tile strava-tile"><svg viewBox="0 0 17.074 24" aria-hidden="true"><use href="../assets/brands/logos.svg#strava"/></svg></span>
+          Exporter depuis Strava</h3>
+        <ol>
+          <li>Ouvrez <strong>strava.com</strong> dans un navigateur et connectez-vous. L’app mobile ne le permet pas.</li>
+          <li>Allez dans <strong>Paramètres &rsaquo; Mon compte</strong>.</li>
+          <li>Sous <strong>Télécharger votre compte</strong>, cliquez sur Démarrer, puis sur <strong>Demander le téléchargement</strong>. Vous demandez seulement une copie : rien n’est supprimé.</li>
+          <li>Strava vous envoie un zip par e-mail, généralement en quelques heures. Un long historique prend plus de temps.</li>
+          <li>Ouvrez l’e-mail sur votre iPhone, touchez le lien et choisissez <strong>Enregistrer dans Fichiers</strong>. Ne décompressez pas le zip.</li>
+        </ol>
+        <p class="note">Guide complet : <a href="strava-to-apple-health/">de Strava à Apple Health</a>.</p>
+        <a class="cta" href="https://support.strava.com/en-us/articles/15401919-exporting-your-data-and-bulk-export"
+           rel="noopener">Les instructions de Strava &rsaquo;</a>
+      </article>
+
+      <article class="guide reveal" data-delay="1">
+        <h3><span class="tile garmin-tile"><svg viewBox="0 0 24 6.508" aria-hidden="true"><use href="../assets/brands/logos.svg#garmin"/></svg></span>
+          Exporter depuis Garmin</h3>
+        <ol>
+          <li>Ouvrez <strong>garmin.com</strong> dans un navigateur et connectez-vous.</li>
+          <li>Allez dans <strong>Gestion du compte &rsaquo; Exporter vos données</strong>.</li>
+          <li>Demandez vos données. Garmin vous envoie un lien par e-mail quand elles sont prêtes.</li>
+          <li>Téléchargez le zip, puis enregistrez-le dans <strong>Fichiers</strong> sur votre iPhone.</li>
+          <li>Donnez le zip entier à HIT. Il contient plusieurs dossiers, et HIT y trouve tout seul les fichiers d’entraînement.</li>
+        </ol>
+        <p class="note">Le zip contient aussi votre sommeil, votre fréquence cardiaque toute la journée, vos pas et votre poids. Guide complet : <a href="garmin-to-apple-health/">de Garmin à Apple Health</a>.</p>
+        <a class="cta" href="https://www.garmin.com/en-US/account/datamanagement/exportdata/"
+           rel="noopener">La page d’export de Garmin &rsaquo;</a>
+      </article>
+
+      <article class="guide reveal" data-delay="2">
+        <h3><span class="tile google-tile"><svg viewBox="0 1.8 24 20.4" aria-hidden="true"><use href="../assets/brands/logos.svg#googlefit"/></svg></span>
+          Exporter depuis Google</h3>
+        <ol>
+          <li>Ouvrez <strong>takeout.google.com</strong> dans un navigateur et connectez-vous.</li>
+          <li>Appuyez sur <strong>Tout désélectionner</strong>, puis cochez <strong>Fit</strong> et <strong>Google Health</strong> (données Fitbit).</li>
+          <li>Choisissez <strong>.zip</strong> et la plus grande taille de fichier, pour recevoir un seul zip et non plusieurs.</li>
+          <li>Google envoie un lien par e-mail quand c’est prêt. Enregistrez le zip dans <strong>Fichiers</strong>.</li>
+        </ol>
+        <p class="note">Les pas, la distance, la fréquence cardiaque, le sommeil, l’oxygène sanguin, le poids et les entraînements sont tous importés, y compris les séances en salle sans carte. L’export peut être dans n’importe quelle langue.</p>
+        <a class="cta" href="https://takeout.google.com" rel="noopener">Google Takeout &rsaquo;</a>
+      </article>
+
+      <article class="guide reveal" data-delay="3">
+        <h3><span class="tile file-tile">FIT</span> Autres apps et montres</h3>
+        <ol>
+          <li>Exportez les fichiers <code>.fit</code>, <code>.gpx</code> ou <code>.tcx</code> de votre app ou de votre montre. Wahoo, COROS, Suunto, Polar et Zwift proposent tous au moins un de ces formats.</li>
+          <li>Mettez-les dans un zip, avec ou sans dossiers.</li>
+          <li>Enregistrez-le dans Fichiers et ouvrez-le dans HIT.</li>
+        </ol>
+        <p class="note">Si aucun tableau ne décrit les fichiers, HIT lit le sport, la distance et les horaires dans les fichiers eux-mêmes.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────────────  Privacy + price  ────────────────────── -->
+<section class="pair">
+  <div class="wrap">
+    <div class="pair-grid">
+      <div class="panel reveal">
+        <h2>Rien ne quitte votre iPhone.</h2>
+        <p class="intro">Ni compte, ni serveur. HIT lit votre fichier et écrit dans Santé, sur votre iPhone. Il n’utilise le réseau que pour l’achat unique, auprès de l’App Store.</p>
+        <dl class="facts">
+          <div><dt>0</dt><dd>compte à créer</dd></div>
+          <div><dt>0</dt><dd>outil d’analyse ou traceur</dd></div>
+          <div><dt>0</dt><dd>octet de vos données envoyé où que ce soit</dd></div>
+        </dl>
+        <p class="more"><a href="../privacy/">Lire la politique de confidentialité &rsaquo;</a></p>
+      </div>
+
+      <div class="panel price reveal" data-delay="1" id="price">
+        <h2>9,99 €, une seule fois.</h2>
+        <p class="intro">Les <strong>25 premiers entraînements</strong> et <strong>100 jours de données de santé</strong> importés sont gratuits : de quoi essayer HIT avec votre propre export avant de vous décider. Ensuite, un paiement unique supprime la limite pour de bon.</p>
+        <ul class="plain" role="list">
+          <li>Seul ce qui est ajouté à Santé compte dans la limite gratuite. Les doublons ignorés, les entraînements complétés et les échecs ne comptent pas.</li>
+          <li>Si un import atteint la limite, il s’arrête proprement et retient où il en était. Après l’achat, il reprend exactement là.</li>
+          <li>Un seul paiement, sur votre compte Apple, pour tous les appareils connectés à ce compte. Aucun renouvellement, rien à résilier.</li>
+        </ul>
+        <a class="store" href="https://apps.apple.com/app/id6809584040">
+          <img src="../assets/brands/app-store-badge.svg" alt="Télécharger dans l’App Store" width="150" height="50"></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────────────  FAQ  ────────────────────────────────── -->
+<section>
+  <div class="wrap narrow">
+    <h2 class="reveal faq-title">Avant de commencer</h2>
+
+    <details class="faq reveal"><summary>Puis-je importer mes données Fitbit dans Apple Health ?</summary>
+      <p>Oui. Les données Fitbit font désormais partie de Google Takeout, sous Google Health. Exportez-les depuis Takeout et ouvrez le zip dans HIT. Le <a href="fitbit-to-apple-health/">guide Fitbit</a> détaille les étapes.</p></details>
+
+    <details class="faq reveal"><summary>Mon export n’est pas en anglais. Est-ce un problème ?</summary>
+      <p>Non. HIT lit les exports Google, Garmin et Strava dans toutes les langues.</p></details>
+
+    <details class="faq reveal"><summary>Combien d’entraînements HIT peut-il importer ?</summary>
+      <p>Il n’y a pas de limite fixe. Nous le testons avec un export de plus de 1 000 entraînements.</p></details>
+
+    <details class="faq reveal"><summary>Puis-je importer seulement mes entraînements, ou seulement mes données de santé ?</summary>
+      <p>Oui. HIT montre ce que contient le zip, puis vous choisissez les entraînements, les données de santé ou les deux. Vous pouvez aussi sélectionner les sports et les types de données un par un.</p></details>
+
+    <details class="faq reveal"><summary>Mes pas seront-ils comptés deux fois ?</summary>
+      <p>Non. Votre iPhone compte sans doute vos pas depuis longtemps. Si Santé a déjà des pas, de l’énergie, une distance ou du sommeil pour une période, quelle qu’en soit la source, HIT n’y touche pas et ne comble que les trous. Rien n’est compté deux fois.</p></details>
+
+    <details class="faq reveal"><summary>Pourquoi la variabilité de ma fréquence cardiaque n’est-elle pas importée ?</summary>
+      <p>Garmin et Google mesurent la RMSSD ; Santé enregistre la SDNN, une mesure différente. Copier les chiffres les ferait apparaître sous un faux nom. HIT les laisse donc de côté et vous le signale.</p></details>
+
+    <details class="faq reveal"><summary>Puis-je passer à un nouveau compte Apple ?</summary>
+      <p>Oui. Faites une sauvegarde avec <a href="https://het.enalmar.uk/">Health Export Tool</a> sur l’ancien compte, puis importez-la avec HIT sur le nouveau. Si vous la restaurez sur le compte d’origine, rien n’est écrit, car tout y est déjà.</p></details>
+
+    <details class="faq reveal"><summary>Que se passe-t-il si j’importe deux fois le même export ?</summary>
+      <p>Rien n’est ajouté. HIT retrouve chaque entraînement et chaque enregistrement déjà dans Santé et l’ignore.</p></details>
+
+    <details class="faq reveal"><summary>Et si l’import est interrompu ?</summary>
+      <p>HIT propose de reprendre là où il s’est arrêté. Rien n’est écrit deux fois.</p></details>
+
+    <details class="faq reveal"><summary>HIT va-t-il fausser mon anneau Bouger ou mes autres anneaux Activité ?</summary>
+      <p>Non. Santé additionne l’énergie et la distance de toutes les sources : HIT ne les ajoute donc jamais à un entraînement d’une autre app. Les entraînements qu’il crée lui-même ont leurs propres chiffres, comme il se doit.</p></details>
+
+    <details class="faq reveal"><summary>HIT indique que Santé ne partage que les 30 derniers jours. Que faire ?</summary>
+      <p>Ouvrez <strong>Réglages &rsaquo; Apps &rsaquo; Santé &rsaquo; Accès aux données et appareils &rsaquo; HIT</strong> et partagez toutes les données enregistrées. HIT doit voir vos anciens entraînements pour ne pas les ajouter deux fois.</p></details>
+
+    <details class="faq reveal"><summary>Faut-il d’abord décompresser le fichier ?</summary>
+      <p>Non, surtout pas. Ouvrez le zip dans HIT tel que vous l’avez reçu.</p></details>
+
+    <details class="faq reveal"><summary>Est-ce que ça marche avec une Apple Watch ?</summary>
+      <p>Il n’y a pas d’app pour la montre. HIT écrit dans Santé sur votre iPhone, là où se trouvent déjà les entraînements de votre montre. Tout est donc réuni au même endroit.</p></details>
+
+    <details class="faq reveal"><summary>Puis-je être remboursé ?</summary>
+      <p>Les achats passent par Apple, les remboursements aussi. La demande se fait sur <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>. Les imports gratuits sont là pour que vous puissiez d’abord essayer l’app avec vos propres données.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <span>Health Import Tool</span>
+      <span class="spacer"></span>
+      <a href="../privacy/">Confidentialité</a>
+      <a href="../support/">Assistance</a>
+      <a href="garmin-to-apple-health/">De Garmin à Apple Health</a>
+      <a href="google-fit-to-apple-health/">De Google Fit à Apple Health</a>
+      <a href="fitbit-to-apple-health/">De Fitbit à Apple Health</a>
+      <a href="strava-to-apple-health/">De Strava à Apple Health</a>
+      <a href="import-fit-gpx-tcx-to-apple-health/">Fichiers FIT, GPX et TCX vers Apple Health</a>
+      <a href="../apps-to-import-into-apple-health/">Comparatif des apps d’import</a>
+      <a href="https://het.enalmar.uk/">Exporter Apple Health</a>
+      <a href="https://enalmar.uk/">Autres apps de en·al·mar</a>
+      <a href="#export">Récupérer vos données</a>
+    </div>
+    <!-- i18n:langs --><div class="row langs"><a href="../" lang="en" hreflang="en">English</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../es/" lang="es" hreflang="es">Español</a><span lang="fr" aria-current="true">Français</span><a href="../it/" lang="it" hreflang="it">Italiano</a><a href="../ja/" lang="ja" hreflang="ja">日本語</a><a href="../zh-Hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../zh-Hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></div><!-- /i18n:langs -->
+    <p class="legal">Apple, Apple Health, Apple Watch et App Store sont des marques d’Apple Inc. Strava, Garmin, Google, Google Fit, Fitbit, Wahoo, COROS, Suunto, Polar et Zwift sont des marques de leurs propriétaires respectifs. Cette app n’est ni affiliée à ces sociétés ni approuvée par elles.</p>
+  </div>
+</footer>
+
+<script>
+// Sections lift into place as they are reached. Everything here is decoration:
+// the page is complete and readable with scripting off, and the observer is
+// skipped entirely for anyone who has asked for reduced motion.
+(function () {
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (calm.matches || !('IntersectionObserver' in window)) return;
+
+  // Opt into hiding only now that we know the observer exists and will run.
+  // The page must read correctly with this script never executing at all.
+  document.documentElement.classList.add('js-reveal');
+
+  var seen = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('in');
+      seen.unobserve(entry.target);   // once each; this is not a loop
+    });
+  }, { rootMargin: '0px 0px -12% 0px', threshold: 0.08 });
+
+  document.querySelectorAll('.reveal').forEach(function (el) { seen.observe(el); });
+
+  // Dead-man's switch, so a section can never be left invisible: if anything
+  // well inside the viewport is still hidden, the observer is not working.
+  var ticks = 0;
+  var audit = setInterval(function () {
+    var stuck = Array.prototype.some.call(
+      document.querySelectorAll('.reveal:not(.in)'),
+      function (el) {
+        var box = el.getBoundingClientRect();
+        return box.bottom > 0 && box.top < window.innerHeight * 0.5;
+      });
+    if (stuck) {
+      document.documentElement.classList.remove('js-reveal');
+      clearInterval(audit);
+    }
+    if (++ticks > 15) { clearInterval(audit); }
+  }, 900);
+})();
+
+// The pinned phone in "What happens inside HIT". Each step already carries its
+// own capture; this only borrows the active one's src, so nothing is lost if
+// it never runs. The step nearest the middle of the screen is the active one.
+// A new capture fades in on top of the old, which stays fully opaque beneath
+// it until the fade is over, so a swap never dips to black.
+(function () {
+  var story = document.querySelector('.story');
+  var wide = window.matchMedia('(min-width: 900px)');
+  if (!story) return;
+  var layers = story.querySelectorAll('.story-stage img');
+  var steps = Array.prototype.slice.call(story.querySelectorAll('.story-steps .band'));
+  var front = 0, current = null, queued = false, settle;
+
+  function show(step) {
+    if (step === current) return;
+    current = step;
+    steps.forEach(function (s) { s.classList.toggle('active', s === step); });
+    var idx = 1 - front, next = layers[idx], prev = layers[front];
+    // Only the latest request may swap, and only once: a cached image can
+    // report complete and still fire its load event afterwards.
+    function reveal() {
+      next.onload = null;
+      if (current !== step) return;
+      clearTimeout(settle);
+      prev.classList.remove('top'); next.classList.add('top', 'on'); front = idx;
+      settle = setTimeout(function () { prev.classList.remove('on'); }, 260);
+    }
+    next.classList.remove('on', 'top');
+    next.onload = reveal;
+    next.src = step.querySelector('.screen img').getAttribute('src');
+    if (next.complete && next.naturalWidth) reveal();
+  }
+
+  function pick() {
+    queued = false;
+    var mid = window.innerHeight / 2, best = steps[0], gap = Infinity;
+    steps.forEach(function (s) {
+      var r = s.getBoundingClientRect(), d = Math.abs(r.top + r.height / 2 - mid);
+      if (d < gap) { gap = d; best = s; }
+    });
+    show(best);
+  }
+  function onScroll() { if (!queued) { queued = true; requestAnimationFrame(pick); } }
+
+  function mode() {
+    var on = wide.matches;
+    story.classList.toggle('story-on', on);
+    window[on ? 'addEventListener' : 'removeEventListener']('scroll', onScroll, { passive: true });
+    if (on) pick();
+  }
+  wide.addEventListener('change', mode);
+  mode();
+})();
+</script>
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "710e3f47636f4e4eb3c5efab6558cbef"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

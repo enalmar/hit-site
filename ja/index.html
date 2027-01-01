@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Garmin・Google Fit・Fitbit・StravaをAppleヘルスケアに移行 | HIT</title>
+<meta name="description" content="Garmin、Google Fit、Fitbit、Stravaのワークアウト、睡眠、心拍数、歩数、体重をiPhoneのヘルスケアに取り込めます。重複なし、アカウント登録もサーバーもなし。">
+<link rel="canonical" href="https://hit.enalmar.uk/ja/">
+<!-- i18n:head -->
+<link rel="alternate" hreflang="en" href="https://hit.enalmar.uk/">
+<link rel="alternate" hreflang="de" href="https://hit.enalmar.uk/de/">
+<link rel="alternate" hreflang="es" href="https://hit.enalmar.uk/es/">
+<link rel="alternate" hreflang="fr" href="https://hit.enalmar.uk/fr/">
+<link rel="alternate" hreflang="it" href="https://hit.enalmar.uk/it/">
+<link rel="alternate" hreflang="ja" href="https://hit.enalmar.uk/ja/">
+<link rel="alternate" hreflang="zh-Hans" href="https://hit.enalmar.uk/zh-Hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://hit.enalmar.uk/zh-Hant/">
+<link rel="alternate" hreflang="x-default" href="https://hit.enalmar.uk/">
+<!-- /i18n:head -->
+<meta name="apple-itunes-app" content="app-id=6809584040">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hit.enalmar.uk/ja/">
+<meta property="og:title" content="Health Import Tool：健康データをAppleのヘルスケアへ">
+<meta property="og:description" content="Garmin、Google Fit、Fitbit、Stravaのワークアウト、睡眠、心拍数、歩数、体重をiPhoneのヘルスケアに取り込めます。重複なし、アカウント登録もサーバーもなし。">
+<meta property="og:image" content="https://hit.enalmar.uk/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hit.enalmar.uk/assets/og.png">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0E0E11">
+<link rel="icon" href="../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Health Import Tool", "applicationCategory": "HealthApplication", "operatingSystem": "iOS 18.0 or later", "description": "Garmin、Google Fit、Google Health（Fitbit）、Strava、Health Export Toolから書き出したデータや、FIT、GPX、TCXファイルの入ったZIPを読み込み、ヘルスケアにまだないワークアウトとヘルスケアデータを追加します。", "softwareVersion": "3.0.1", "featureList": ["Garminの過去データをAppleのヘルスケアにインポート", "Google TakeoutからGoogle FitとFitbitのデータをインポート", "Stravaの一括エクスポートをインポート", "FIT、GPX、TCXファイルをインポート", "インポートするスポーツとヘルスケアデータの種類を選択", "重複なし"], "url": "https://hit.enalmar.uk/ja/", "installUrl": "https://apps.apple.com/app/id6809584040", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "description": "ダウンロードは無料。最初のワークアウト25件とヘルスケアデータ100日分は無料で、1,500円のアプリ内課金1回で上限がなくなります。"}, "image": "https://hit.enalmar.uk/assets/og.png", "publisher": {"@type": "Organization", "name": "Enalmar", "url": "https://enalmar.uk/"}, "inLanguage": "ja"}</script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="./">
+        <img src="../assets/icon-1024.png" alt="" width="32" height="32">
+        <span>HIT</span>
+      </a>
+      <nav>
+        <a href="#how">使い方</a>
+        <a href="#export">データの入手方法</a>
+        <a href="#price">価格</a>
+        <a href="../privacy/">プライバシー</a>
+      </nav>
+      <a class="store-mini" href="https://apps.apple.com/app/id6809584040">
+        <img src="../assets/brands/app-store-badge.svg" alt="App Storeからダウンロード" width="120" height="40"></a>
+    </div>
+  </div>
+</header>
+
+<!-- ─────────────────────────────  Hero  ───────────────────────────────── -->
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy fade">
+        <h1>健康データを、Appleのヘルスケアへ。</h1>
+        <p class="lede">Garmin、Google、Fitbit、StravaからZIPを書き出して、HITで開きます。HITは中身を表示してから、ヘルスケアにまだないワークアウトとヘルスケアデータを追加します。</p>
+        <div class="cta-row">
+          <a class="store" href="https://apps.apple.com/app/id6809584040">
+            <img src="../assets/brands/app-store-badge.svg" alt="App Storeからダウンロード" width="162" height="54"></a>
+          <p class="price-line">ワークアウト25件とヘルスケアデータ100日分まで無料。<br>その後は1,500円の買い切り。サブスクリプションではありません。</p>
+        </div>
+      </div>
+
+      <div class="hero-devices fade" data-delay="1">
+        <figure class="device back">
+          <div class="screen"><img decoding="async" src="../screenshots/ja/choice.webp" width="1020" height="2216"
+               alt="Garminのデータを読み込んだあとのHealth Import Tool。ワークアウト、ヘルスケアデータ、またはその両方を選べ、インポートするスポーツの一覧が表示されている。"></div>
+        </figure>
+        <figure class="device front">
+          <div class="screen"><img decoding="async" fetchpriority="high" src="../screenshots/ja/home-dark.webp" width="1020" height="2216"
+               alt="Health Import Toolの最初の画面。Garminのデータをインポートする準備ができている。"></div>
+        </figure>
+      </div>
+    </div>
+
+    <div class="sources fade" data-delay="2">
+      <p>対応するデータ</p>
+      <ul class="logo-row" role="list">
+        <li><svg class="logo strava" viewBox="0 0 17.074 24" role="img" aria-label="Strava"><use href="../assets/brands/logos.svg#strava"/></svg></li>
+        <li><svg class="logo garmin" viewBox="0 0 24 6.508" role="img" aria-label="Garmin"><use href="../assets/brands/logos.svg#garmin"/></svg></li>
+        <li class="google"><svg class="logo googlefit" viewBox="0 1.8 24 20.4" aria-hidden="true"><use href="../assets/brands/logos.svg#googlefit"/></svg><span>Google Fit &amp; Fitbit</span></li>
+        <li><img class="logo wahoo" src="../assets/brands/wahoo.png" alt="Wahoo" width="200" height="49"></li>
+        <li><img class="logo coros" src="../assets/brands/coros.png" alt="COROS" width="320" height="81"></li>
+        <li><svg class="logo suunto" viewBox="0 0 1841.422 593.069" role="img" aria-label="Suunto"><use href="../assets/brands/logos.svg#suunto"/></svg></li>
+        <li><svg class="logo polar" viewBox="0 0 724.862 119.969" role="img" aria-label="Polar"><use href="../assets/brands/logos.svg#polar"/></svg></li>
+        <li><svg class="logo zwift" viewBox="0 0 20.4 18.4" role="img" aria-label="Zwift"><use href="../assets/brands/logos.svg#zwift"/></svg></li>
+        <li class="files">そのほかFIT、GPX、TCXファイルすべて</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ─────────────────────────────  The flow  ─────────────────────────────
+     A real sequence, so it is numbered. The track behind the numbers fills
+     once, left to right, when the row is reached: the page's one moment. -->
+<section id="how" class="flow-section">
+  <div class="wrap wide">
+    <h2 class="reveal">これまでのアプリからヘルスケアへ、4つのステップで。</h2>
+    <p class="intro reveal" data-delay="1">時間がかかるのは最初のステップです。GarminとStravaは、データがメールで届くまで数時間かかることがあります。</p>
+
+    <ol class="flow reveal" role="list">
+      <li class="stage">
+        <div class="visual">
+          <div class="browser" role="img" aria-label="ブラウザの画面。StravaやGarminにデータをリクエストするか、FIT、GPX、TCXファイルを集めると、133 MBのexport_556007.zipがダウンロードされる。">
+            <div class="browser-bar"><i></i><i></i><i></i><span>データをダウンロード</span></div>
+            <div class="browser-body">
+              <div class="src"><span class="tile strava-tile"><svg viewBox="0 0 17.074 24"><use href="../assets/brands/logos.svg#strava"/></svg></span>
+                <span class="src-text"><b>Strava</b>アーカイブをリクエスト</span></div>
+              <div class="src"><span class="tile garmin-tile"><svg viewBox="0 0 24 6.508"><use href="../assets/brands/logos.svg#garmin"/></svg></span>
+                <span class="src-text"><b>Garmin</b>データのエクスポート</span></div>
+              <div class="src"><span class="tile google-tile"><svg viewBox="0 1.8 24 20.4"><use href="../assets/brands/logos.svg#googlefit"/></svg></span>
+                <span class="src-text"><b>Google</b>Takeout：Fit、Fitbit</span></div>
+              <div class="src"><span class="tile file-tile">FIT</span>
+                <span class="src-text"><b>そのほか</b>FIT、GPX、TCXファイル</span></div>
+              <div class="download">
+                <span class="zip"></span>
+                <span class="dl-name">export_556007.zip<small>133 MB · 完了</small></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="stage-text">
+          <span class="n">1</span>
+          <h3>データをダウンロードする</h3>
+          <p>ブラウザでGarmin、Google、Stravaにデータをリクエストすると、すべてが入ったZIPがメールで届きます。Wahoo、COROS、Suunto、Polar、Zwiftの場合は、書き出したFIT、GPX、TCXファイルをZIPにまとめます。</p>
+        </div>
+      </li>
+
+      <li class="stage">
+        <div class="visual">
+          <figure class="device sm">
+            <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/files-zip.jpg" width="1020" height="2216"
+                 alt="iPhoneのファイルアプリ。HITフォルダにexport_556007.zipが保存されている。"></div>
+          </figure>
+        </div>
+        <div class="stage-text">
+          <span class="n">2</span>
+          <h3>ZIPをiPhoneに保存する</h3>
+          <p>iPhoneでメールを開いてZIPを「ファイル」に保存するか、MacからAirDropで送ります。解凍は不要です。</p>
+        </div>
+      </li>
+
+      <li class="stage">
+        <div class="visual">
+          <figure class="device sm">
+            <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/ja/choice.webp" width="1020" height="2216"
+                 alt="Garminのデータを読み込んだあとのHealth Import Tool。ワークアウト、ヘルスケアデータ、またはその両方を選べ、インポートするスポーツの一覧が表示されている。"></div>
+          </figure>
+        </div>
+        <div class="stage-text">
+          <span class="n">3</span>
+          <h3>HITでインポートする</h3>
+          <p>ZIPを選ぶと、ワークアウトがスポーツ別に、ヘルスケアデータが種類別に表示されます。必要なものを選んでください。選ぶまでは何も書き込まれません。</p>
+        </div>
+      </li>
+
+      <li class="stage">
+        <div class="visual">
+          <figure class="device sm">
+            <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/fitness-workout.jpg" width="1020" height="2216"
+                 alt="フィットネスアプリに表示された、インポート済みのZwiftのライド。心拍数とルートが付いている。"></div>
+          </figure>
+        </div>
+        <div class="stage-text">
+          <span class="n">4</span>
+          <h3>すべてがヘルスケアに</h3>
+          <p>ワークアウトはルートと心拍数付きで入ります。睡眠、心拍数、歩数、体重は、Apple Watchのデータと同じ場所に入ります。</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ─────────────────────────────  What comes across  ─────────────────── -->
+<section id="carry" class="carry-section">
+  <div class="wrap">
+    <h2 class="reveal">ワークアウトも、ヘルスケアデータも。</h2>
+    <p class="intro reveal" data-delay="1">睡眠、心拍数、歩数、体重は、ヘルスケアの中でApple Watchのデータと同じ場所に入ります。</p>
+
+    <div class="carry reveal" data-delay="2">
+      <table>
+        <caption class="sr">HITがヘルスケアにインポートするデータ（書き出し元別）</caption>
+        <thead>
+          <tr><td></td>
+            <th scope="col"><svg class="col-logo garmin" viewBox="0 0 24 6.508" role="img" aria-label="Garmin Connect"><use href="../assets/brands/logos.svg#garmin"/></svg></th>
+            <th scope="col"><span class="col-mark"><svg viewBox="0 1.8 24 20.4" aria-hidden="true"><use href="../assets/brands/logos.svg#googlefit"/></svg>Google</span><small>Google FitとFitbit</small></th>
+            <th scope="col"><span class="col-mark het">HET</span><small>ヘルスケアのバックアップ</small></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">ワークアウト、ルート、心拍数</th><td><span class="yes" aria-label="インポートできる">●</span></td><td><span class="yes" aria-label="インポートできる">●</span></td><td><span class="yes" aria-label="インポートできる">●</span></td></tr>
+          <tr><th scope="row">終日の心拍数</th><td><span class="yes" aria-label="インポートできる">●</span></td><td><span class="yes" aria-label="インポートできる">●</span></td><td><span class="yes" aria-label="インポートできる">●</span></td></tr>
+          <tr><th scope="row">安静時心拍数</th><td><span class="yes" aria-label="インポートできる">●</span></td><td><span class="yes" aria-label="インポートできる">●</span></td><td><span class="yes" aria-label="インポートできる">●</span></td></tr>
+          <tr><th scope="row">睡眠ステージ</th><td><span class="yes" aria-label="インポートできる">●</span></td><td><span class="yes" aria-label="インポートできる">●</span></td><td><span class="yes" aria-label="インポートできる">●</span></td></tr>
+          <tr><th scope="row">歩数と距離</th><td><span class="yes" aria-label="インポートできる">●</span></td><td><span class="yes" aria-label="インポートできる">●</span></td><td><span class="yes" aria-label="インポートできる">●</span></td></tr>
+          <tr><th scope="row">アクティブエネルギー</th><td><span class="yes" aria-label="インポートできる">●</span></td><td><span class="yes" aria-label="インポートできる">●</span></td><td><span class="yes" aria-label="インポートできる">●</span></td></tr>
+          <tr><th scope="row">安静時消費エネルギー</th><td><span class="yes" aria-label="インポートできる">●</span></td><td><span class="no" aria-label="このデータには含まれない">–</span></td><td><span class="yes" aria-label="インポートできる">●</span></td></tr>
+          <tr><th scope="row">上った階数</th><td><span class="yes" aria-label="インポートできる">●</span></td><td><span class="no" aria-label="このデータには含まれない">–</span></td><td><span class="yes" aria-label="インポートできる">●</span></td></tr>
+          <tr><th scope="row">血中酸素</th><td><span class="yes" aria-label="インポートできる">●</span></td><td><span class="yes" aria-label="インポートできる">●</span></td><td><span class="yes" aria-label="インポートできる">●</span></td></tr>
+          <tr><th scope="row">呼吸数</th><td><span class="yes" aria-label="インポートできる">●</span></td><td><span class="yes" aria-label="インポートできる">●</span></td><td><span class="yes" aria-label="インポートできる">●</span></td></tr>
+          <tr><th scope="row">最大酸素摂取量（VO2 max）</th><td><span class="part">ランニング</span></td><td><span class="no" aria-label="このデータには含まれない">–</span></td><td><span class="yes" aria-label="インポートできる">●</span></td></tr>
+          <tr><th scope="row">体重、BMI、体脂肪率</th><td><span class="yes" aria-label="インポートできる">●</span></td><td><span class="part">体重</span></td><td><span class="yes" aria-label="インポートできる">●</span></td></tr>
+          <tr><th scope="row">水分</th><td><span class="yes" aria-label="インポートできる">●</span></td><td><span class="yes" aria-label="インポートできる">●</span></td><td><span class="no" aria-label="このデータには含まれない">–</span></td></tr>
+          <tr><th scope="row">ヘルスケアにあるそのほかのデータ<small>歩行とランニングの指標、音量レベル、周期記録など</small></th><td><span class="no" aria-label="このデータには含まれない">–</span></td><td><span class="no" aria-label="このデータには含まれない">–</span></td><td><span class="yes" aria-label="インポートできる">●</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="behind-row">
+    <figure class="device sm reveal">
+      <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/ja/health.webp" width="1020" height="2216"
+           alt="Garminのデータに含まれるヘルスケアデータ。呼吸数、心拍数、血中酸素、距離、歩数、アクティブエネルギーを、それぞれチェックマークで選べる。"></div>
+    </figure>
+    <div class="behind reveal">
+      <h3>インポートできないもの</h3>
+      <ul role="list">
+        <li><b>Body Battery、ストレス、トレーニング負荷、レディネス。</b>GarminやGoogle独自のスコアで、ヘルスケアに対応する項目がありません。</li>
+        <li><b>心拍変動。</b>GarminとGoogleはRMSSD、ヘルスケアはSDNNという別の方法で測定しています。数値をそのまま移すと、違う指標として記録されてしまいます。</li>
+        <li><b>エクササイズ時間、スタンド時間、手首皮膚温。</b>Appleが独自に計算するデータで、アプリからは追加できません。</li>
+      </ul>
+      <p>お使いのデータにこれらが含まれていれば、HITは書き込む前にすべて一覧で表示します。</p>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────────────  A closer look  ──────────────────────── -->
+<section class="closer">
+  <div class="wrap">
+    <h2 class="reveal">HITの画面と流れ。</h2>
+
+    <!-- On a wide screen with scripting on, one phone stays put while the
+         words scroll past it, and its screen follows the words. Without the
+         script, or on a phone, each step keeps its own framed capture. -->
+    <div class="story">
+    <div class="story-steps">
+
+    <div class="band reveal">
+      <figure class="device">
+        <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/ja/home.webp" width="1020" height="2216"
+             alt="Health Import Toolの最初の画面。Garminのデータをインポートする準備ができている。"></div>
+      </figure>
+      <div class="band-text">
+        <h3>ZIPをそのまま開く</h3>
+        <p>「ファイル」で選ぶか、AirDropでiPhoneに送ります。解凍も、名前の変更も、整理も不要です。どの言語のデータでも読み込めます。</p>
+      </div>
+    </div>
+
+    <div class="band flip reveal">
+      <figure class="device">
+        <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/ja/choice.webp" width="1020" height="2216"
+             alt="ワークアウトとヘルスケアデータ、ワークアウトのみ、ヘルスケアデータのみの選択肢。その下にチェックマーク付きのスポーツ一覧がある。"></div>
+      </figure>
+      <div class="band-text">
+        <h3>インポートする内容を選ぶ</h3>
+        <p>ワークアウト、ヘルスケアデータ、またはその両方。不要なスポーツはチェックを外します。</p>
+      </div>
+    </div>
+
+    <div class="band reveal">
+      <figure class="device">
+        <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/ja/health.webp" width="1020" height="2216"
+             alt="Garminのデータで見つかったヘルスケアデータ。種類ごとにチェックマークが付いている。"></div>
+      </figure>
+      <div class="band-text">
+        <h3>ヘルスケアデータの種類を選ぶ</h3>
+        <p>種類ごとの記録の件数と期間が表示されます。ヘルスケアに保存できないデータも一覧でわかります。</p>
+      </div>
+    </div>
+
+    <div class="band flip reveal">
+      <figure class="device">
+        <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/ja/import.webp" width="1020" height="2216"
+             alt="インポート中の画面。書き込んだワークアウトの件数と残り時間が表示されている。"></div>
+      </figure>
+      <div class="band-text">
+        <h3>残り時間がわかる</h3>
+        <p>HITに残り時間が表示されます。ほかのアプリに切り替えるとiOSがインポートを一時停止するため、終わるまで開いたままにしてください。続きは後で再開できます。</p>
+      </div>
+    </div>
+
+    <div class="band reveal">
+      <figure class="device">
+        <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/ja/rerun.webp" width="1020" height="2216"
+             alt="同じデータをもう一度開いた画面。書き込むアクティビティは0件、登録済みは1,082件。"></div>
+      </figure>
+      <div class="band-text">
+        <h3>もう一度実行しても何も増えない</h3>
+        <p>最後に、スポーツ別、データの種類別の概要が表示されます。同じZIPをもう一度開くと、すべてヘルスケアに登録済みだとわかります。</p>
+      </div>
+    </div>
+    </div>
+    <div class="story-stage" aria-hidden="true">
+      <figure class="device">
+        <div class="screen"><img alt="" width="1020" height="2216"><img alt="" width="1020" height="2216"></div>
+      </figure>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────────────  Duplicates  ─────────────────────────── -->
+<section class="dupes">
+  <div class="wrap">
+    <div class="split">
+      <div class="split-lead">
+        <h2 class="reveal">重複なし。</h2>
+        <p class="intro reveal" data-delay="1">HITは書き込む前に、すべてのワークアウトと記録をヘルスケアと照合します。</p>
+        <p class="claim reveal" data-delay="2">同じZIPを2回インポートしても、2回目は何も追加されません。</p>
+      </div>
+      <dl class="cases reveal" data-delay="1">
+        <div>
+          <dt>すでにヘルスケアにある場合（記録元は問わない）</dt>
+          <dd>同じものと判断し、手を加えません。ウォッチが記録したワークアウトはそのまま残ります。</dd>
+        </div>
+        <div>
+          <dt>インポート済みで、ファイルのほうが詳しい場合</dt>
+          <dd>より詳しいデータに置き換えます。新しいほうを保存してから古いほうを削除するので、途中で中断してもワークアウトは失われません。</dd>
+        </div>
+        <div>
+          <dt>ほかのアプリのワークアウトがヘルスケアにある場合</dt>
+          <dd>足りない心拍数、ケイデンス、パワーを追加できます。追加する前に確認します。</dd>
+        </div>
+        <div>
+          <dt>二重には書き込まない</dt>
+          <dd>ヘルスケアにあるものを二重に書き込むことはありません。そのためには、HITにワークアウトの読み出しを許可する必要があります。HITがスキップできるのは、確認できるデータだけです。</dd>
+        </div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────────────  Honest limits  ──────────────────────── -->
+<section class="limits-section">
+  <div class="wrap">
+    <h2 class="reveal">できないことと、その理由。</h2>
+    <p class="intro reveal" data-delay="1">いずれもAppleの決まりによるもので、どのアプリでも回避できません。</p>
+    <ul class="limits reveal" data-delay="2" role="list">
+      <li><h3>ほかのアプリが書き込んだワークアウトの置き換え</h3>
+        <p>アプリが削除できるのは、自身が保存したデータだけです。ウォッチやStravaアプリのワークアウトは、HITからは読み出ししかできません。データの追加はできますが、置き換えはできません。</p></li>
+      <li><h3>ムーブリングの変更</h3>
+        <p>ヘルスケアは、すべてのソースのエネルギーと距離を合算します。ほかのアプリのワークアウトにその数値を書き込むと二重に計上されるため、HITは追加しません。心拍数、ケイデンス、パワーは合算されないので、追加しても問題ありません。</p></li>
+      <li><h3>ワークアウトではないもののインポート</h3>
+        <p>Stravaのデータには、アクティビティのほかに保存したルートも入っています。座標はあっても時刻がないため、HITが見分けて除外します。</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ─────────────────────────────  Export guides  ──────────────────────── -->
+<section id="export">
+  <div class="wrap">
+    <h2 class="reveal">まずはZIPを用意します。</h2>
+    <p class="intro reveal" data-delay="1">書き出しは無料です。メールで届くまで数時間かかることがあります。</p>
+
+    <div class="guides">
+      <article class="guide reveal">
+        <h3><span class="tile strava-tile"><svg viewBox="0 0 17.074 24" aria-hidden="true"><use href="../assets/brands/logos.svg#strava"/></svg></span>
+          Stravaから書き出す</h3>
+        <ol>
+          <li>ブラウザで<strong>strava.com</strong>を開いてサインインします。スマートフォンのアプリではできません。</li>
+          <li><strong>設定 &rsaquo; マイアカウント</strong>を開きます。</li>
+          <li>アカウントのダウンロード（<strong>Download your account</strong>）を開き、ダウンロードをリクエスト（<strong>Request download</strong>）します。コピーを請求するだけで、何も削除されません。</li>
+          <li>通常は数時間以内に、StravaからZIPがメールで届きます。履歴が長いと、さらに時間がかかります。</li>
+          <li>iPhoneでメールを開き、リンクをタップして<strong>“ファイル”に保存</strong>を選びます。解凍は不要です。</li>
+        </ol>
+        <p class="note">詳しい手順：<a href="strava-to-apple-health/">StravaからAppleヘルスケアへ</a>。</p>
+        <a class="cta" href="https://support.strava.com/en-us/articles/15401919-exporting-your-data-and-bulk-export"
+           rel="noopener">Strava公式の説明 &rsaquo;</a>
+      </article>
+
+      <article class="guide reveal" data-delay="1">
+        <h3><span class="tile garmin-tile"><svg viewBox="0 0 24 6.508" aria-hidden="true"><use href="../assets/brands/logos.svg#garmin"/></svg></span>
+          Garminから書き出す</h3>
+        <ol>
+          <li>ブラウザで<strong>garmin.com</strong>を開いてサインインします。</li>
+          <li><strong>アカウント管理 &rsaquo; データのエクスポート</strong>に移動します。</li>
+          <li>データをリクエストします。準備ができると、Garminからリンクがメールで届きます。</li>
+          <li>ダウンロードして、ZIPをiPhoneの<strong>ファイル</strong>に保存します。</li>
+          <li>ZIPをそのままHITで開きます。中には複数のフォルダがありますが、場所を指定しなくても、HITがワークアウトのファイルを見つけます。</li>
+        </ol>
+        <p class="note">ZIPには、睡眠、終日の心拍数、歩数、体重も入っています。詳しい手順：<a href="garmin-to-apple-health/">GarminからAppleヘルスケアへ</a>。</p>
+        <a class="cta" href="https://www.garmin.com/en-US/account/datamanagement/exportdata/"
+           rel="noopener">Garminのデータ書き出しページ &rsaquo;</a>
+      </article>
+
+      <article class="guide reveal" data-delay="2">
+        <h3><span class="tile google-tile"><svg viewBox="0 1.8 24 20.4" aria-hidden="true"><use href="../assets/brands/logos.svg#googlefit"/></svg></span>
+          Googleから書き出す</h3>
+        <ol>
+          <li>ブラウザで<strong>takeout.google.com</strong>を開いてサインインします。</li>
+          <li><strong>すべての選択を解除</strong>を押してから、<strong>Fit</strong>と<strong>Google Health</strong>（Fitbitのデータ）にチェックを入れます。</li>
+          <li><strong>.zip</strong>と最大のファイルサイズを選びます。複数に分かれず、1つのZIPで届きます。</li>
+          <li>準備ができると、Googleからリンクがメールで届きます。ZIPを<strong>ファイル</strong>に保存します。</li>
+        </ol>
+        <p class="note">歩数、距離、心拍数、睡眠、血中酸素、体重、ワークアウトをインポートできます。地図のないジムでのワークアウトも対象です。どの言語のデータでも読み込めます。</p>
+        <a class="cta" href="https://takeout.google.com" rel="noopener">Google Takeout（データ エクスポート） &rsaquo;</a>
+      </article>
+
+      <article class="guide reveal" data-delay="3">
+        <h3><span class="tile file-tile">FIT</span> そのほかのアプリやウォッチ</h3>
+        <ol>
+          <li>お使いのアプリやウォッチから<code>.fit</code>、<code>.gpx</code>、<code>.tcx</code>ファイルを書き出します。Wahoo、COROS、Suunto、Polar、Zwiftは、いずれかの形式に対応しています。</li>
+          <li>ZIPにまとめます。フォルダに入っていても、いなくても構いません。</li>
+          <li>「ファイル」に保存して、HITで開きます。</li>
+        </ol>
+        <p class="note">ファイルの内容をまとめた一覧表がない場合、種目、距離、時刻はファイルから直接読み取ります。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────────────  Privacy + price  ────────────────────── -->
+<section class="pair">
+  <div class="wrap">
+    <div class="pair-grid">
+      <div class="panel reveal">
+        <h2>データはiPhoneの外に出ません。</h2>
+        <p class="intro">アカウントもサーバーもありません。HITはiPhoneの中でファイルを読み込み、ヘルスケアに書き込みます。通信するのは、App Storeでの1回限りの購入のときだけです。</p>
+        <dl class="facts">
+          <div><dt>0</dt><dd>作成が必要なアカウント</dd></div>
+          <div><dt>0</dt><dd>解析ツールやトラッカー</dd></div>
+          <div><dt>0</dt><dd>外部に送信されるデータ（バイト）</dd></div>
+        </dl>
+        <p class="more"><a href="../privacy/">プライバシーポリシーを読む &rsaquo;</a></p>
+      </div>
+
+      <div class="panel price reveal" data-delay="1" id="price">
+        <h2>1,500円、1回だけ。</h2>
+        <p class="intro">最初の<strong>ワークアウト25件</strong>と<strong>ヘルスケアデータ100日分</strong>の書き込みは無料です。ご自分のデータで動作を確かめてから、購入するかどうかを決められます。その後は1回の支払いで、上限がずっとなくなります。</p>
+        <ul class="plain" role="list">
+          <li>無料分に数えるのは、ヘルスケアに追加されたものだけです。スキップした重複、データを補ったワークアウト、失敗したものは数えません。</li>
+          <li>途中で上限に達すると、そこで停止し、どこまで進んだかを記憶します。購入すると、続きからすぐに再開します。</li>
+          <li>Appleアカウントでの1回払いで、サインインしているすべてのデバイスで使えます。自動更新はなく、解約の必要もありません。</li>
+        </ul>
+        <a class="store" href="https://apps.apple.com/app/id6809584040">
+          <img src="../assets/brands/app-store-badge.svg" alt="App Storeからダウンロード" width="150" height="50"></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────────────  FAQ  ────────────────────────────────── -->
+<section>
+  <div class="wrap narrow">
+    <h2 class="reveal faq-title">よくある質問</h2>
+
+    <details class="faq reveal"><summary>FitbitのデータをAppleのヘルスケアにインポートできますか？</summary>
+      <p>はい。Fitbitのデータは現在、Google TakeoutのGoogle Healthに含まれています。そこから書き出して、ZIPをHITで開いてください。手順は<a href="fitbit-to-apple-health/">Fitbitのガイド</a>にあります。</p></details>
+
+    <details class="faq reveal"><summary>書き出したデータが英語ではありません。問題ありますか？</summary>
+      <p>いいえ。HITは、Google、Garmin、Stravaのどの言語のデータでも読み込めます。</p></details>
+
+    <details class="faq reveal"><summary>何件のワークアウトまで対応していますか？</summary>
+      <p>決まった上限はありません。1,000件を超えるワークアウトのデータでテストしています。</p></details>
+
+    <details class="faq reveal"><summary>ワークアウトだけ、またはヘルスケアデータだけをインポートできますか？</summary>
+      <p>はい。ZIPの中身が表示されたら、ワークアウト、ヘルスケアデータ、またはその両方を選びます。スポーツやデータの種類を個別に選ぶこともできます。</p></details>
+
+    <details class="faq reveal"><summary>歩数が二重に計上されませんか？</summary>
+      <p>いいえ。iPhoneはおそらく、これまでも歩数を記録しています。ヘルスケアに歩数、エネルギー、距離、睡眠がすでにある時間帯は、どのソースのものでもHITは手を加えず、空いている時間帯だけを埋めます。二重に計上されることはありません。</p></details>
+
+    <details class="faq reveal"><summary>心拍変動がインポートされないのはなぜですか？</summary>
+      <p>GarminとGoogleはRMSSDで測定し、ヘルスケアはSDNNという別の指標で保存します。数値をそのまま移すと違う指標として記録されてしまうため、HITはインポートせず、その旨を表示します。</p></details>
+
+    <details class="faq reveal"><summary>新しいAppleアカウントに移行できますか？</summary>
+      <p>はい。元のアカウントで<a href="https://het.enalmar.uk/ja/">Health Export Tool</a>を使ってバックアップし、新しいアカウントのHITでそのバックアップをインポートします。元と同じアカウントに復元した場合は、すべて登録済みのため何も書き込まれません。</p></details>
+
+    <details class="faq reveal"><summary>同じデータを2回インポートするとどうなりますか？</summary>
+      <p>何も追加されません。ヘルスケアに登録済みのワークアウトと記録は、HITがすべて見つけてスキップします。</p></details>
+
+    <details class="faq reveal"><summary>インポートが中断されたら？</summary>
+      <p>停止したところから再開できます。二重に書き込まれることはありません。</p></details>
+
+    <details class="faq reveal"><summary>ムーブリングやアクティビティリングがおかしくなりませんか？</summary>
+      <p>いいえ。ヘルスケアはすべてのソースのエネルギーと距離を合算するため、HITはほかのアプリのワークアウトにこれらを書き込みません。HITが新しく作成するワークアウトには、そのワークアウト自体の数値が入ります。</p></details>
+
+    <details class="faq reveal"><summary>ヘルスケアが直近30日分しか共有していないと表示されます。どうすればよいですか？</summary>
+      <p><strong>設定 &rsaquo; アプリ &rsaquo; ヘルスケア &rsaquo; データアクセスとデバイス &rsaquo; HIT</strong>を開き、記録済みのすべてのデータを共有してください。二重に追加しないためには、HITが過去のワークアウトも確認できる必要があります。</p></details>
+
+    <details class="faq reveal"><summary>先にZIPを解凍する必要がありますか？</summary>
+      <p>いいえ、解凍しないでください。届いたZIPをそのままHITで開きます。</p></details>
+
+    <details class="faq reveal"><summary>Apple Watchでも使えますか？</summary>
+      <p>Apple Watch用のアプリはありません。HITはiPhoneのヘルスケアに書き込みます。Apple Watchのワークアウトも同じ場所にあるので、すべてが1か所にまとまります。</p></details>
+
+    <details class="faq reveal"><summary>返金してもらえますか？</summary>
+      <p>購入はAppleを通して行われるため、返金もAppleが対応します。手続きは<a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>でできます。無料枠は、購入前にご自分のデータで動作を確かめていただくためのものです。</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <span>Health Import Tool</span>
+      <span class="spacer"></span>
+      <a href="../privacy/">プライバシー</a>
+      <a href="../support/">サポート</a>
+      <a href="garmin-to-apple-health/">GarminからAppleヘルスケアへ</a>
+      <a href="google-fit-to-apple-health/">Google FitからAppleヘルスケアへ</a>
+      <a href="fitbit-to-apple-health/">FitbitからAppleヘルスケアへ</a>
+      <a href="strava-to-apple-health/">StravaからAppleヘルスケアへ</a>
+      <a href="import-fit-gpx-tcx-to-apple-health/">FIT・GPX・TCXをAppleヘルスケアへ</a>
+      <a href="../apps-to-import-into-apple-health/">インポートアプリの比較</a>
+      <a href="https://het.enalmar.uk/ja/">ヘルスケアのデータを書き出す</a>
+      <a href="https://enalmar.uk/">en·al·marのほかのアプリ</a>
+      <a href="#export">データの入手方法</a>
+    </div>
+    <!-- i18n:langs --><div class="row langs"><a href="../" lang="en" hreflang="en">English</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../es/" lang="es" hreflang="es">Español</a><a href="../fr/" lang="fr" hreflang="fr">Français</a><a href="../it/" lang="it" hreflang="it">Italiano</a><span lang="ja" aria-current="true">日本語</span><a href="../zh-Hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../zh-Hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></div><!-- /i18n:langs -->
+    <p class="legal">Apple、Apple Health、Apple Watch、App Storeは、Apple Inc.の商標です。Strava、Garmin、Google、Google Fit、Fitbit、Wahoo、COROS、Suunto、Polar、Zwiftは、それぞれの所有者の商標です。本アプリはこれらの企業と提携しておらず、承認も受けていません。</p>
+  </div>
+</footer>
+
+<script>
+// Sections lift into place as they are reached. Everything here is decoration:
+// the page is complete and readable with scripting off, and the observer is
+// skipped entirely for anyone who has asked for reduced motion.
+(function () {
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (calm.matches || !('IntersectionObserver' in window)) return;
+
+  // Opt into hiding only now that we know the observer exists and will run.
+  // The page must read correctly with this script never executing at all.
+  document.documentElement.classList.add('js-reveal');
+
+  var seen = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('in');
+      seen.unobserve(entry.target);   // once each; this is not a loop
+    });
+  }, { rootMargin: '0px 0px -12% 0px', threshold: 0.08 });
+
+  document.querySelectorAll('.reveal').forEach(function (el) { seen.observe(el); });
+
+  // Dead-man's switch, so a section can never be left invisible: if anything
+  // well inside the viewport is still hidden, the observer is not working.
+  var ticks = 0;
+  var audit = setInterval(function () {
+    var stuck = Array.prototype.some.call(
+      document.querySelectorAll('.reveal:not(.in)'),
+      function (el) {
+        var box = el.getBoundingClientRect();
+        return box.bottom > 0 && box.top < window.innerHeight * 0.5;
+      });
+    if (stuck) {
+      document.documentElement.classList.remove('js-reveal');
+      clearInterval(audit);
+    }
+    if (++ticks > 15) { clearInterval(audit); }
+  }, 900);
+})();
+
+// The pinned phone in "What happens inside HIT". Each step already carries its
+// own capture; this only borrows the active one's src, so nothing is lost if
+// it never runs. The step nearest the middle of the screen is the active one.
+// A new capture fades in on top of the old, which stays fully opaque beneath
+// it until the fade is over, so a swap never dips to black.
+(function () {
+  var story = document.querySelector('.story');
+  var wide = window.matchMedia('(min-width: 900px)');
+  if (!story) return;
+  var layers = story.querySelectorAll('.story-stage img');
+  var steps = Array.prototype.slice.call(story.querySelectorAll('.story-steps .band'));
+  var front = 0, current = null, queued = false, settle;
+
+  function show(step) {
+    if (step === current) return;
+    current = step;
+    steps.forEach(function (s) { s.classList.toggle('active', s === step); });
+    var idx = 1 - front, next = layers[idx], prev = layers[front];
+    // Only the latest request may swap, and only once: a cached image can
+    // report complete and still fire its load event afterwards.
+    function reveal() {
+      next.onload = null;
+      if (current !== step) return;
+      clearTimeout(settle);
+      prev.classList.remove('top'); next.classList.add('top', 'on'); front = idx;
+      settle = setTimeout(function () { prev.classList.remove('on'); }, 260);
+    }
+    next.classList.remove('on', 'top');
+    next.onload = reveal;
+    next.src = step.querySelector('.screen img').getAttribute('src');
+    if (next.complete && next.naturalWidth) reveal();
+  }
+
+  function pick() {
+    queued = false;
+    var mid = window.innerHeight / 2, best = steps[0], gap = Infinity;
+    steps.forEach(function (s) {
+      var r = s.getBoundingClientRect(), d = Math.abs(r.top + r.height / 2 - mid);
+      if (d < gap) { gap = d; best = s; }
+    });
+    show(best);
+  }
+  function onScroll() { if (!queued) { queued = true; requestAnimationFrame(pick); } }
+
+  function mode() {
+    var on = wide.matches;
+    story.classList.toggle('story-on', on);
+    window[on ? 'addEventListener' : 'removeEventListener']('scroll', onScroll, { passive: true });
+    if (on) pick();
+  }
+  wide.addEventListener('change', mode);
+  mode();
+})();
+</script>
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "710e3f47636f4e4eb3c5efab6558cbef"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

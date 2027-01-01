@@ -3,14 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Import Garmin and Google Fit to Apple Health | Health Import Tool</title>
-<meta name="description" content="Moving to Apple Watch? Bring workouts, sleep, heart rate, steps and weight from Garmin or Google into Apple Health. No account, nothing leaves your iPhone.">
+<title>Import Garmin, Google Fit, Fitbit and Strava to Apple Health | HIT</title>
+<meta name="description" content="Move workouts, sleep, heart rate, steps and weight from Garmin, Google Fit, Fitbit or Strava to Apple Health. No duplicates, no account, no server.">
 <link rel="canonical" href="https://hit.enalmar.uk/">
+<!-- i18n:head -->
+<link rel="alternate" hreflang="en" href="https://hit.enalmar.uk/">
+<link rel="alternate" hreflang="de" href="https://hit.enalmar.uk/de/">
+<link rel="alternate" hreflang="es" href="https://hit.enalmar.uk/es/">
+<link rel="alternate" hreflang="fr" href="https://hit.enalmar.uk/fr/">
+<link rel="alternate" hreflang="it" href="https://hit.enalmar.uk/it/">
+<link rel="alternate" hreflang="ja" href="https://hit.enalmar.uk/ja/">
+<link rel="alternate" hreflang="zh-Hans" href="https://hit.enalmar.uk/zh-Hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://hit.enalmar.uk/zh-Hant/">
+<link rel="alternate" hreflang="x-default" href="https://hit.enalmar.uk/">
+<!-- /i18n:head -->
 <meta name="apple-itunes-app" content="app-id=6809584040">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hit.enalmar.uk/">
-<meta property="og:title" content="Health Import Tool: your whole history, in Apple Health. Once.">
-<meta property="og:description" content="Leaving Garmin or Google? Your workouts, sleep, heart rate and steps, in Apple Health. Nothing twice, no account, no server.">
+<meta property="og:title" content="Health Import Tool: move your health data to Apple Health">
+<meta property="og:description" content="Move workouts, sleep, heart rate, steps and weight from Garmin, Google Fit, Fitbit or Strava to Apple Health. No duplicates, no account, no server.">
 <meta property="og:image" content="https://hit.enalmar.uk/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://hit.enalmar.uk/assets/og.png">
@@ -26,7 +37,9 @@
  "name": "Health Import Tool",
  "applicationCategory": "HealthApplication",
  "operatingSystem": "iOS 18.0 or later",
- "description": "Reads a zip of exported workouts from Strava, Garmin or any folder of FIT, GPX and TCX files and writes what is missing into Apple Health, without creating duplicates.",
+ "description": "Reads an export from Garmin, Google Fit, Google Health (Fitbit), Strava or Health Export Tool, or any zip of FIT, GPX and TCX files, and adds the workouts and health data Apple Health does not already have.",
+ "softwareVersion": "3.0.1",
+ "featureList": ["Import Garmin history to Apple Health", "Import Google Fit and Fitbit data from Google Takeout", "Import a Strava bulk export", "Import FIT, GPX and TCX files", "Choose which sports and kinds of health data to import", "No duplicates"],
  "url": "https://hit.enalmar.uk/",
  "installUrl": "https://apps.apple.com/gb/app/health-import-tool/id6809584040",
  "offers": {
@@ -70,10 +83,10 @@
   <div class="wrap">
     <div class="hero-grid">
       <div class="hero-copy fade">
-        <h1>Leave Garmin or Google. Keep every&nbsp;day.</h1>
-        <p class="lede">Your workouts, every night’s sleep, all-day heart rate, steps and weight:
-          years of you, in an export your old platform will hand over. HIT moves it into Apple
-          Health and never writes anything that is already there.</p>
+        <h1>Move your health data to Apple&nbsp;Health.</h1>
+        <p class="lede">Export a zip from Garmin, Google, Fitbit or Strava and open it in HIT. HIT shows
+          what's inside, then adds the workouts and health data that Apple Health doesn't already
+          have.</p>
         <div class="cta-row">
           <a class="store" href="https://apps.apple.com/gb/app/health-import-tool/id6809584040">
             <img src="assets/brands/app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a>
@@ -83,12 +96,12 @@
 
       <div class="hero-devices fade" data-delay="1">
         <figure class="device back">
-          <div class="screen"><img decoding="async" src="screenshots/fitness-workouts.jpg" width="1020" height="2216"
-               alt="The Fitness app listing imported runs, by date and distance."></div>
+          <div class="screen"><img decoding="async" src="screenshots/en/choice.webp" width="1020" height="2216"
+               alt="Health Import Tool after reading a Garmin export, with a choice of workouts, health data or both, and a list of sports to import."></div>
         </figure>
         <figure class="device front">
-          <div class="screen"><img decoding="async" fetchpriority="high" src="screenshots/hit-done.jpg" width="1020" height="2216"
-               alt="Health Import Tool after an import: 1,082 activities added to Health, no duplicates created."></div>
+          <div class="screen"><img decoding="async" fetchpriority="high" src="screenshots/en/home-dark.webp" width="1020" height="2216"
+               alt="Health Import Tool's first screen, with a Garmin export ready to import."></div>
         </figure>
       </div>
     </div>
@@ -98,7 +111,7 @@
       <ul class="logo-row" role="list">
         <li><svg class="logo strava" viewBox="0 0 17.074 24" role="img" aria-label="Strava"><use href="assets/brands/logos.svg#strava"/></svg></li>
         <li><svg class="logo garmin" viewBox="0 0 24 6.508" role="img" aria-label="Garmin"><use href="assets/brands/logos.svg#garmin"/></svg></li>
-        <li class="google"><svg class="logo googlefit" viewBox="0 1.8 24 20.4" aria-hidden="true"><use href="assets/brands/logos.svg#googlefit"/></svg><span>Google Fit &amp; Health</span></li>
+        <li class="google"><svg class="logo googlefit" viewBox="0 1.8 24 20.4" aria-hidden="true"><use href="assets/brands/logos.svg#googlefit"/></svg><span>Google Fit &amp; Fitbit</span></li>
         <li><img class="logo wahoo" src="assets/brands/wahoo.png" alt="Wahoo" width="200" height="49"></li>
         <li><img class="logo coros" src="assets/brands/coros.png" alt="COROS" width="320" height="81"></li>
         <li><svg class="logo suunto" viewBox="0 0 1841.422 593.069" role="img" aria-label="Suunto"><use href="assets/brands/logos.svg#suunto"/></svg></li>
@@ -116,8 +129,7 @@
 <section id="how" class="flow-section">
   <div class="wrap wide">
     <h2 class="reveal">From your old app to Apple Health, in four steps.</h2>
-    <p class="intro reveal" data-delay="1">The slow part is the first one: Strava and Garmin can
-      take a few hours to email your archive.</p>
+    <p class="intro reveal" data-delay="1">The first step is the slow one: Garmin and Strava can take a few hours to email your export.</p>
 
     <ol class="flow reveal" role="list">
       <li class="stage">
@@ -130,7 +142,7 @@
               <div class="src"><span class="tile garmin-tile"><svg viewBox="0 0 24 6.508"><use href="assets/brands/logos.svg#garmin"/></svg></span>
                 <span class="src-text"><b>Garmin</b>Export your data</span></div>
               <div class="src"><span class="tile google-tile"><svg viewBox="0 1.8 24 20.4"><use href="assets/brands/logos.svg#googlefit"/></svg></span>
-                <span class="src-text"><b>Google</b>Takeout: Fit and Google Health</span></div>
+                <span class="src-text"><b>Google</b>Takeout: Fit, Fitbit</span></div>
               <div class="src"><span class="tile file-tile">FIT</span>
                 <span class="src-text"><b>Anything else</b>FIT, GPX or TCX files</span></div>
               <div class="download">
@@ -167,16 +179,15 @@
       <li class="stage">
         <div class="visual">
           <figure class="device sm">
-            <div class="screen"><img loading="lazy" decoding="async" src="screenshots/hit-choice.jpg" width="1020" height="2218"
-                 alt="Health Import Tool after reading a Garmin export: a choice of workouts and health data, workouts only (595 to write), or health data only (1,322,795 records of 15 kinds over 1,002 days)."></div>
+            <div class="screen"><img loading="lazy" decoding="async" src="screenshots/en/choice.webp" width="1020" height="2216"
+                 alt="Health Import Tool after reading a Garmin export, with a choice of workouts, health data or both, and a list of sports to import."></div>
           </figure>
         </div>
         <div class="stage-text">
           <span class="n">3</span>
           <h3>Import it with HIT</h3>
-          <p>Choose the zip. HIT reads all of it, shows what is there — workouts by sport, health
-            data by kind and day — and you pick what comes across. Nothing is written until
-            then.</p>
+          <p>Choose the zip. HIT lists your workouts by sport and your health data by kind. Pick what
+            you want. Nothing is written until you do.</p>
         </div>
       </li>
 
@@ -201,10 +212,9 @@
 <!-- ─────────────────────────────  What comes across  ─────────────────── -->
 <section id="carry" class="carry-section">
   <div class="wrap">
-    <h2 class="reveal">Not just the workouts. The years around them.</h2>
-    <p class="intro reveal" data-delay="1">Your old platform knows how you slept, how many steps
-      you took and what you weighed, every day you wore it. HIT brings that across as well,
-      into the same places in Apple Health your watch fills.</p>
+    <h2 class="reveal">Your workouts, and your health data too.</h2>
+    <p class="intro reveal" data-delay="1">Sleep, heart rate, steps and weight go into the same
+      places in Apple Health that an Apple Watch fills.</p>
 
     <div class="carry reveal" data-delay="2">
       <table>
@@ -212,12 +222,12 @@
         <thead>
           <tr><td></td>
             <th scope="col"><svg class="col-logo garmin" viewBox="0 0 24 6.508" role="img" aria-label="Garmin Connect"><use href="assets/brands/logos.svg#garmin"/></svg></th>
-            <th scope="col"><span class="col-mark"><svg viewBox="0 1.8 24 20.4" aria-hidden="true"><use href="assets/brands/logos.svg#googlefit"/></svg>Google</span><small>Fit and Google Health</small></th>
+            <th scope="col"><span class="col-mark"><svg viewBox="0 1.8 24 20.4" aria-hidden="true"><use href="assets/brands/logos.svg#googlefit"/></svg>Google</span><small>Google Fit and Fitbit</small></th>
             <th scope="col"><span class="col-mark het">HET</span><small>Apple Health backup</small></th>
           </tr>
         </thead>
         <tbody>
-          <tr><th scope="row">Workouts, routes and heart rate</th><td><span class="yes" aria-label="Comes across">●</span></td><td><span class="part">Fit files</span></td><td><span class="yes" aria-label="Comes across">●</span></td></tr>
+          <tr><th scope="row">Workouts, routes and heart rate</th><td><span class="yes" aria-label="Comes across">●</span></td><td><span class="yes" aria-label="Comes across">●</span></td><td><span class="yes" aria-label="Comes across">●</span></td></tr>
           <tr><th scope="row">All-day heart rate</th><td><span class="yes" aria-label="Comes across">●</span></td><td><span class="yes" aria-label="Comes across">●</span></td><td><span class="yes" aria-label="Comes across">●</span></td></tr>
           <tr><th scope="row">Resting heart rate</th><td><span class="yes" aria-label="Comes across">●</span></td><td><span class="yes" aria-label="Comes across">●</span></td><td><span class="yes" aria-label="Comes across">●</span></td></tr>
           <tr><th scope="row">Sleep stages</th><td><span class="yes" aria-label="Comes across">●</span></td><td><span class="yes" aria-label="Comes across">●</span></td><td><span class="yes" aria-label="Comes across">●</span></td></tr>
@@ -237,8 +247,8 @@
 
     <div class="behind-row">
     <figure class="device sm reveal">
-      <div class="screen"><img loading="lazy" decoding="async" src="screenshots/hit-health.jpg" width="1020" height="2218"
-           alt="HIT's plan for a Garmin export: respiratory rate, heart rate, blood oxygen, distance, steps and active energy, and the list of what has no place in Apple Health."></div>
+      <div class="screen"><img loading="lazy" decoding="async" src="screenshots/en/health.webp" width="1020" height="2216"
+           alt="The health data in a Garmin export: breathing rate, heart rate, blood oxygen, distance, steps and active energy, each with a checkmark to include it."></div>
     </figure>
     <div class="behind reveal">
       <h3>What stays behind</h3>
@@ -269,65 +279,56 @@
 
     <div class="band reveal">
       <figure class="device">
-        <div class="screen"><img loading="lazy" decoding="async" src="screenshots/hit-home.jpg" width="1020" height="2216"
-             alt="The first screen of Health Import Tool, listing a 133 MB Strava export ready to import."></div>
+        <div class="screen"><img loading="lazy" decoding="async" src="screenshots/en/home.webp" width="1020" height="2216"
+             alt="The first screen of Health Import Tool, with a Garmin export ready to import."></div>
       </figure>
       <div class="band-text">
-        <h3>It takes the archive exactly as it arrives</h3>
-        <p>A 133 MB Strava export, a Garmin download, or a folder of files off an old watch.
-          Drop it into HIT through Files, or AirDrop it straight to the app. No unzipping, no
-          renaming, no sorting anything into folders first.</p>
+        <h3>Open the zip as it is</h3>
+        <p>Choose it in Files or AirDrop it to your iPhone. You don't need to unzip, rename or sort anything. Exports in any language work.</p>
       </div>
     </div>
 
     <div class="band flip reveal">
       <figure class="device">
-        <div class="screen"><img loading="lazy" decoding="async" src="screenshots/hit-scan.jpg" width="1020" height="2216"
-             alt="Health Import Tool reading a Strava export, file by file."></div>
+        <div class="screen"><img loading="lazy" decoding="async" src="screenshots/en/choice.webp" width="1020" height="2216"
+             alt="A choice of workouts and health data, workouts only or health data only, above a list of sports with checkmarks."></div>
       </figure>
       <div class="band-text">
-        <h3>Every file is read before anything is written</h3>
-        <p>HIT parses each track file, works out what the activity actually was, and checks it
-          against Health. Only then does it show you the plan. Files it cannot read are
-          reported rather than silently skipped.</p>
+        <h3>Choose what to import</h3>
+        <p>Workouts, health data or both. Untick the sports you don't want.</p>
       </div>
     </div>
 
     <div class="band reveal">
       <figure class="device">
-        <div class="screen"><img loading="lazy" decoding="async" src="screenshots/hit-plan.jpg" width="1020" height="2216"
-             alt="The plan screen: 1,082 activities to write, 0 upgrade, 0 merge, 0 already there."></div>
+        <div class="screen"><img loading="lazy" decoding="async" src="screenshots/en/health.webp" width="1020" height="2216"
+             alt="The health data found in a Garmin export, by kind, with checkmarks."></div>
       </figure>
       <div class="band-text">
-        <h3>Nothing is written until you have seen the plan</h3>
-        <p>The screen tells you how many are new, how many are already there, and how many
-          Health has from another app and can only be added to. Then you decide.</p>
+        <h3>Pick the kinds of health data</h3>
+        <p>HIT shows how many records there are of each kind and which dates they cover. It also lists what Apple Health can't store.</p>
       </div>
     </div>
 
     <div class="band flip reveal">
       <figure class="device">
-        <div class="screen"><img loading="lazy" decoding="async" src="screenshots/hit-import.jpg" width="1020" height="2216"
-             alt="An import in progress, with the number written so far and the time left."></div>
+        <div class="screen"><img loading="lazy" decoding="async" src="screenshots/en/import.webp" width="1020" height="2216"
+             alt="An import in progress, with the number of workouts written and the time left."></div>
       </figure>
       <div class="band-text">
-        <h3>It tells you how long it will take</h3>
-        <p>A real estimate from the pace of the run in front of you, not a guess made at the
-          start. And it says the true constraint out loud: stay in the app while it runs,
-          because iOS pauses the work if you switch away.</p>
+        <h3>See how long it will take</h3>
+        <p>HIT shows the time left. Keep it open while it runs, because iOS pauses the import if you switch apps. HIT can continue later.</p>
       </div>
     </div>
 
     <div class="band reveal">
       <figure class="device">
-        <div class="screen"><img loading="lazy" decoding="async" src="screenshots/hit-done.jpg" width="1020" height="2216"
-             alt="The summary after an import: workouts added to Health, with routes attached and none refused."></div>
+        <div class="screen"><img loading="lazy" decoding="async" src="screenshots/en/rerun.webp" width="1020" height="2216"
+             alt="The same export opened again: 0 activities to write, 1,082 already there."></div>
       </figure>
       <div class="band-text">
-        <h3>And it tells you what it could not do</h3>
-        <p>Routes attached, routes Health refused, files that would not read, activities that
-          turned out to be planned routes rather than recorded ones. Every number is the real
-          one.</p>
+        <h3>Run it again and nothing is added</h3>
+        <p>At the end you get a summary by sport and kind of data. Open the same zip again and HIT finds that everything is already in Health.</p>
       </div>
     </div>
     </div>
@@ -345,12 +346,11 @@
   <div class="wrap">
     <div class="split">
       <div class="split-lead">
-        <h2 class="reveal">It will not give you two of everything.</h2>
-        <p class="intro reveal" data-delay="1">This is the part that makes importing years of
-          history bearable. Every activity carries an identity stamp, so HIT can always tell its
-          own work from everyone else's, and tell a re-import from a new one.</p>
-        <p class="claim reveal" data-delay="2">Run the same export twice and the second run
-          writes nothing.</p>
+        <h2 class="reveal">No duplicates.</h2>
+        <p class="intro reveal" data-delay="1">HIT checks every workout and record against Apple Health
+          before it writes anything.</p>
+        <p class="claim reveal" data-delay="2">Import the same zip twice and the second run adds
+          nothing.</p>
       </div>
       <dl class="cases reveal" data-delay="1">
         <div>
@@ -364,8 +364,7 @@
         </div>
         <div>
           <dt>In Health from another app</dt>
-          <dd>HIT adds the heart rate, cadence and power that are missing, one workout at a
-            time, with your say-so on each.</dd>
+          <dd>HIT can add missing heart rate, cadence and power. It asks you first.</dd>
         </div>
         <div>
           <dt>Never a second copy</dt>
@@ -381,8 +380,8 @@
 <section class="limits-section">
   <div class="wrap">
     <h2 class="reveal">What it will not do, and why.</h2>
-    <p class="intro reveal" data-delay="1">These are Apple's rules, not our choices. Worth
-      knowing before you buy, because nobody can work around them.</p>
+    <p class="intro reveal" data-delay="1">These are Apple's rules, so no app can work around
+      them.</p>
     <ul class="limits reveal" data-delay="2" role="list">
       <li><h3>Replace a workout another app wrote</h3>
         <p>Apple only lets an app delete data it saved itself, so a workout from your watch or
@@ -403,9 +402,8 @@
 <section id="export">
   <div class="wrap">
     <h2 class="reveal">First you need the zip.</h2>
-    <p class="intro reveal" data-delay="1">This is the part that stops most people, and none of
-      it happens inside HIT. The big exports are free, arrive by email, and can take a few
-      hours.</p>
+    <p class="intro reveal" data-delay="1">The exports are free. They arrive by email and can take a
+      few hours.</p>
 
     <div class="guides">
       <article class="guide reveal">
@@ -414,17 +412,14 @@
         <ol>
           <li>Open <strong>strava.com</strong> in a browser and sign in. This cannot be done in
             the phone app.</li>
-          <li>Go to <strong>Settings &rsaquo; My Account &rsaquo; Download or Delete Your
-            Account</strong>.</li>
-          <li>Under <strong>Download Request</strong>, press <strong>Request Your
-            Archive</strong>. You are only asking for the download; nothing is deleted.</li>
+          <li>Go to <strong>Settings &rsaquo; My Account</strong>.</li>
+          <li>Under <strong>Download your account</strong>, press Get Started, then <strong>Request download</strong>. You are only asking for a copy; nothing is deleted.</li>
           <li>Strava emails you a zip, usually within a few hours. A long history takes
             longer.</li>
           <li>Open the email on your iPhone, tap the link, and choose <strong>Save to
             Files</strong>. Leave it zipped.</li>
         </ol>
-        <p class="note">The archive holds an <code>activities.csv</code> alongside a folder of
-          FIT, GPX and TCX files. HIT reads the whole thing as it comes.</p>
+        <p class="note">Full guide: <a href="strava-to-apple-health/">Strava to Apple Health</a>.</p>
         <a class="cta" href="https://support.strava.com/en-us/articles/15401919-exporting-your-data-and-bulk-export"
            rel="noopener">Strava's own instructions &rsaquo;</a>
       </article>
@@ -440,9 +435,7 @@
           <li>Hand HIT the whole zip. It contains several folders, and HIT finds the workout
             files inside without being told where they are.</li>
         </ol>
-        <p class="note">The zip holds far more than workouts: the watch's own minute-by-minute
-          files for heart rate, steps, blood oxygen and breathing, every night's sleep, and your
-          weigh-ins. HIT reads all of it.</p>
+        <p class="note">The zip also holds your sleep, all-day heart rate, steps and weight. Full guide: <a href="garmin-to-apple-health/">Garmin to Apple Health</a>.</p>
         <a class="cta" href="https://www.garmin.com/en-US/account/datamanagement/exportdata/"
            rel="noopener">Garmin's export page &rsaquo;</a>
       </article>
@@ -453,14 +446,13 @@
         <ol>
           <li>Open <strong>takeout.google.com</strong> in a browser and sign in.</li>
           <li>Press <strong>Deselect all</strong>, then tick <strong>Fit</strong> and
-            <strong>Google Health</strong>.</li>
+            <strong>Google Health</strong> (Fitbit data).</li>
           <li>Choose a <strong>.zip</strong> and the largest file size, so it arrives as one
             zip rather than several.</li>
           <li>Google emails a link when it is ready. Save the zip to <strong>Files</strong>.</li>
         </ol>
-        <p class="note">Google Fit's steps and distance and Google Health's heart rate, sleep,
-          blood oxygen and weight all come across. A zip of either folder on its own works
-          too.</p>
+        <p class="note">Steps, distance, heart rate, sleep, blood oxygen, weight and workouts all come
+          across, including gym sessions without a map. The export can be in any language.</p>
         <a class="cta" href="https://takeout.google.com" rel="noopener">Google Takeout &rsaquo;</a>
       </article>
 
@@ -486,9 +478,9 @@
     <div class="pair-grid">
       <div class="panel reveal">
         <h2>Nothing leaves your iPhone.</h2>
-        <p class="intro">There is no account to make and no server to send anything to. HIT
-          reads your file, talks to Apple Health, and that is the whole of it. The only thing it
-          ever asks the network is Apple's App Store, about the one-off unlock.</p>
+        <p class="intro">There is no account and no server. HIT reads your file and writes to Apple
+          Health on your iPhone. The only thing it asks the network for is the one-time purchase, from
+          the App Store.</p>
         <dl class="facts">
           <div><dt>0</dt><dd>accounts to create</dd></div>
           <div><dt>0</dt><dd>analytics or trackers</dd></div>
@@ -503,8 +495,7 @@
           written are free: enough to try it on your own export and watch it work before deciding. After that
           a single payment removes the limit for good.</p>
         <ul class="plain" role="list">
-          <li>You are only charged for workouts that end up in Health. Duplicates it skips,
-            workouts it merges into, and anything that fails all cost nothing.</li>
+          <li>Only what is added to Health counts towards the free limit. Skipped duplicates, merged workouts and failures do not.</li>
           <li>If a run reaches the limit it stops cleanly and remembers where it got to. Buying
             the unlock carries straight on from there.</li>
           <li>One payment, on your Apple Account, for every device you sign in with. It does
@@ -522,14 +513,19 @@
   <div class="wrap narrow">
     <h2 class="reveal faq-title">Before you start</h2>
 
+    <details class="faq reveal"><summary>Can I import Fitbit data into Apple Health?</summary>
+      <p>Yes. Fitbit data is part of Google Takeout now, under Google Health. Export it there and open
+        the zip in HIT. The <a href="fitbit-to-apple-health/">Fitbit guide</a> has the steps.</p></details>
+
+    <details class="faq reveal"><summary>My export is not in English. Does that matter?</summary>
+      <p>No. HIT reads Google, Garmin and Strava exports in any language.</p></details>
+
     <details class="faq reveal"><summary>How many workouts can it handle?</summary>
-      <p>The reference archive it is developed against holds 1,180 files and 133 MB, and it is
-        imported end to end as part of testing. There is no fixed ceiling.</p></details>
+      <p>There is no fixed limit. We test it with an export of more than 1,000 workouts.</p></details>
 
     <details class="faq reveal"><summary>Can I bring only my workouts, or only my health data?</summary>
-      <p>Yes. HIT reads the whole zip first and shows what is in it: how many workouts, by
-        sport, and how many days and kinds of health data. Then you choose workouts, health
-        data, or both.</p></details>
+      <p>Yes. HIT shows what is in the zip, then you choose workouts, health data or both. You can
+        also pick single sports and kinds of data.</p></details>
 
     <details class="faq reveal"><summary>Will my steps be counted twice?</summary>
       <p>No. Your iPhone has probably been counting steps all along. Where Health already has
@@ -547,19 +543,20 @@
         came from writes nothing, because everything is already there.</p></details>
 
     <details class="faq reveal"><summary>What happens if I run the same export twice?</summary>
-      <p>Nothing. The second run reads the archive, finds every activity and record already in
-        Health, and writes none of them. That is the behaviour the app is built around rather than a
-        side effect.</p></details>
+      <p>Nothing is added. HIT finds every workout and record already in Health and skips it.</p></details>
 
     <details class="faq reveal"><summary>What if the import is interrupted?</summary>
-      <p>It offers to carry on from where it stopped, which costs one check against Health
-        rather than reading every file again. Nothing is written twice, and an activity Health
-        refused is not retried forever.</p></details>
+      <p>HIT offers to continue where it stopped. Nothing is written twice.</p></details>
 
     <details class="faq reveal"><summary>Will it mess up my Move ring or my Fitness rings?</summary>
       <p>No. Health adds up energy and distance from every source, so HIT never writes those
         onto a workout another app already owns. Workouts it creates itself carry their own
         figures, exactly as importing them should.</p></details>
+
+    <details class="faq reveal"><summary>HIT says Health shares only the last 30 days. What now?</summary>
+      <p>Open <strong>Settings &rsaquo; Apps &rsaquo; Health &rsaquo; Data Access &amp; Devices &rsaquo;
+        HIT</strong> and share all recorded data. HIT needs to see your older workouts to avoid
+        adding them twice.</p></details>
 
     <details class="faq reveal"><summary>Do I need to unzip the file first?</summary>
       <p>No, and please do not. Hand HIT the zip as it arrives.</p></details>
@@ -583,14 +580,18 @@
       <a href="privacy/">Privacy</a>
       <a href="support/">Support</a>
       <a href="garmin-to-apple-health/">Garmin to Apple Health</a>
-      <a href="apps-to-import-into-apple-health/">Import apps compared</a>
       <a href="google-fit-to-apple-health/">Google Fit to Apple Health</a>
+      <a href="fitbit-to-apple-health/">Fitbit to Apple Health</a>
       <a href="strava-to-apple-health/">Strava to Apple Health</a>
+      <a href="import-fit-gpx-tcx-to-apple-health/">FIT, GPX and TCX to Apple Health</a>
+      <a href="apps-to-import-into-apple-health/">Import apps compared</a>
+      <a href="https://het.enalmar.uk/">Export Apple Health</a>
       <a href="https://enalmar.uk/">More apps by en·al·mar</a>
       <a href="#export">Get your data</a>
     </div>
+    <!-- i18n:langs --><div class="row langs"><span lang="en" aria-current="true">English</span><a href="de/" lang="de" hreflang="de">Deutsch</a><a href="es/" lang="es" hreflang="es">Español</a><a href="fr/" lang="fr" hreflang="fr">Français</a><a href="it/" lang="it" hreflang="it">Italiano</a><a href="ja/" lang="ja" hreflang="ja">日本語</a><a href="zh-Hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="zh-Hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></div><!-- /i18n:langs -->
     <p class="legal">Apple, Apple Health, Apple Watch and App Store are trademarks of Apple Inc.
-      Strava, Garmin, Google, Google Fit, Wahoo, COROS, Suunto, Polar and Zwift are trademarks of their respective
+      Strava, Garmin, Google, Google Fit, Fitbit, Wahoo, COROS, Suunto, Polar and Zwift are trademarks of their respective
       owners. This app is not affiliated with or endorsed by any of them.</p>
   </div>
 </footer>

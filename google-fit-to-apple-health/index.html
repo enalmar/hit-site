@@ -6,6 +6,17 @@
 <title>How to move Google Fit data to Apple Health</title>
 <meta name="description" content="Switching from Android to iPhone? Export Google Fit and Google Health history with Google Takeout, then import steps, sleep, heart rate and workouts to Apple Health.">
 <link rel="canonical" href="https://hit.enalmar.uk/google-fit-to-apple-health/">
+<!-- i18n:head -->
+<link rel="alternate" hreflang="en" href="https://hit.enalmar.uk/google-fit-to-apple-health/">
+<link rel="alternate" hreflang="de" href="https://hit.enalmar.uk/de/google-fit-to-apple-health/">
+<link rel="alternate" hreflang="es" href="https://hit.enalmar.uk/es/google-fit-to-apple-health/">
+<link rel="alternate" hreflang="fr" href="https://hit.enalmar.uk/fr/google-fit-to-apple-health/">
+<link rel="alternate" hreflang="it" href="https://hit.enalmar.uk/it/google-fit-to-apple-health/">
+<link rel="alternate" hreflang="ja" href="https://hit.enalmar.uk/ja/google-fit-to-apple-health/">
+<link rel="alternate" hreflang="zh-Hans" href="https://hit.enalmar.uk/zh-Hans/google-fit-to-apple-health/">
+<link rel="alternate" hreflang="zh-Hant" href="https://hit.enalmar.uk/zh-Hant/google-fit-to-apple-health/">
+<link rel="alternate" hreflang="x-default" href="https://hit.enalmar.uk/google-fit-to-apple-health/">
+<!-- /i18n:head -->
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Health Import Tool">
 <meta property="og:url" content="https://hit.enalmar.uk/google-fit-to-apple-health/">
@@ -13,7 +24,7 @@
 <meta property="og:description" content="Switching from Android to iPhone? Export Google Fit and Google Health history with Google Takeout, then import steps, sleep, heart rate and workouts to Apple Health.">
 <meta property="og:image" content="https://hit.enalmar.uk/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to move Google Fit data to Apple Health", "description": "Switching from Android to iPhone? Export Google Fit and Google Health history with Google Takeout, then import steps, sleep, heart rate and workouts to Apple Health.", "datePublished": "2026-12-22", "dateModified": "2026-12-22", "mainEntityOfPage": "https://hit.enalmar.uk/google-fit-to-apple-health/", "image": "https://hit.enalmar.uk/assets/og.png", "author": {"@type": "Organization", "name": "Enalmar", "url": "https://enalmar.uk/"}, "about": {"@type": "SoftwareApplication", "name": "Health Import Tool", "url": "https://hit.enalmar.uk/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to move Google Fit data to Apple Health", "description": "Switching from Android to iPhone? Export Google Fit and Google Health history with Google Takeout, then import steps, sleep, heart rate and workouts to Apple Health.", "datePublished": "2026-12-22", "dateModified": "DATE", "mainEntityOfPage": "https://hit.enalmar.uk/google-fit-to-apple-health/", "image": "https://hit.enalmar.uk/assets/og.png", "author": {"@type": "Organization", "name": "Enalmar", "url": "https://enalmar.uk/"}, "about": {"@type": "SoftwareApplication", "name": "Health Import Tool", "url": "https://hit.enalmar.uk/"}}</script>
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0E0E11">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32">
@@ -44,10 +55,12 @@
 <h2>1. Export from Google Takeout</h2>
 <ol><li>Open <a href="https://takeout.google.com" rel="noopener">takeout.google.com</a> and sign in.</li><li>Press <strong>Deselect all</strong>, then tick <strong>Fit</strong> and <strong>Google Health</strong>.</li><li>Choose .zip and the largest file size, so it arrives as one file.</li><li>Google emails a link when it is ready. Save the zip to Files on your iPhone.</li></ol>
 <h2>2. Import it into Apple Health</h2>
-<ol><li>Open <a href="../">Health Import Tool</a> and choose the zip, still zipped.</li><li>Look through what it found, by kind and by day.</li><li>Choose what to bring across, and keep the app open while it runs.</li></ol>
+<ol><li>Open <a href="../">Health Import Tool</a> and choose the zip, still zipped.</li><li>Look through what it found. You can pick single sports and kinds of data.</li><li>Choose what to bring across, and keep the app open while it runs.</li></ol>
 <h2>What comes across from Google</h2>
-<ul><li>Workouts, from the Fit files in the export</li><li>All-day and resting heart rate</li><li>Sleep stages</li><li>Steps, distance and active energy</li><li>Blood oxygen and breathing rate</li><li>Weight and water</li></ul>
+<ul><li>Workouts, including gym and treadmill sessions without a map</li><li>All-day and resting heart rate</li><li>Sleep, including nights that other apps saved in Google Fit</li><li>Steps, distance and active energy</li><li>Blood oxygen and breathing rate</li><li>Weight, height and water</li></ul>
 <p>Resting energy, floors climbed and VO2 max are not imported from Google. Heart-rate variability is left behind on purpose: Google measures it one way (RMSSD) and Apple another (SDNN).</p>
+<h2>Does the export have to be in English?</h2>
+<p>No. Google translates folder and file names into your account's language, and HIT reads them all.</p>
 <h2>Will my steps be counted twice?</h2>
 <p>No. Your iPhone has probably been counting steps already. Where Health has data for a stretch of time, from any source, it is left alone and only the gaps are filled.</p>
 <h2>Get Health Import Tool</h2>
@@ -61,8 +74,16 @@
       <span>Health Import Tool</span>
       <span class="spacer"></span>
       <a href="../">Home</a>
+      <a href="../garmin-to-apple-health/">Garmin to Apple Health</a>
+      <a href="../google-fit-to-apple-health/">Google Fit to Apple Health</a>
+      <a href="../fitbit-to-apple-health/">Fitbit to Apple Health</a>
+      <a href="../strava-to-apple-health/">Strava to Apple Health</a>
+      <a href="../import-fit-gpx-tcx-to-apple-health/">FIT, GPX and TCX to Apple Health</a>
+      <a href="../apps-to-import-into-apple-health/">Import apps compared</a>
       <a href="../privacy/">Privacy</a>
+      <a href="../support/">Support</a>
     </div>
+    <!-- i18n:langs --><div class="row langs"><span lang="en" aria-current="true">English</span><a href="../de/google-fit-to-apple-health/" lang="de" hreflang="de">Deutsch</a><a href="../es/google-fit-to-apple-health/" lang="es" hreflang="es">Español</a><a href="../fr/google-fit-to-apple-health/" lang="fr" hreflang="fr">Français</a><a href="../it/google-fit-to-apple-health/" lang="it" hreflang="it">Italiano</a><a href="../ja/google-fit-to-apple-health/" lang="ja" hreflang="ja">日本語</a><a href="../zh-Hans/google-fit-to-apple-health/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../zh-Hant/google-fit-to-apple-health/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></div><!-- /i18n:langs -->
   </div>
 </footer>
 

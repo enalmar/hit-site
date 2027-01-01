@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FIT、GPX、TCX 文件怎么导入苹果健康（Apple Health）</title>
+<meta name="description" content="把 Wahoo、COROS 高驰、Suunto 颂拓、Polar、Zwift 或任何手表的 FIT、GPX、TCX 运动文件批量导入 iPhone 上的苹果健康，保留路线和心率。">
+<link rel="canonical" href="https://hit.enalmar.uk/zh-Hans/import-fit-gpx-tcx-to-apple-health/">
+<!-- i18n:head -->
+<link rel="alternate" hreflang="en" href="https://hit.enalmar.uk/import-fit-gpx-tcx-to-apple-health/">
+<link rel="alternate" hreflang="de" href="https://hit.enalmar.uk/de/import-fit-gpx-tcx-to-apple-health/">
+<link rel="alternate" hreflang="es" href="https://hit.enalmar.uk/es/import-fit-gpx-tcx-to-apple-health/">
+<link rel="alternate" hreflang="fr" href="https://hit.enalmar.uk/fr/import-fit-gpx-tcx-to-apple-health/">
+<link rel="alternate" hreflang="it" href="https://hit.enalmar.uk/it/import-fit-gpx-tcx-to-apple-health/">
+<link rel="alternate" hreflang="ja" href="https://hit.enalmar.uk/ja/import-fit-gpx-tcx-to-apple-health/">
+<link rel="alternate" hreflang="zh-Hans" href="https://hit.enalmar.uk/zh-Hans/import-fit-gpx-tcx-to-apple-health/">
+<link rel="alternate" hreflang="zh-Hant" href="https://hit.enalmar.uk/zh-Hant/import-fit-gpx-tcx-to-apple-health/">
+<link rel="alternate" hreflang="x-default" href="https://hit.enalmar.uk/import-fit-gpx-tcx-to-apple-health/">
+<!-- /i18n:head -->
+<meta property="og:locale" content="zh_CN">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Health Import Tool">
+<meta property="og:url" content="https://hit.enalmar.uk/zh-Hans/import-fit-gpx-tcx-to-apple-health/">
+<meta property="og:title" content="FIT、GPX、TCX 文件怎么导入苹果健康（Apple Health）">
+<meta property="og:description" content="把 Wahoo、COROS 高驰、Suunto 颂拓、Polar、Zwift 或任何手表的 FIT、GPX、TCX 运动文件批量导入 iPhone 上的苹果健康，保留路线和心率。">
+<meta property="og:image" content="https://hit.enalmar.uk/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "FIT、GPX、TCX 文件怎么导入苹果健康（Apple Health）", "description": "把 Wahoo、COROS 高驰、Suunto 颂拓、Polar、Zwift 或任何手表的 FIT、GPX、TCX 运动文件批量导入 iPhone 上的苹果健康，保留路线和心率。", "datePublished": "DATE", "dateModified": "DATE", "mainEntityOfPage": "https://hit.enalmar.uk/zh-Hans/import-fit-gpx-tcx-to-apple-health/", "image": "https://hit.enalmar.uk/assets/og.png", "author": {"@type": "Organization", "name": "Enalmar", "url": "https://enalmar.uk/"}, "about": {"@type": "SoftwareApplication", "name": "Health Import Tool", "url": "https://hit.enalmar.uk/"}, "inLanguage": "zh-Hans"}</script>
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0E0E11">
+<link rel="icon" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="../" style="color:inherit">
+        <img src="../../assets/icon-1024.png" alt="" width="36" height="36">
+        <span>HIT</span>
+      </a>
+      <nav><a href="../">首页</a><a href="../../privacy/">隐私</a></nav>
+    </div>
+  </div>
+</header>
+
+<section class="prose">
+  <div class="wrap narrow">
+    <p class="eyebrow">指南</p>
+    <h1 style="font-size:clamp(28px,4.4vw,40px);font-weight:700">FIT、GPX、TCX 文件怎么导入苹果健康（Apple Health）</h1>
+    <p class="lead">“健康”App 打不开运动文件。如果你的手表或 App 能导出 FIT、GPX 或 TCX，下面介绍怎么一次全部导入。</p>
+<h2>1. 导出文件</h2>
+<p>Wahoo、COROS、Suunto、Polar 和 Zwift 都至少能导出其中一种格式。如果可以选，就选 FIT，它的信息通常最完整。</p>
+<ul><li><strong>FIT：</strong>路线、心率、踏频、功率和计圈，与手表记录的一致。</li><li><strong>TCX：</strong>路线和心率，通常还有踏频。</li><li><strong>GPX：</strong>路线，有时包含心率。</li></ul>
+<h2>2. 放进一个 zip</h2>
+<p>在 iPhone 上，打开“文件”App 选中这些文件，轻点菜单按钮，然后选择<strong>压缩</strong>。在 Mac 上，选中文件，点按右键，然后选择<strong>压缩</strong>。包含文件夹也没问题。</p>
+<h2>3. 导入 zip</h2>
+<ol><li>打开 <a href="../">Health Import Tool</a>，选择 zip。</li><li>HIT 会从每个文件中读取运动类型、距离和时间，并按运动显示列表。</li><li>取消勾选不想要的运动，然后开始导入。</li></ol>
+<h2>“健康”中会有什么</h2>
+<p>每个文件都会成为一项体能训练；如果文件中有路线和心率，也会一并导入。你可以在“健康”和“健身”App 中看到它们，与 Apple Watch 的体能训练排在一起。</p>
+<h2>哪些内容会略过</h2>
+<ul><li>计划路线。没有时间的 GPX 路线不是体能训练。</li><li>“健康”中已有的体能训练，以免重复。</li></ul>
+<h2>从 Garmin 或 Strava 转过来？</h2>
+<p>不用一个个导出文件。两者都能把全部内容放进一个 zip：请看 <a href="../garmin-to-apple-health/">Garmin 导入苹果健康</a>和 <a href="../strava-to-apple-health/">Strava 导入苹果健康</a>。</p>
+<h2>获取 Health Import Tool</h2>
+<p>前 25 项体能训练和 100 天的健康数据免费。之后一次性支付 ¥68，不是订阅。<a href="https://apps.apple.com/app/id6809584040">从 App Store 下载</a>，或<a href="../">了解使用方法</a>。</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <span>Health Import Tool</span>
+      <span class="spacer"></span>
+      <a href="../">首页</a>
+      <a href="../garmin-to-apple-health/">Garmin 导入苹果健康</a>
+      <a href="../google-fit-to-apple-health/">Google Fit 导入苹果健康</a>
+      <a href="../fitbit-to-apple-health/">Fitbit 导入苹果健康</a>
+      <a href="../strava-to-apple-health/">Strava 导入苹果健康</a>
+      <a href="../import-fit-gpx-tcx-to-apple-health/">FIT、GPX、TCX 导入苹果健康</a>
+      <a href="../../apps-to-import-into-apple-health/">导入类 App 对比</a>
+      <a href="../../privacy/">隐私</a>
+      <a href="../../support/">支持</a>
+    </div>
+    <!-- i18n:langs --><div class="row langs"><a href="../../import-fit-gpx-tcx-to-apple-health/" lang="en" hreflang="en">English</a><a href="../../de/import-fit-gpx-tcx-to-apple-health/" lang="de" hreflang="de">Deutsch</a><a href="../../es/import-fit-gpx-tcx-to-apple-health/" lang="es" hreflang="es">Español</a><a href="../../fr/import-fit-gpx-tcx-to-apple-health/" lang="fr" hreflang="fr">Français</a><a href="../../it/import-fit-gpx-tcx-to-apple-health/" lang="it" hreflang="it">Italiano</a><a href="../../ja/import-fit-gpx-tcx-to-apple-health/" lang="ja" hreflang="ja">日本語</a><span lang="zh-Hans" aria-current="true">简体中文</span><a href="../../zh-Hant/import-fit-gpx-tcx-to-apple-health/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></div><!-- /i18n:langs -->
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "710e3f47636f4e4eb3c5efab6558cbef"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

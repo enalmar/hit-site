@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Garmin 佳明、Strava、Fitbit、Google Fit 导入苹果健康 | HIT</title>
+<meta name="description" content="把 Garmin 佳明、Google Fit、Fitbit 或 Strava 里的运动记录、睡眠、心率、步数和体重导入苹果健康（Apple Health）。不会重复，无需账户，没有服务器。">
+<link rel="canonical" href="https://hit.enalmar.uk/zh-Hans/">
+<!-- i18n:head -->
+<link rel="alternate" hreflang="en" href="https://hit.enalmar.uk/">
+<link rel="alternate" hreflang="de" href="https://hit.enalmar.uk/de/">
+<link rel="alternate" hreflang="es" href="https://hit.enalmar.uk/es/">
+<link rel="alternate" hreflang="fr" href="https://hit.enalmar.uk/fr/">
+<link rel="alternate" hreflang="it" href="https://hit.enalmar.uk/it/">
+<link rel="alternate" hreflang="ja" href="https://hit.enalmar.uk/ja/">
+<link rel="alternate" hreflang="zh-Hans" href="https://hit.enalmar.uk/zh-Hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://hit.enalmar.uk/zh-Hant/">
+<link rel="alternate" hreflang="x-default" href="https://hit.enalmar.uk/">
+<!-- /i18n:head -->
+<meta name="apple-itunes-app" content="app-id=6809584040">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hit.enalmar.uk/zh-Hans/">
+<meta property="og:title" content="Health Import Tool：把健康数据转移到苹果健康（Apple Health）">
+<meta property="og:description" content="把 Garmin 佳明、Google Fit、Fitbit 或 Strava 里的运动记录、睡眠、心率、步数和体重导入苹果健康（Apple Health）。不会重复，无需账户，没有服务器。">
+<meta property="og:image" content="https://hit.enalmar.uk/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hit.enalmar.uk/assets/og.png">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0E0E11">
+<link rel="icon" href="../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Health Import Tool", "applicationCategory": "HealthApplication", "operatingSystem": "iOS 18.0 or later", "description": "读取来自 Garmin、Google Fit、Google Health（Fitbit）、Strava 或 Health Export Tool 的导出文件，或任何包含 FIT、GPX 和 TCX 文件的 zip，并添加苹果健康（Apple Health）中还没有的体能训练和健康数据。", "softwareVersion": "3.0.1", "featureList": ["将 Garmin 历史数据导入苹果健康", "从 Google Takeout 导入 Google Fit 和 Fitbit 数据", "导入 Strava 批量导出文件", "导入 FIT、GPX 和 TCX 文件", "选择要导入的运动和健康数据类型", "没有重复"], "url": "https://hit.enalmar.uk/zh-Hans/", "installUrl": "https://apps.apple.com/app/id6809584040", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY", "description": "免费下载。前 25 项体能训练和 100 天的健康数据免费；一次性支付 ¥68 的 App 内购买即可解除限制。"}, "image": "https://hit.enalmar.uk/assets/og.png", "publisher": {"@type": "Organization", "name": "Enalmar", "url": "https://enalmar.uk/"}, "inLanguage": "zh-Hans"}</script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="./">
+        <img src="../assets/icon-1024.png" alt="" width="32" height="32">
+        <span>HIT</span>
+      </a>
+      <nav>
+        <a href="#how">使用方法</a>
+        <a href="#export">获取数据</a>
+        <a href="#price">价格</a>
+        <a href="../privacy/">隐私</a>
+      </nav>
+      <a class="store-mini" href="https://apps.apple.com/app/id6809584040">
+        <img src="../assets/brands/app-store-badge.svg" alt="从 App Store 下载" width="120" height="40"></a>
+    </div>
+  </div>
+</header>
+
+<!-- ─────────────────────────────  Hero  ───────────────────────────────── -->
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy fade">
+        <h1>把健康数据转移到苹果健康</h1>
+        <p class="lede">从 Garmin、Google、Fitbit 或 Strava 导出 zip，用 HIT 打开。HIT 会先显示里面有什么，再添加“健康”中还没有的体能训练和健康数据。</p>
+        <div class="cta-row">
+          <a class="store" href="https://apps.apple.com/app/id6809584040">
+            <img src="../assets/brands/app-store-badge.svg" alt="从 App Store 下载" width="162" height="54"></a>
+          <p class="price-line">前 25 项体能训练和 100 天的健康数据免费。<br>之后一次性支付 ¥68，不是订阅。</p>
+        </div>
+      </div>
+
+      <div class="hero-devices fade" data-delay="1">
+        <figure class="device back">
+          <div class="screen"><img decoding="async" src="../screenshots/zh-Hans/choice.webp" width="1020" height="2216"
+               alt="Health Import Tool 读取 Garmin 导出文件后的界面：可选择导入体能训练、健康数据或两者，下方是可导入的运动列表。"></div>
+        </figure>
+        <figure class="device front">
+          <div class="screen"><img decoding="async" fetchpriority="high" src="../screenshots/zh-Hans/home-dark.webp" width="1020" height="2216"
+               alt="Health Import Tool 的首页，一个 Garmin 导出文件已准备好导入。"></div>
+        </figure>
+      </div>
+    </div>
+
+    <div class="sources fade" data-delay="2">
+      <p>支持以下来源的导出文件</p>
+      <ul class="logo-row" role="list">
+        <li><svg class="logo strava" viewBox="0 0 17.074 24" role="img" aria-label="Strava"><use href="../assets/brands/logos.svg#strava"/></svg></li>
+        <li><svg class="logo garmin" viewBox="0 0 24 6.508" role="img" aria-label="Garmin"><use href="../assets/brands/logos.svg#garmin"/></svg></li>
+        <li class="google"><svg class="logo googlefit" viewBox="0 1.8 24 20.4" aria-hidden="true"><use href="../assets/brands/logos.svg#googlefit"/></svg><span>Google Fit 和 Fitbit</span></li>
+        <li><img class="logo wahoo" src="../assets/brands/wahoo.png" alt="Wahoo" width="200" height="49"></li>
+        <li><img class="logo coros" src="../assets/brands/coros.png" alt="COROS 高驰" width="320" height="81"></li>
+        <li><svg class="logo suunto" viewBox="0 0 1841.422 593.069" role="img" aria-label="Suunto 颂拓"><use href="../assets/brands/logos.svg#suunto"/></svg></li>
+        <li><svg class="logo polar" viewBox="0 0 724.862 119.969" role="img" aria-label="Polar 博能"><use href="../assets/brands/logos.svg#polar"/></svg></li>
+        <li><svg class="logo zwift" viewBox="0 0 20.4 18.4" role="img" aria-label="Zwift"><use href="../assets/brands/logos.svg#zwift"/></svg></li>
+        <li class="files">以及任何 FIT、GPX 或 TCX 文件</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ─────────────────────────────  The flow  ─────────────────────────────
+     A real sequence, so it is numbered. The track behind the numbers fills
+     once, left to right, when the row is reached: the page's one moment. -->
+<section id="how" class="flow-section">
+  <div class="wrap wide">
+    <h2 class="reveal">从原来的 App 到“健康”，只需四步</h2>
+    <p class="intro reveal" data-delay="1">第一步最慢：Garmin 和 Strava 可能要几个小时才会把导出文件发到你的邮箱。</p>
+
+    <ol class="flow reveal" role="list">
+      <li class="stage">
+        <div class="visual">
+          <div class="browser" role="img" aria-label="浏览器窗口：向 Strava 或 Garmin 申请存档，或收集 FIT、GPX 和 TCX 文件，随后下载 133 MB 的 export_556007.zip。">
+            <div class="browser-bar"><i></i><i></i><i></i><span>下载你的数据</span></div>
+            <div class="browser-body">
+              <div class="src"><span class="tile strava-tile"><svg viewBox="0 0 17.074 24"><use href="../assets/brands/logos.svg#strava"/></svg></span>
+                <span class="src-text"><b>Strava</b>申请存档</span></div>
+              <div class="src"><span class="tile garmin-tile"><svg viewBox="0 0 24 6.508"><use href="../assets/brands/logos.svg#garmin"/></svg></span>
+                <span class="src-text"><b>Garmin</b>导出数据</span></div>
+              <div class="src"><span class="tile google-tile"><svg viewBox="0 1.8 24 20.4"><use href="../assets/brands/logos.svg#googlefit"/></svg></span>
+                <span class="src-text"><b>Google</b>Takeout：Fit、Fitbit</span></div>
+              <div class="src"><span class="tile file-tile">FIT</span>
+                <span class="src-text"><b>其他来源</b>FIT、GPX 或 TCX 文件</span></div>
+              <div class="download">
+                <span class="zip"></span>
+                <span class="dl-name">export_556007.zip<small>133 MB · 已完成</small></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="stage-text">
+          <span class="n">1</span>
+          <h3>下载存档</h3>
+          <p>在浏览器中向 Garmin、Google 或 Strava 申请导出数据，它们会通过电子邮件发来一个包含全部内容的 zip。如果用的是 Wahoo、COROS、Suunto、Polar 或 Zwift，把导出的 FIT、GPX 或 TCX 文件压缩成一个 zip 即可。</p>
+        </div>
+      </li>
+
+      <li class="stage">
+        <div class="visual">
+          <figure class="device sm">
+            <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/files-zip.jpg" width="1020" height="2216"
+                 alt="iPhone 上的“文件”App，export_556007.zip 已保存在 HIT 文件夹中。"></div>
+          </figure>
+        </div>
+        <div class="stage-text">
+          <span class="n">2</span>
+          <h3>将 zip 存到 iPhone</h3>
+          <p>在 iPhone 上打开邮件，把 zip 保存到“文件”，或从 Mac 隔空投送过来。不要解压。</p>
+        </div>
+      </li>
+
+      <li class="stage">
+        <div class="visual">
+          <figure class="device sm">
+            <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/zh-Hans/choice.webp" width="1020" height="2216"
+                 alt="Health Import Tool 读取 Garmin 导出文件后的界面：可选择导入体能训练、健康数据或两者，下方是可导入的运动列表。"></div>
+          </figure>
+        </div>
+        <div class="stage-text">
+          <span class="n">3</span>
+          <h3>用 HIT 导入</h3>
+          <p>选择 zip。HIT 会按运动列出体能训练，按类型列出健康数据。选好你要的内容，在此之前不会写入任何数据。</p>
+        </div>
+      </li>
+
+      <li class="stage">
+        <div class="visual">
+          <figure class="device sm">
+            <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/fitness-workout.jpg" width="1020" height="2216"
+                 alt="“健身”App 中显示一次导入的 Zwift 骑行，包含心率和路线。"></div>
+          </figure>
+        </div>
+        <div class="stage-text">
+          <span class="n">4</span>
+          <h3>全部进入“健康”</h3>
+          <p>体能训练带有路线和心率；睡眠、心率、步数和体重会出现在“健康”中与手表数据相同的位置。</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ─────────────────────────────  What comes across  ─────────────────── -->
+<section id="carry" class="carry-section">
+  <div class="wrap">
+    <h2 class="reveal">不只是体能训练，还有健康数据</h2>
+    <p class="intro reveal" data-delay="1">睡眠、心率、步数和体重会进入“健康”，位置与 Apple Watch 记录的数据相同。</p>
+
+    <div class="carry reveal" data-delay="2">
+      <table>
+        <caption class="sr">HIT 从各类导出文件导入“健康”的内容</caption>
+        <thead>
+          <tr><td></td>
+            <th scope="col"><svg class="col-logo garmin" viewBox="0 0 24 6.508" role="img" aria-label="Garmin Connect"><use href="../assets/brands/logos.svg#garmin"/></svg></th>
+            <th scope="col"><span class="col-mark"><svg viewBox="0 1.8 24 20.4" aria-hidden="true"><use href="../assets/brands/logos.svg#googlefit"/></svg>Google</span><small>Google Fit 和 Fitbit</small></th>
+            <th scope="col"><span class="col-mark het">HET</span><small>“健康”备份</small></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">体能训练、路线和心率</th><td><span class="yes" aria-label="可导入">●</span></td><td><span class="yes" aria-label="可导入">●</span></td><td><span class="yes" aria-label="可导入">●</span></td></tr>
+          <tr><th scope="row">全天心率</th><td><span class="yes" aria-label="可导入">●</span></td><td><span class="yes" aria-label="可导入">●</span></td><td><span class="yes" aria-label="可导入">●</span></td></tr>
+          <tr><th scope="row">静息心率</th><td><span class="yes" aria-label="可导入">●</span></td><td><span class="yes" aria-label="可导入">●</span></td><td><span class="yes" aria-label="可导入">●</span></td></tr>
+          <tr><th scope="row">睡眠阶段</th><td><span class="yes" aria-label="可导入">●</span></td><td><span class="yes" aria-label="可导入">●</span></td><td><span class="yes" aria-label="可导入">●</span></td></tr>
+          <tr><th scope="row">步数和距离</th><td><span class="yes" aria-label="可导入">●</span></td><td><span class="yes" aria-label="可导入">●</span></td><td><span class="yes" aria-label="可导入">●</span></td></tr>
+          <tr><th scope="row">活动能量</th><td><span class="yes" aria-label="可导入">●</span></td><td><span class="yes" aria-label="可导入">●</span></td><td><span class="yes" aria-label="可导入">●</span></td></tr>
+          <tr><th scope="row">静息能量</th><td><span class="yes" aria-label="可导入">●</span></td><td><span class="no" aria-label="此导出文件中没有">–</span></td><td><span class="yes" aria-label="可导入">●</span></td></tr>
+          <tr><th scope="row">已爬楼层</th><td><span class="yes" aria-label="可导入">●</span></td><td><span class="no" aria-label="此导出文件中没有">–</span></td><td><span class="yes" aria-label="可导入">●</span></td></tr>
+          <tr><th scope="row">血氧</th><td><span class="yes" aria-label="可导入">●</span></td><td><span class="yes" aria-label="可导入">●</span></td><td><span class="yes" aria-label="可导入">●</span></td></tr>
+          <tr><th scope="row">呼吸速率</th><td><span class="yes" aria-label="可导入">●</span></td><td><span class="yes" aria-label="可导入">●</span></td><td><span class="yes" aria-label="可导入">●</span></td></tr>
+          <tr><th scope="row">最大摄氧量</th><td><span class="part">跑步</span></td><td><span class="no" aria-label="此导出文件中没有">–</span></td><td><span class="yes" aria-label="可导入">●</span></td></tr>
+          <tr><th scope="row">体重、BMI 和体脂率</th><td><span class="yes" aria-label="可导入">●</span></td><td><span class="part">体重</span></td><td><span class="yes" aria-label="可导入">●</span></td></tr>
+          <tr><th scope="row">饮水量</th><td><span class="yes" aria-label="可导入">●</span></td><td><span class="yes" aria-label="可导入">●</span></td><td><span class="no" aria-label="此导出文件中没有">–</span></td></tr>
+          <tr><th scope="row">“健康”中的其他所有数据<small>步行和跑步指标、音量、经期跟踪……</small></th><td><span class="no" aria-label="此导出文件中没有">–</span></td><td><span class="no" aria-label="此导出文件中没有">–</span></td><td><span class="yes" aria-label="可导入">●</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="behind-row">
+    <figure class="device sm reveal">
+      <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/zh-Hans/health.webp" width="1020" height="2216"
+           alt="Garmin 导出文件中的健康数据：呼吸速率、心率、血氧、距离、步数和活动能量，每项都可勾选。"></div>
+    </figure>
+    <div class="behind reveal">
+      <h3>哪些数据不会导入</h3>
+      <ul role="list">
+        <li><b>Body Battery、压力、训练负荷、准备状态。</b>这些是 Garmin 和 Google 自己的评分，“健康”中没有对应的项目。</li>
+        <li><b>心率变异性。</b>Garmin 和 Google 用的是 RMSSD，“健康”用的是 SDNN，算法不同。直接把数字搬过去，就会张冠李戴。</li>
+        <li><b>锻炼分钟数、站立小时数、手腕温度。</b>这些由 Apple 自己计算，不允许任何 App 添加。</li>
+      </ul>
+      <p>写入之前，HIT 会准确列出你的导出文件中有哪些这类数据。</p>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────────────  A closer look  ──────────────────────── -->
+<section class="closer">
+  <div class="wrap">
+    <h2 class="reveal">HIT 的导入过程</h2>
+
+    <!-- On a wide screen with scripting on, one phone stays put while the
+         words scroll past it, and its screen follows the words. Without the
+         script, or on a phone, each step keeps its own framed capture. -->
+    <div class="story">
+    <div class="story-steps">
+
+    <div class="band reveal">
+      <figure class="device">
+        <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/zh-Hans/home.webp" width="1020" height="2216"
+             alt="Health Import Tool 的首页，一个 Garmin 导出文件已准备好导入。"></div>
+      </figure>
+      <div class="band-text">
+        <h3>直接打开 zip</h3>
+        <p>在“文件”中选择它，或隔空投送到 iPhone。不用解压、重命名或整理。任何语言的导出文件都可以。</p>
+      </div>
+    </div>
+
+    <div class="band flip reveal">
+      <figure class="device">
+        <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/zh-Hans/choice.webp" width="1020" height="2216"
+             alt="可选择体能训练和健康数据、仅体能训练或仅健康数据，下方是带勾选框的运动列表。"></div>
+      </figure>
+      <div class="band-text">
+        <h3>选择要导入的内容</h3>
+        <p>体能训练、健康数据，或两者都要。不想要的运动，取消勾选即可。</p>
+      </div>
+    </div>
+
+    <div class="band reveal">
+      <figure class="device">
+        <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/zh-Hans/health.webp" width="1020" height="2216"
+             alt="Garmin 导出文件中的健康数据，按类型列出，可逐项勾选。"></div>
+      </figure>
+      <div class="band-text">
+        <h3>选择健康数据的类型</h3>
+        <p>HIT 会显示每种数据有多少条记录、覆盖哪些日期，也会列出“健康”无法保存的数据。</p>
+      </div>
+    </div>
+
+    <div class="band flip reveal">
+      <figure class="device">
+        <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/zh-Hans/import.webp" width="1020" height="2216"
+             alt="正在导入：显示已写入的体能训练数量和剩余时间。"></div>
+      </figure>
+      <div class="band-text">
+        <h3>随时查看剩余时间</h3>
+        <p>HIT 会显示剩余时间。导入时请保持 HIT 打开，因为切换 App 后 iOS 会暂停导入。之后可以在 HIT 中继续。</p>
+      </div>
+    </div>
+
+    <div class="band reveal">
+      <figure class="device">
+        <div class="screen"><img loading="lazy" decoding="async" src="../screenshots/zh-Hans/rerun.webp" width="1020" height="2216"
+             alt="再次打开同一个导出文件：0 项活动待写入，1,082 项已存在。"></div>
+      </figure>
+      <div class="band-text">
+        <h3>再导入一次，也不会多出任何内容</h3>
+        <p>导入完成后，你会看到按运动和数据类型列出的摘要。再次打开同一个 zip，HIT 会发现所有内容都已在“健康”中。</p>
+      </div>
+    </div>
+    </div>
+    <div class="story-stage" aria-hidden="true">
+      <figure class="device">
+        <div class="screen"><img alt="" width="1020" height="2216"><img alt="" width="1020" height="2216"></div>
+      </figure>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────────────  Duplicates  ─────────────────────────── -->
+<section class="dupes">
+  <div class="wrap">
+    <div class="split">
+      <div class="split-lead">
+        <h2 class="reveal">没有重复</h2>
+        <p class="intro reveal" data-delay="1">写入之前，HIT 会把每项体能训练和每条记录与“健康”比对。</p>
+        <p class="claim reveal" data-delay="2">同一个 zip 导入两次，第二次不会添加任何内容。</p>
+      </div>
+      <dl class="cases reveal" data-delay="1">
+        <div>
+          <dt>“健康”中已有，无论来自哪里</dt>
+          <dd>识别后保持不变。手表记录的体能训练会原样保留。</dd>
+        </div>
+        <div>
+          <dt>之前已导入，但这次的文件更完整</dt>
+          <dd>替换为更完整的版本。HIT 会先保存新版本，再移除旧版本，所以即使中断也不会丢失体能训练。</dd>
+        </div>
+        <div>
+          <dt>“健康”中已有，来自其他 App</dt>
+          <dd>HIT 可以补充缺少的心率、踏频和功率，但会先征得你的同意。</dd>
+        </div>
+        <div>
+          <dt>绝不多存一份</dt>
+          <dd>“健康”中已有的内容不会重复写入。为此，你需要允许 HIT 读取体能训练：它只能跳过自己看得到的内容。</dd>
+        </div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────────────  Honest limits  ──────────────────────── -->
+<section class="limits-section">
+  <div class="wrap">
+    <h2 class="reveal">有哪些事做不到，为什么</h2>
+    <p class="intro reveal" data-delay="1">这些是 Apple 的规定，任何 App 都绕不过去。</p>
+    <ul class="limits reveal" data-delay="2" role="list">
+      <li><h3>替换其他 App 写入的体能训练</h3>
+        <p>Apple 只允许 App 删除自己保存的数据，因此对 HIT 来说，来自手表或 Strava App 的体能训练始终是只读的。可以补充数据，但不能替换。</p></li>
+      <li><h3>影响“活动”圆环</h3>
+        <p>“健康”会把所有来源的能量和距离相加。如果把导出文件中的数字写到其他 App 的体能训练上，就会重复计算，所以 HIT 不会这样做。心率、踏频和功率不会累加，可以放心补充。</p></li>
+      <li><h3>导入不是体能训练的内容</h3>
+        <p>Strava 导出文件中除了活动，还有保存的路线。它们有坐标，但没有时间，HIT 会识别出来并略过。</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ─────────────────────────────  Export guides  ──────────────────────── -->
+<section id="export">
+  <div class="wrap">
+    <h2 class="reveal">先拿到 zip</h2>
+    <p class="intro reveal" data-delay="1">导出是免费的。文件通过电子邮件发送，可能需要几个小时。</p>
+
+    <div class="guides">
+      <article class="guide reveal">
+        <h3><span class="tile strava-tile"><svg viewBox="0 0 17.074 24" aria-hidden="true"><use href="../assets/brands/logos.svg#strava"/></svg></span>
+          从 Strava 导出</h3>
+        <ol>
+          <li>在浏览器中打开 <strong>strava.com</strong> 并登录。手机 App 无法完成此操作。</li>
+          <li>前往<strong>设置 &rsaquo; 我的账户</strong>。</li>
+          <li>找到下载账户数据的选项（<strong>Download your account</strong>），打开后申请下载（<strong>Request download</strong>）。这只是申请一份副本，不会删除任何内容。</li>
+          <li>Strava 会通过电子邮件发送 zip，通常在几小时内。历史记录较多时需要更久。</li>
+          <li>在 iPhone 上打开邮件，轻点链接，然后选择<strong>保存到“文件”</strong>。不要解压。</li>
+        </ol>
+        <p class="note">完整指南：<a href="strava-to-apple-health/">Strava 导入苹果健康</a>。</p>
+        <a class="cta" href="https://support.strava.com/en-us/articles/15401919-exporting-your-data-and-bulk-export"
+           rel="noopener">Strava 官方说明 &rsaquo;</a>
+      </article>
+
+      <article class="guide reveal" data-delay="1">
+        <h3><span class="tile garmin-tile"><svg viewBox="0 0 24 6.508" aria-hidden="true"><use href="../assets/brands/logos.svg#garmin"/></svg></span>
+          从 Garmin 导出</h3>
+        <ol>
+          <li>在浏览器中打开 <strong>garmin.com</strong> 并登录。</li>
+          <li>前往<strong>账户管理 &rsaquo; 导出你的数据</strong>。</li>
+          <li>申请导出数据。准备好后，Garmin 会通过电子邮件发送链接。</li>
+          <li>下载后，将 zip 保存到 iPhone 的<strong>文件</strong> App 中。</li>
+          <li>把整个 zip 交给 HIT 就行。里面有好几个文件夹，HIT 会自己找到体能训练文件，不用你指定位置。</li>
+        </ol>
+        <p class="note">zip 中还有睡眠、全天心率、步数和体重。完整指南：<a href="garmin-to-apple-health/">Garmin 导入苹果健康</a>。</p>
+        <a class="cta" href="https://www.garmin.com/en-US/account/datamanagement/exportdata/"
+           rel="noopener">Garmin 导出页面 &rsaquo;</a>
+      </article>
+
+      <article class="guide reveal" data-delay="2">
+        <h3><span class="tile google-tile"><svg viewBox="0 1.8 24 20.4" aria-hidden="true"><use href="../assets/brands/logos.svg#googlefit"/></svg></span>
+          从 Google 导出</h3>
+        <ol>
+          <li>在浏览器中打开 <strong>takeout.google.com</strong> 并登录。</li>
+          <li>点按<strong>取消全选</strong>，然后勾选 <strong>Fit</strong> 和 <strong>Google Health</strong>（Fitbit 数据）。</li>
+          <li>选择 <strong>.zip</strong> 和最大文件大小，这样只会得到一个 zip，而不是好几个。</li>
+          <li>准备好后，Google 会通过电子邮件发送链接。将 zip 保存到<strong>文件</strong> App。</li>
+        </ol>
+        <p class="note">步数、距离、心率、睡眠、血氧、体重和体能训练都能导入，包括没有地图的健身房训练。导出文件可以是任何语言。</p>
+        <a class="cta" href="https://takeout.google.com" rel="noopener">Google Takeout &rsaquo;</a>
+      </article>
+
+      <article class="guide reveal" data-delay="3">
+        <h3><span class="tile file-tile">FIT</span> 其他来源</h3>
+        <ol>
+          <li>从你的 App 或手表导出 <code>.fit</code>、<code>.gpx</code> 或 <code>.tcx</code> 文件。Wahoo、COROS、Suunto、Polar 和 Zwift 都至少支持其中一种。</li>
+          <li>把它们放进一个 zip。有没有文件夹都可以。</li>
+          <li>将 zip 保存到“文件”，再用 HIT 打开。</li>
+        </ol>
+        <p class="note">如果没有附带说明这些文件的表格，HIT 会直接从文件中读取运动类型、距离和时间。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────────────  Privacy + price  ────────────────────── -->
+<section class="pair">
+  <div class="wrap">
+    <div class="pair-grid">
+      <div class="panel reveal">
+        <h2>数据不会离开你的 iPhone</h2>
+        <p class="intro">无需账户，没有服务器。HIT 在你的 iPhone 上读取文件并写入“健康”。唯一需要联网的是通过 App Store 进行的一次性购买。</p>
+        <dl class="facts">
+          <div><dt>0</dt><dd>个需要注册的账户</dd></div>
+          <div><dt>0</dt><dd>个分析工具或跟踪器</dd></div>
+          <div><dt>0</dt><dd>字节的数据被发送出去</dd></div>
+        </dl>
+        <p class="more"><a href="../privacy/">阅读隐私政策 &rsaquo;</a></p>
+      </div>
+
+      <div class="panel price reveal" data-delay="1" id="price">
+        <h2>¥68，一次性付费</h2>
+        <p class="intro">前 <strong>25 项体能训练</strong>和 <strong>100 天的健康数据</strong>可免费写入，足够你用自己的导出文件试一试，看看效果再决定。之后只需付费一次，即可永久解除限制。</p>
+        <ul class="plain" role="list">
+          <li>只有真正添加到“健康”的内容才计入免费额度。跳过的重复项、补充数据的体能训练和失败的项目都不计入。</li>
+          <li>导入过程中如果达到上限，HIT 会正常停止，并记住进度。解锁后会从停下的地方继续。</li>
+          <li>用你的 Apple 账户付费一次，登录该账户的所有设备均可使用。不会续费，也无需取消。</li>
+        </ul>
+        <a class="store" href="https://apps.apple.com/app/id6809584040">
+          <img src="../assets/brands/app-store-badge.svg" alt="从 App Store 下载" width="150" height="50"></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────────────  FAQ  ────────────────────────────────── -->
+<section>
+  <div class="wrap narrow">
+    <h2 class="reveal faq-title">开始之前</h2>
+
+    <details class="faq reveal"><summary>可以把 Fitbit 数据导入苹果健康吗？</summary>
+      <p>可以。Fitbit 数据现在归入 Google Takeout 的 Google Health。在那里导出，再用 HIT 打开 zip。具体步骤见 <a href="fitbit-to-apple-health/">Fitbit 指南</a>。</p></details>
+
+    <details class="faq reveal"><summary>我的导出文件不是英文的，有影响吗？</summary>
+      <p>没有。无论什么语言，HIT 都能读取 Google、Garmin 和 Strava 的导出文件。</p></details>
+
+    <details class="faq reveal"><summary>最多能处理多少项体能训练？</summary>
+      <p>没有固定上限。我们用包含 1,000 多项体能训练的导出文件做测试。</p></details>
+
+    <details class="faq reveal"><summary>可以只导入体能训练，或只导入健康数据吗？</summary>
+      <p>可以。HIT 会显示 zip 中的内容，由你选择体能训练、健康数据或两者都要。也可以单独选择某些运动和数据类型。</p></details>
+
+    <details class="faq reveal"><summary>步数会重复计算吗？</summary>
+      <p>不会。你的 iPhone 很可能一直在记录步数。如果“健康”在某段时间已有步数、能量、距离或睡眠，无论来自哪里，HIT 都不会改动那段时间，只补上空缺。不会有任何内容重复计算。</p></details>
+
+    <details class="faq reveal"><summary>为什么不导入心率变异性？</summary>
+      <p>Garmin 和 Google 测量的是 RMSSD，“健康”保存的是 SDNN，两者是不同的指标。直接搬过去，数字就会挂在错误的名称下，所以 HIT 不导入这项数据，并会告诉你。</p></details>
+
+    <details class="faq reveal"><summary>可以迁移到新的 Apple 账户吗？</summary>
+      <p>可以。在旧账户上用 <a href="https://het.enalmar.uk/zh-Hans/">Health Export Tool</a> 备份，再在新账户上用 HIT 导入备份。如果恢复到原来的账户，则不会写入任何内容，因为数据都已经在了。</p></details>
+
+    <details class="faq reveal"><summary>同一个导出文件导入两次会怎样？</summary>
+      <p>不会添加任何内容。HIT 会发现所有体能训练和记录都已在“健康”中，并跳过它们。</p></details>
+
+    <details class="faq reveal"><summary>导入中断了怎么办？</summary>
+      <p>HIT 会让你从中断处继续，不会重复写入。</p></details>
+
+    <details class="faq reveal"><summary>会打乱我的“活动”圆环或其他健身圆环吗？</summary>
+      <p>不会。“健康”会把所有来源的能量和距离相加，所以 HIT 绝不会把这些数据写到其他 App 的体能训练上。HIT 自己新建的体能训练会带有自己的数据，这也正是导入应有的结果。</p></details>
+
+    <details class="faq reveal"><summary>HIT 提示“健康”只共享了最近 30 天的数据，怎么办？</summary>
+      <p>打开<strong>设置 &rsaquo; App &rsaquo; 健康 &rsaquo; 数据访问与设备 &rsaquo; HIT</strong>，共享所有已记录的数据。HIT 需要看到较早的体能训练，才能避免重复添加。</p></details>
+
+    <details class="faq reveal"><summary>需要先解压文件吗？</summary>
+      <p>不需要，也请不要解压。收到的 zip 直接交给 HIT 就行。</p></details>
+
+    <details class="faq reveal"><summary>支持 Apple Watch 吗？</summary>
+      <p>没有手表 App。HIT 写入 iPhone 上的“健康”，手表记录的体能训练本来就在那里，所以所有数据都会集中在一处。</p></details>
+
+    <details class="faq reveal"><summary>可以退款吗？</summary>
+      <p>购买由 Apple 处理，退款也是如此。请前往 <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a> 按 Apple 的流程申请。提供免费额度，就是为了让你先用自己的数据看看效果。</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <span>Health Import Tool</span>
+      <span class="spacer"></span>
+      <a href="../privacy/">隐私</a>
+      <a href="../support/">支持</a>
+      <a href="garmin-to-apple-health/">Garmin 导入苹果健康</a>
+      <a href="google-fit-to-apple-health/">Google Fit 导入苹果健康</a>
+      <a href="fitbit-to-apple-health/">Fitbit 导入苹果健康</a>
+      <a href="strava-to-apple-health/">Strava 导入苹果健康</a>
+      <a href="import-fit-gpx-tcx-to-apple-health/">FIT、GPX、TCX 导入苹果健康</a>
+      <a href="../apps-to-import-into-apple-health/">导入类 App 对比</a>
+      <a href="https://het.enalmar.uk/zh-Hans/">导出苹果健康数据</a>
+      <a href="https://enalmar.uk/">en·al·mar 的更多 App</a>
+      <a href="#export">获取数据</a>
+    </div>
+    <!-- i18n:langs --><div class="row langs"><a href="../" lang="en" hreflang="en">English</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../es/" lang="es" hreflang="es">Español</a><a href="../fr/" lang="fr" hreflang="fr">Français</a><a href="../it/" lang="it" hreflang="it">Italiano</a><a href="../ja/" lang="ja" hreflang="ja">日本語</a><span lang="zh-Hans" aria-current="true">简体中文</span><a href="../zh-Hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></div><!-- /i18n:langs -->
+    <p class="legal">Apple、Apple Health、Apple Watch 和 App Store 是 Apple Inc. 的商标。Strava、Garmin、Google、Google Fit、Fitbit、Wahoo、COROS、Suunto、Polar 和 Zwift 是其各自所有者的商标。本 App 与上述公司均无关联，也未获得其认可。</p>
+  </div>
+</footer>
+
+<script>
+// Sections lift into place as they are reached. Everything here is decoration:
+// the page is complete and readable with scripting off, and the observer is
+// skipped entirely for anyone who has asked for reduced motion.
+(function () {
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (calm.matches || !('IntersectionObserver' in window)) return;
+
+  // Opt into hiding only now that we know the observer exists and will run.
+  // The page must read correctly with this script never executing at all.
+  document.documentElement.classList.add('js-reveal');
+
+  var seen = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('in');
+      seen.unobserve(entry.target);   // once each; this is not a loop
+    });
+  }, { rootMargin: '0px 0px -12% 0px', threshold: 0.08 });
+
+  document.querySelectorAll('.reveal').forEach(function (el) { seen.observe(el); });
+
+  // Dead-man's switch, so a section can never be left invisible: if anything
+  // well inside the viewport is still hidden, the observer is not working.
+  var ticks = 0;
+  var audit = setInterval(function () {
+    var stuck = Array.prototype.some.call(
+      document.querySelectorAll('.reveal:not(.in)'),
+      function (el) {
+        var box = el.getBoundingClientRect();
+        return box.bottom > 0 && box.top < window.innerHeight * 0.5;
+      });
+    if (stuck) {
+      document.documentElement.classList.remove('js-reveal');
+      clearInterval(audit);
+    }
+    if (++ticks > 15) { clearInterval(audit); }
+  }, 900);
+})();
+
+// The pinned phone in "What happens inside HIT". Each step already carries its
+// own capture; this only borrows the active one's src, so nothing is lost if
+// it never runs. The step nearest the middle of the screen is the active one.
+// A new capture fades in on top of the old, which stays fully opaque beneath
+// it until the fade is over, so a swap never dips to black.
+(function () {
+  var story = document.querySelector('.story');
+  var wide = window.matchMedia('(min-width: 900px)');
+  if (!story) return;
+  var layers = story.querySelectorAll('.story-stage img');
+  var steps = Array.prototype.slice.call(story.querySelectorAll('.story-steps .band'));
+  var front = 0, current = null, queued = false, settle;
+
+  function show(step) {
+    if (step === current) return;
+    current = step;
+    steps.forEach(function (s) { s.classList.toggle('active', s === step); });
+    var idx = 1 - front, next = layers[idx], prev = layers[front];
+    // Only the latest request may swap, and only once: a cached image can
+    // report complete and still fire its load event afterwards.
+    function reveal() {
+      next.onload = null;
+      if (current !== step) return;
+      clearTimeout(settle);
+      prev.classList.remove('top'); next.classList.add('top', 'on'); front = idx;
+      settle = setTimeout(function () { prev.classList.remove('on'); }, 260);
+    }
+    next.classList.remove('on', 'top');
+    next.onload = reveal;
+    next.src = step.querySelector('.screen img').getAttribute('src');
+    if (next.complete && next.naturalWidth) reveal();
+  }
+
+  function pick() {
+    queued = false;
+    var mid = window.innerHeight / 2, best = steps[0], gap = Infinity;
+    steps.forEach(function (s) {
+      var r = s.getBoundingClientRect(), d = Math.abs(r.top + r.height / 2 - mid);
+      if (d < gap) { gap = d; best = s; }
+    });
+    show(best);
+  }
+  function onScroll() { if (!queued) { queued = true; requestAnimationFrame(pick); } }
+
+  function mode() {
+    var on = wide.matches;
+    story.classList.toggle('story-on', on);
+    window[on ? 'addEventListener' : 'removeEventListener']('scroll', onScroll, { passive: true });
+    if (on) pick();
+  }
+  wide.addEventListener('change', mode);
+  mode();
+})();
+</script>
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "710e3f47636f4e4eb3c5efab6558cbef"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
