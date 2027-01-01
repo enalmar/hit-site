@@ -41,12 +41,12 @@
  "softwareVersion": "3.0.1",
  "featureList": ["Import Garmin history to Apple Health", "Import Google Fit and Fitbit data from Google Takeout", "Import a Strava bulk export", "Import FIT, GPX and TCX files", "Choose which sports and kinds of health data to import", "No duplicates"],
  "url": "https://hit.enalmar.uk/",
- "installUrl": "https://apps.apple.com/gb/app/health-import-tool/id6809584040",
+ "installUrl": "https://apps.apple.com/app/id6809584040",
  "offers": {
   "@type": "Offer",
   "price": "0",
-  "priceCurrency": "GBP",
-  "description": "Free to download. The first 25 workouts and 100 days of health data are free; a single £9.99 in-app purchase removes the limit."
+  "priceCurrency": "USD",
+  "description": "Free to download. The first 25 workouts and 100 days of health data are free; a single $9.99 in-app purchase removes the limit."
  },
  "image": "https://hit.enalmar.uk/assets/og.png",
  "publisher": {
@@ -70,9 +70,10 @@
         <a href="#how">How it works</a>
         <a href="#export">Get your data</a>
         <a href="#price">Price</a>
+        <a href="https://het.enalmar.uk/">Export from Health</a>
         <a href="privacy/">Privacy</a>
       </nav>
-      <a class="store-mini" href="https://apps.apple.com/gb/app/health-import-tool/id6809584040">
+      <a class="store-mini" href="https://apps.apple.com/app/id6809584040">
         <img src="assets/brands/app-store-badge.svg" alt="Download on the App Store" width="120" height="40"></a>
     </div>
   </div>
@@ -88,9 +89,9 @@
           what's inside, then adds the workouts and health data that Apple Health doesn't already
           have.</p>
         <div class="cta-row">
-          <a class="store" href="https://apps.apple.com/gb/app/health-import-tool/id6809584040">
+          <a class="store" href="https://apps.apple.com/app/id6809584040">
             <img src="assets/brands/app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a>
-          <p class="price-line">First 25 workouts and 100 days of health data free.<br>£9.99 once after that. Not a subscription.</p>
+          <p class="price-line">First 25 workouts and 100 days of health data free.<br>$9.99 once after that. Not a subscription.</p>
         </div>
       </div>
 
@@ -117,6 +118,7 @@
         <li><svg class="logo suunto" viewBox="0 0 1841.422 593.069" role="img" aria-label="Suunto"><use href="assets/brands/logos.svg#suunto"/></svg></li>
         <li><svg class="logo polar" viewBox="0 0 724.862 119.969" role="img" aria-label="Polar"><use href="assets/brands/logos.svg#polar"/></svg></li>
         <li><svg class="logo zwift" viewBox="0 0 20.4 18.4" role="img" aria-label="Zwift"><use href="assets/brands/logos.svg#zwift"/></svg></li>
+        <li class="google"><a class="het-link" href="https://het.enalmar.uk/"><img src="assets/het-icon.png" alt="" width="24" height="24"><span>Health Export Tool</span></a></li>
         <li class="files">and any FIT, GPX or TCX file</li>
       </ul>
     </div>
@@ -143,6 +145,8 @@
                 <span class="src-text"><b>Garmin</b>Export your data</span></div>
               <div class="src"><span class="tile google-tile"><svg viewBox="0 1.8 24 20.4"><use href="assets/brands/logos.svg#googlefit"/></svg></span>
                 <span class="src-text"><b>Google</b>Takeout: Fit, Fitbit</span></div>
+              <div class="src"><span class="tile het-tile"><img src="assets/het-icon.png" alt="" width="34" height="34"></span>
+                <span class="src-text"><b>Apple Health</b>Export with HET</span></div>
               <div class="src"><span class="tile file-tile">FIT</span>
                 <span class="src-text"><b>Anything else</b>FIT, GPX or TCX files</span></div>
               <div class="download">
@@ -223,7 +227,7 @@
           <tr><td></td>
             <th scope="col"><svg class="col-logo garmin" viewBox="0 0 24 6.508" role="img" aria-label="Garmin Connect"><use href="assets/brands/logos.svg#garmin"/></svg></th>
             <th scope="col"><span class="col-mark"><svg viewBox="0 1.8 24 20.4" aria-hidden="true"><use href="assets/brands/logos.svg#googlefit"/></svg>Google</span><small>Google Fit and Fitbit</small></th>
-            <th scope="col"><span class="col-mark het">HET</span><small>Apple Health backup</small></th>
+            <th scope="col"><a class="col-mark het" href="https://het.enalmar.uk/"><img src="assets/het-icon.png" alt="" width="24" height="24">HET</a><small>Apple Health backup</small></th>
           </tr>
         </thead>
         <tbody>
@@ -468,6 +472,19 @@
         <p class="note">Where there is no spreadsheet describing the files, the sport, distance
           and times are read from the files themselves.</p>
       </article>
+
+      <article class="guide wide reveal">
+        <h3><span class="tile het-tile"><img src="assets/het-icon.png" alt="" width="34" height="34"></span>
+          Exporting from Apple Health, for a new Apple account</h3>
+        <ol>
+          <li>On the old account, open <a href="https://apps.apple.com/app/id6832320729">Health Export Tool</a> (HET), our other app.</li>
+          <li>When iOS asks how much history to share, choose <strong>All Recorded Data</strong>.</li>
+          <li>Make a full export and save the zip somewhere the new account can open it.</li>
+          <li>On the new account, open the zip in HIT.</li>
+        </ol>
+        <p class="note">Your workouts and most health data come across. HET has its own free limit and one-time price. Full guide: <a href="https://het.enalmar.uk/back-up-apple-health/">Back up or move Apple Health</a>.</p>
+        <a class="cta" href="https://het.enalmar.uk/">See Health Export Tool &rsaquo;</a>
+      </article>
     </div>
   </div>
 </section>
@@ -490,10 +507,10 @@
       </div>
 
       <div class="panel price reveal" data-delay="1" id="price">
-        <h2>£9.99, once.</h2>
+        <h2>$9.99, once.</h2>
         <p class="intro">The first <strong>25 workouts</strong> and <strong>100 days of health data</strong>
           written are free: enough to try it on your own export and watch it work before deciding. After that
-          a single payment removes the limit for good.</p>
+          a single payment removes the limit for good. The App Store shows the price in your currency.</p>
         <ul class="plain" role="list">
           <li>Only what is added to Health counts towards the free limit. Skipped duplicates, merged workouts and failures do not.</li>
           <li>If a run reaches the limit it stops cleanly and remembers where it got to. Buying
@@ -501,8 +518,23 @@
           <li>One payment, on your Apple Account, for every device you sign in with. It does
             not renew and there is nothing to cancel.</li>
         </ul>
-        <a class="store" href="https://apps.apple.com/gb/app/health-import-tool/id6809584040">
+        <a class="store" href="https://apps.apple.com/app/id6809584040">
           <img src="assets/brands/app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────────────  The sister app  ─────────────────────── -->
+<section class="sister">
+  <div class="wrap">
+    <div class="panel sister-panel reveal">
+      <img src="assets/het-icon.png" alt="" width="88" height="88">
+      <div>
+        <h2>Need your data out of Apple Health?</h2>
+        <p class="intro">Health Export Tool is our other app. It saves your workouts and health data to one zip, as a backup, for a new Apple account, or for Garmin, Strava and spreadsheets.</p>
+        <p class="sister-links"><a href="https://het.enalmar.uk/">See Health Export Tool &rsaquo;</a>
+          <a href="https://apps.apple.com/app/id6832320729">Download on the App Store</a></p>
       </div>
     </div>
   </div>
@@ -585,7 +617,7 @@
       <a href="strava-to-apple-health/">Strava to Apple Health</a>
       <a href="import-fit-gpx-tcx-to-apple-health/">FIT, GPX and TCX to Apple Health</a>
       <a href="apps-to-import-into-apple-health/">Import apps compared</a>
-      <a href="https://het.enalmar.uk/">Export Apple Health</a>
+      <a href="https://het.enalmar.uk/">Health Export Tool</a>
       <a href="https://enalmar.uk/">More apps by en·al·mar</a>
       <a href="#export">Get your data</a>
     </div>
